@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842" font-family="Space Grotesk, Arial, sans-serif">
+<rect width="595" height="842" fill="#fff"/><rect x="24" y="24" width="547" height="794" fill="none" stroke="#5B6472" stroke-width="2"/>
+<rect x="24" y="24" width="547" height="44" fill="#D98E04"/>
+<text x="297" y="53" text-anchor="middle" font-size="18" font-weight="700" fill="#0E1116">DEMO – NOT A REAL CERTIFICATE</text>
+<text x="297" y="190" text-anchor="middle" font-size="34" font-weight="700" fill="#0E1116">Certificate of training</text>
+<text x="297" y="250" text-anchor="middle" font-size="18" fill="#5B6472">This is to certify that</text>
+<text x="297" y="300" text-anchor="middle" font-size="28" font-weight="700" fill="#0E1116">Demo Worker</text>
+<text x="297" y="350" text-anchor="middle" font-size="18" fill="#5B6472">has completed the course</text>
+<text x="297" y="400" text-anchor="middle" font-size="24" font-weight="700" fill="#2F5BFF">Site safety (demo)</text>
+<text x="120" y="560" font-size="15" fill="#5B6472">Issued by: Example Training Centre (fictional)</text>
+<text x="120" y="590" font-size="15" fill="#5B6472">Sample file used by the Passwerk demo</text>
+<circle cx="450" cy="680" r="56" fill="none" stroke="#2F5BFF" stroke-width="4"/><text x="450" y="687" text-anchor="middle" font-size="18" font-weight="700" fill="#2F5BFF">DEMO</text>
+</svg>
