@@ -1,0 +1,97 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Typecheck, lint, unit tests, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  e2e:
+    name: Database and end-to-end tests (local Supabase)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Start Supabase
+        run: npx supabase start -x studio,imgproxy,vector,logflare,supavisor,mailpit
+      - name: Row Level Security tests
+        run: npx supabase test db
+      - name: Write .env.local from the local stack
+        run: |
+          npx supabase status -o env > /tmp/sb.env
+          set -a; . /tmp/sb.env; set +a
+          echo "VITE_SUPABASE_URL=$API_URL" > .env.local
+          echo "VITE_SUPABASE_ANON_KEY=${ANON_KEY:-$PUBLISHABLE_KEY}" >> .env.local
+          echo "VITE_SUPABASE_URL=$API_URL" >> "$GITHUB_ENV"
+          echo "::add-mask::${SERVICE_ROLE_KEY:-$SECRET_KEY}"
+          echo "SERVICE_KEY=${SERVICE_ROLE_KEY:-$SECRET_KEY}" >> "$GITHUB_ENV"
+      - run: npm run build
+      - name: The service-role key is not in the build
+        run: node scripts/check-secrets.mjs dist
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: { name: playwright-report, path: playwright-report, retention-days: 7 }
+      - name: Screenshots for the README and landing page
+        run: npm run screenshots -- --grep-invert "card hero"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: |
+            docs/screenshots
+            public/screens
+          retention-days: 14
+
+  deploy:
+    name: Deploy to Vercel
+    needs: [checks, e2e]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      HAS_TOKEN: ${{ secrets.VERCEL_TOKEN != '' }}
+    steps:
+      - name: Skip when the Vercel secrets are not set
+        if: env.HAS_TOKEN != 'true'
+        run: echo "::notice::VERCEL_TOKEN, VERCEL_ORG_ID and VERCEL_PROJECT_ID are not set; skipping deploy."
+      - uses: actions/checkout@v5
+        if: env.HAS_TOKEN == 'true'
+      - uses: actions/setup-node@v5
+        if: env.HAS_TOKEN == 'true'
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+        if: env.HAS_TOKEN == 'true'
+      - if: env.HAS_TOKEN == 'true'
+        run: npx vercel@latest pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+      - if: env.HAS_TOKEN == 'true'
+        run: npx vercel@latest build --prod --token=${{ secrets.VERCEL_TOKEN }}
+      - if: env.HAS_TOKEN == 'true'
+        name: No server secrets in the site build
+        run: node scripts/check-secrets.mjs .vercel/output/static
+      - if: env.HAS_TOKEN == 'true'
+        run: npx vercel@latest deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
