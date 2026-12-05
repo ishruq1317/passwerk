@@ -1,0 +1,160 @@
+{
+  "templateNote": "Template, not legal advice. This text describes how Passwerk actually works, but it has not been reviewed by a lawyer. Have it reviewed and fill in the operator details before real use.",
+  "updated": "Last updated: 6 December 2026",
+  "privacy": {
+    "title": "Privacy Policy",
+    "sections": [
+      {
+        "h": "Who is responsible",
+        "p": [
+          "Passwerk is operated by [operator name, address, email] (\"we\"). See the Imprint for contact details.",
+          "For worker data, the company that runs the sites and invites its workers (the \"company\") decides what is collected and why. The company is the controller for that data; we process it on the company's behalf under a data processing agreement. For visitors of the public website and for company admins' own accounts, we are the controller."
+        ]
+      },
+      {
+        "h": "What we process",
+        "p": [
+          "Account data: email address, a hashed password or a sign-in link, the company you belong to and your role.",
+          "Worker profile: full name, trade, employer, worker type, a portrait photo and your preferred language.",
+          "Certificates: the type, issue and expiry dates and the file you upload. Photo metadata such as location is removed in your browser before upload.",
+          "ID cards: the card's ID number, status and validity, and a random token used in the QR code. The QR code itself holds no personal data.",
+          "Access log: when a card was checked, at which site, in which direction, the result and the reasons at that moment, and who checked it.",
+          "Technical data: our hosting providers process IP addresses and request logs to deliver the site and protect it from abuse."
+        ]
+      },
+      {
+        "h": "Why we process it",
+        "p": [
+          "To provide the service the company has signed up for: checking at the gate whether a person holds the credentials a site requires (performance of a contract, and the company's legitimate interest and legal duties in site safety).",
+          "To remind workers and managers before certificates expire.",
+          "To keep a record of who entered a site, which the company may need for safety and incident investigations.",
+          "If you allow it, to count page visits anonymously (Plausible, no cookies, no personal data)."
+        ]
+      },
+      {
+        "h": "What the public can see",
+        "p": [
+          "Anyone who scans a card sees only: cleared or not cleared, the name, photo, trade, employer, the card's expiry date and the issuing company. Certificates, reasons and other details are shown only to staff of the issuing company. The public check page is excluded from search engines."
+        ]
+      },
+      {
+        "h": "Service providers",
+        "p": [
+          "Supabase, Inc. hosts the database, sign-in and file storage. Vercel, Inc. hosts the website. If analytics is enabled and you consent, Plausible Insights OÜ (Estonia) counts visits without cookies. These providers act as processors under data processing agreements. Where data is transferred outside the EU/EEA, this relies on the EU-US Data Privacy Framework or standard contractual clauses. [Confirm the regions configured for this deployment.]"
+        ]
+      },
+      {
+        "h": "How long we keep it",
+        "p": [
+          "Account, profile, certificates and cards: until the account is deleted or the company removes the worker.",
+          "Access log: for the period the company sets, 12 months by default (1 to 120 months). Older entries are deleted automatically every night.",
+          "Demo companies: deleted automatically after 24 hours."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "You can access, correct, export and delete your data. In the app, Settings lets you download all data about you as JSON and delete your account. You may also object to processing, ask us to restrict it, and complain to a data protection supervisory authority.",
+          "If your data is held for a company, you can also contact the company directly. We will pass your request on."
+        ]
+      },
+      {
+        "h": "Cookies and local storage",
+        "p": [
+          "We store only what the site needs, plus preferences and anonymous analytics if you allow them. The Cookie Policy lists every item, and Cookie settings in the footer lets you change your choice at any time."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "sections": [
+      {
+        "h": "Scope",
+        "p": [
+          "These terms apply to the use of Passwerk by companies (\"customers\") and by the people they invite (admins, managers, gate checkers and workers). Passwerk is offered to businesses only, not to consumers."
+        ]
+      },
+      {
+        "h": "The service",
+        "p": [
+          "Passwerk lets a customer record which credentials its sites require, collect workers' certificates, issue ID cards with QR codes and check at the gate whether a person is cleared. The result is based on the data the customer and its workers enter. The customer remains responsible for site safety and for deciding who may enter a site."
+        ]
+      },
+      {
+        "h": "Accounts",
+        "p": [
+          "Keep your sign-in details secret. Admins are responsible for who they invite and which role they give. We may suspend accounts that are used to break the law or these terms."
+        ]
+      },
+      {
+        "h": "Customer data",
+        "p": [
+          "The customer owns the data it and its workers enter. We process it only to provide the service and as described in the Privacy Policy and the data processing agreement. Users can export their data and delete their account at any time."
+        ]
+      },
+      {
+        "h": "Acceptable use",
+        "p": [
+          "Do not upload documents you are not entitled to share, falsify certificates, or try to access another company's data or bypass the service's security."
+        ]
+      },
+      {
+        "h": "Prices",
+        "p": [
+          "Prices shown on the website are examples. Any paid plan will be agreed separately in writing. [Add the real commercial terms before charging.]"
+        ]
+      },
+      {
+        "h": "Availability and liability",
+        "p": [
+          "We aim for high availability but cannot guarantee uninterrupted service. Keep a fallback procedure for the gate. Liability is limited to the extent permitted by law; this does not limit liability for intent, gross negligence or injury to life, body or health. [Have this clause reviewed for your jurisdiction.]"
+        ]
+      },
+      {
+        "h": "Changes and termination",
+        "p": [
+          "We may change these terms with reasonable notice. Customers may stop using the service at any time; their data is deleted when the company is deleted."
+        ]
+      },
+      {
+        "h": "Governing law",
+        "p": [
+          "[Governing law and place of jurisdiction.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Imprint",
+    "sections": [
+      {
+        "h": "Operator",
+        "p": [
+          "[Company or person name]",
+          "[Street and number]",
+          "[Postcode and city, country]"
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "Email: [email address]",
+          "Phone: [phone number]"
+        ]
+      },
+      {
+        "h": "Register and VAT",
+        "p": [
+          "[Commercial register, register number, VAT ID, if applicable]"
+        ]
+      },
+      {
+        "h": "Responsible for content",
+        "p": [
+          "[Name and address of the person responsible for content]"
+        ]
+      }
+    ]
+  }
+}
