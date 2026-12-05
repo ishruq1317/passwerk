@@ -1,0 +1,923 @@
+{
+  "common": {
+    "actions": "Aktionen",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "copied": "In die Zwischenablage kopiert",
+    "copy": "Kopieren",
+    "copyFailed": "Kopieren nicht möglich. Markieren Sie den Text und kopieren Sie ihn selbst.",
+    "delete": "Löschen",
+    "deleted": "Gelöscht",
+    "language": "Sprache",
+    "save": "Speichern",
+    "saved": "Gespeichert",
+    "skip": "Zum Inhalt springen"
+  },
+  "nav": {
+    "accessLog": "Zutrittsprotokoll",
+    "app": "App",
+    "cards": "Ausweise",
+    "countLabel_one": "{{count}} Eintrag wartet",
+    "countLabel_other": "{{count}} Einträge warten",
+    "dashboard": "Übersicht",
+    "faq": "FAQ",
+    "history": "Meine Einträge",
+    "home": "Passwerk Startseite",
+    "main": "Hauptmenü",
+    "myCard": "Mein Ausweis",
+    "notifications": "Benachrichtigungen",
+    "notificationsCount_one": "Benachrichtigungen, {{count}} ungelesen",
+    "notificationsCount_other": "Benachrichtigungen, {{count}} ungelesen",
+    "openApp": "App öffnen",
+    "openMenu": "Menü öffnen",
+    "pricing": "Preise",
+    "profile": "Profil und Nachweise",
+    "reviews": "Prüfungen",
+    "scan": "Scannen",
+    "settings": "Einstellungen",
+    "setup": "Einrichtung",
+    "signOut": "Abmelden",
+    "start": "Loslegen",
+    "workers": "Mitarbeitende"
+  },
+  "footer": {
+    "cookieSettings": "Cookie-Einstellungen",
+    "label": "Rechtliches"
+  },
+  "legal": {
+    "cookies": "Cookie-Richtlinie",
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen"
+  },
+  "theme": {
+    "dark": "Dunkel",
+    "label": "Design",
+    "light": "Hell",
+    "system": "System"
+  },
+  "roles": {
+    "admin": "Admin",
+    "checker": "Einlasskontrolle",
+    "manager": "Bauleitung",
+    "worker": "Mitarbeiter"
+  },
+  "workerType": {
+    "contractor": "Subunternehmer",
+    "employee": "Angestellter",
+    "visitor": "Besucher"
+  },
+  "status": {
+    "blocked": "Gesperrt",
+    "clear": "Freigegeben",
+    "expiring": "Läuft bald ab",
+    "suspended": "Pausiert"
+  },
+  "reasons": {
+    "card_expired": "Der Ausweis ist am {{date}} abgelaufen",
+    "card_revoked": "Der Ausweis wurde widerrufen",
+    "card_suspended": "Der Ausweis ist pausiert",
+    "expired": "{{credential}} ist am {{date}} abgelaufen",
+    "expiring": "{{credential}} läuft am {{date}} ab",
+    "missing": "{{credential}} fehlt",
+    "no_card": "Es wurde kein Ausweis ausgestellt",
+    "pending": "{{credential}} wartet auf Prüfung",
+    "rejected": "{{credential}} wurde abgelehnt"
+  },
+  "errors": {
+    "already_member": "Dieses Konto gehört bereits zu einem Unternehmen.",
+    "card_revoked": "Ein widerrufener Ausweis kann nicht geändert werden. Stellen Sie einen neuen aus.",
+    "crashText": "Auf dieser Seite ist etwas schiefgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut.",
+    "crashTitle": "Diese Seite funktioniert nicht mehr",
+    "demo_only": "Das funktioniert nur in der Demo.",
+    "email": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "forbidden": "Dafür fehlt Ihnen die Berechtigung.",
+    "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    "goHome": "Zur Startseite",
+    "invalid_code": "Dieser Beitrittscode ist ungültig. Fragen Sie im Baubüro nach.",
+    "invalid_date": "Prüfen Sie das Datum.",
+    "invalid_invite": "Dieser Einladungslink ist ungültig oder abgelaufen.",
+    "last_admin": "Sie sind der letzte Admin. Machen Sie zuerst jemand anderen zum Admin.",
+    "nameShort": "Geben Sie mindestens 2 Zeichen ein.",
+    "network": "Keine Verbindung. Prüfen Sie Ihr Netzwerk und versuchen Sie es erneut.",
+    "notFoundText": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "notFoundTitle": "Seite nicht gefunden",
+    "rate_limit": "Zu viele Versuche. Warten Sie eine Minute und versuchen Sie es erneut.",
+    "reload": "Neu laden",
+    "required": "Dieses Feld ist erforderlich.",
+    "tooLong": "Der Text ist zu lang."
+  },
+  "v": {
+    "companyMin": "Geben Sie den Namen Ihres Unternehmens ein (mindestens 2 Zeichen).",
+    "date": "Geben Sie ein gültiges Datum ein.",
+    "email": "Geben Sie eine gültige E-Mail-Adresse ein.",
+    "emailRequired": "Geben Sie Ihre E-Mail-Adresse ein.",
+    "expiresBeforeIssued": "Das Ablaufdatum muss nach dem Ausstellungsdatum liegen.",
+    "issuedFuture": "Das Ausstellungsdatum darf nicht in der Zukunft liegen.",
+    "joinCode": "Ein Beitrittscode besteht aus 8 Buchstaben und Ziffern.",
+    "nameMin": "Geben Sie Ihren vollständigen Namen ein.",
+    "passwordMax": "Verwenden Sie höchstens 72 Zeichen.",
+    "passwordMin": "Verwenden Sie mindestens 10 Zeichen.",
+    "passwordRequired": "Geben Sie Ihr Passwort ein.",
+    "pickType": "Wählen Sie eine Nachweisart.",
+    "reasonRequired": "Nennen Sie einen Grund, damit die Person weiß, was zu korrigieren ist.",
+    "terms": "Akzeptieren Sie die Nutzungsbedingungen und die Datenschutzerklärung, um fortzufahren.",
+    "tooLong": "Der Text ist zu lang."
+  },
+  "consent": {
+    "acceptAll": "Alle akzeptieren",
+    "customise": "Auswählen",
+    "description": "Wir speichern nur, was die Seite zum Funktionieren braucht. Mit Ihrer Erlaubnis merken wir uns außerdem Ihr Design und Ihre zuletzt gewählte Baustelle und zählen, falls aktiviert, Besuche ohne Cookies. Sie können das jederzeit unter Cookie-Einstellungen ändern.",
+    "moreTitle": "Weitere Informationen",
+    "prefsIntro": "Wählen Sie, was Passwerk auf diesem Gerät speichern darf. Notwendige Einträge sind immer aktiv, denn Anmeldung und diese Auswahl funktionieren ohne sie nicht.",
+    "prefsTitle": "Cookie-Einstellungen",
+    "rejectAll": "Alle ablehnen",
+    "save": "Auswahl speichern",
+    "title": "Ihre Privatsphäre",
+    "categories": {
+      "analytics": {
+        "description": "Zählt Seitenaufrufe mit Plausible, ohne Cookies und ohne personenbezogene Daten, damit wir sehen, welche Seiten genutzt werden.",
+        "title": "Analyse"
+      },
+      "necessary": {
+        "description": "Hält Sie angemeldet und merkt sich Ihre Sprache und diese Auswahl. Immer aktiv.",
+        "title": "Notwendig"
+      },
+      "preferences": {
+        "description": "Merkt sich Ihr Design und die Baustelle, an der Sie zuletzt kontrolliert haben.",
+        "title": "Einstellungen"
+      }
+    },
+    "items": {
+      "analytics": {
+        "lifetime": "Nicht gespeichert",
+        "purpose": "Anonyme Besuchszahlen"
+      },
+      "consent": {
+        "lifetime": "6 Monate",
+        "purpose": "Speichert Ihre Cookie-Auswahl"
+      },
+      "language": {
+        "lifetime": "Bis Sie sie löschen",
+        "purpose": "Merkt sich die gewählte Sprache"
+      },
+      "session": {
+        "lifetime": "Bis zur Abmeldung",
+        "purpose": "Hält Sie angemeldet"
+      },
+      "site": {
+        "lifetime": "Bis Sie sie löschen",
+        "purpose": "Merkt sich die zuletzt kontrollierte Baustelle"
+      },
+      "theme": {
+        "lifetime": "Bis Sie sie löschen",
+        "purpose": "Merkt sich das helle oder dunkle Design"
+      }
+    },
+    "kind": {
+      "cookie": "Cookie",
+      "localStorage": "Lokaler Speicher"
+    },
+    "table": {
+      "lifetime": "Gespeichert für",
+      "name": "Name",
+      "provider": "Anbieter",
+      "purpose": "Zweck",
+      "type": "Art"
+    }
+  },
+  "cookiePolicy": {
+    "intro": "Diese Seite listet auf, was Passwerk auf Ihrem Gerät speichert, warum und wie lange. Sie wird aus derselben Liste erzeugt wie das Cookie-Banner, beide stimmen also immer überein.",
+    "noThirdParty": "Passwerk lädt keine Werbung, keine Social-Media-Widgets und keine Tracking-Pixel.",
+    "version": "Version {{version}}"
+  },
+  "auth": {
+    "backToLogin": "Zurück zur Anmeldung",
+    "badCredentials": "E-Mail oder Passwort ist falsch.",
+    "capsLock": "Feststelltaste ist aktiv",
+    "company": "Unternehmensname",
+    "createCompany": "Unternehmen anlegen",
+    "creating": "Wird angelegt…",
+    "email": "E-Mail",
+    "forgot": "Passwort vergessen?",
+    "forgotSubtitle": "Geben Sie Ihre E-Mail-Adresse ein. Wir senden Ihnen einen Link, mit dem Sie ein neues Passwort wählen.",
+    "forgotTitle": "Passwort zurücksetzen",
+    "google": "Weiter mit Google",
+    "haveAccount": "Sie haben schon ein Konto?",
+    "hidePassword": "Passwort verbergen",
+    "loginSubtitle": "Melden Sie sich an, um Ausweise zu kontrollieren, Ihr Team zu verwalten oder Ihren eigenen Ausweis zu zeigen.",
+    "loginTitle": "Anmelden",
+    "magicLink": "Anmeldelink per E-Mail senden",
+    "magicSent": "Prüfen Sie Ihr Postfach auf einen Anmeldelink.",
+    "newPassword": "Neues Passwort",
+    "noAccount": "Neu bei Passwerk?",
+    "noSmtpNote": "E-Mails zum Zurücksetzen des Passworts sind in dieser Installation deaktiviert. Wenden Sie sich an den Admin Ihres Unternehmens.",
+    "notConfigured": "Diese Installation ist noch nicht mit ihrer Datenbank verbunden. Anmeldung und Demo sind vorübergehend nicht verfügbar.",
+    "password": "Passwort",
+    "passwordChanged": "Ihr Passwort wurde geändert.",
+    "passwordHint": "Mindestens 10 Zeichen. Ein kurzer Satz lässt sich leicht merken.",
+    "promise": "Ein Ausweis pro Person. Am Eingang in zwei Sekunden eine grüne oder rote Antwort.",
+    "resend": "Erneut senden",
+    "resent": "Erneut gesendet.",
+    "resetExpired": "Dieser Link zum Zurücksetzen ist abgelaufen. Fordern Sie einen neuen an.",
+    "resetSent": "Falls zu dieser Adresse ein Konto existiert, ist ein Link zum Zurücksetzen unterwegs.",
+    "resetTitle": "Neues Passwort wählen",
+    "sampleCard": "Beispielausweis einer fiktiven Person",
+    "savePassword": "Passwort speichern",
+    "sendReset": "Link zum Zurücksetzen senden",
+    "showPassword": "Passwort anzeigen",
+    "signIn": "Anmelden",
+    "signingIn": "Anmeldung läuft…",
+    "signupFailed": "Wir konnten Ihr Konto nicht anlegen. Bitte versuchen Sie es erneut.",
+    "signupSubtitle": "Sie werden der erste Admin. Ihr Team können Sie danach einladen.",
+    "signupTitle": "Ihr Unternehmen anlegen",
+    "strengthLabel": "Passwortstärke",
+    "verifyText": "Wir haben einen Bestätigungslink an {{email}} gesendet. Öffnen Sie ihn, um die Registrierung abzuschließen.",
+    "verifyTitle": "E-Mail-Adresse bestätigen",
+    "workEmail": "Geschäftliche E-Mail",
+    "workerHint": "Sie treten als Mitarbeiter bei? Nutzen Sie den Einladungslink oder den Beitrittscode aus Ihrem Baubüro.",
+    "strength": {
+      "0": "Zu kurz",
+      "1": "Schwach",
+      "2": "Mittel",
+      "3": "Gut",
+      "4": "Stark"
+    }
+  },
+  "welcome": {
+    "haveCode": "Sie haben einen Beitrittscode aus Ihrem Baubüro?",
+    "subtitle": "Ihr Konto ist bereit, aber noch nicht mit einem Unternehmen verknüpft.",
+    "title": "Willkommen bei Passwerk",
+    "useCode": "Mit Code beitreten"
+  },
+  "join": {
+    "fullName": "Vollständiger Name",
+    "fullNameHint": "So, wie er auf Ihrem Ausweis stehen soll.",
+    "invalidCode": "Diesen Beitrittscode gibt es nicht. Fragen Sie im Baubüro nach.",
+    "invalidInvite": "Dieser Einladungslink ist ungültig oder abgelaufen. Fordern Sie einen neuen an.",
+    "invalidTitle": "Link ungültig",
+    "submit": "Beitreten",
+    "subtitle": "Sie treten als {{role}} bei. Als Nächstes fügen Sie Ihr Foto und Ihre Nachweise hinzu.",
+    "subtitleStaff": "Sie treten als {{role}} bei.",
+    "title": "{{org}} beitreten"
+  },
+  "demo": {
+    "badge": "Demo",
+    "leave": "Demo verlassen",
+    "notice": "Sie befinden sich in einem Demo-Unternehmen mit fiktiven Personen. Es wird nach 24 Stunden gelöscht.",
+    "text": "Testen Sie Passwerk mit einem fiktiven Unternehmen. Ohne Registrierung; Ihre Demo ist privat und wird nach 24 Stunden gelöscht.",
+    "title": "Demo ausprobieren",
+    "as": {
+      "admin": "Als Admin",
+      "checker": "Als Einlasskontrolle",
+      "worker": "Als Mitarbeiter"
+    }
+  },
+  "palette": {
+    "cards": "Ausweise",
+    "description": "Seiten, Mitarbeitende, Baustellen und Ausweise durchsuchen",
+    "empty": "Nichts gefunden.",
+    "pages": "Seiten",
+    "placeholder": "Suchen…",
+    "sites": "Baustellen",
+    "title": "Suche",
+    "trigger": "Suchen",
+    "workers": "Mitarbeitende"
+  },
+  "dashboard": {
+    "complianceHint_one": "von {{count}} Mitarbeiter mit Ausweis",
+    "complianceHint_other": "von {{count}} Mitarbeitenden mit Ausweis",
+    "complianceRate": "Heute freigegeben",
+    "emptyAction": "Einrichtung starten",
+    "emptyText": "Legen Sie Ihre Baustellen, Nachweisarten und Anforderungen an und laden Sie dann die ersten Mitarbeitenden ein.",
+    "emptyTitle": "Noch nichts da",
+    "expiring": "Läuft in 30 Tagen ab",
+    "expiringHint": "Nachweise",
+    "expiringList": "Läuft bald ab",
+    "noRefusals": "Keine Abweisungen in den letzten 7 Tagen.",
+    "nobodyOnSite": "Aktuell ist niemand eingebucht.",
+    "onSite": "Jetzt auf der Baustelle",
+    "onSiteHint": "eingebucht, nicht ausgebucht",
+    "onSiteList": "Jetzt auf der Baustelle",
+    "pending": "Wartet auf Prüfung",
+    "pendingHint": "Nachweise und Fotos",
+    "refusals": "Am Eingang abgewiesen, letzte 7 Tage",
+    "subtitle": "Heute über alle Ihre Baustellen.",
+    "title": "Übersicht"
+  },
+  "workers": {
+    "add": "Mitarbeiter hinzufügen",
+    "addHelp": "Fügen Sie jemanden ohne Konto hinzu. Eine Einladung können Sie später senden.",
+    "addTitle": "Mitarbeiter hinzufügen",
+    "assignment": "Einsatz",
+    "card": "Ausweis",
+    "clearFilters": "Filter zurücksetzen",
+    "delete": "Mitarbeiter löschen",
+    "deleteText": "Profil, Nachweise und Ausweis werden gelöscht. Einträge im Zutrittsprotokoll bleiben ohne Verknüpfung zu dieser Person erhalten.",
+    "deleteTitle": "{{name}} löschen?",
+    "deleted": "Mitarbeiter gelöscht",
+    "emailOptional": "E-Mail (optional)",
+    "employer": "Arbeitgeber",
+    "emptyText": "Laden Sie Mitarbeitende per Link oder Beitrittscode ein oder legen Sie sie selbst an.",
+    "emptyTitle": "Noch keine Mitarbeitenden",
+    "filter": "Nach Status filtern",
+    "invite": "Mitarbeitende einladen",
+    "name": "Name",
+    "noCard": "Kein Ausweis",
+    "noMatchText": "Versuchen Sie eine andere Suche oder setzen Sie die Filter zurück.",
+    "noMatchTitle": "Keine passenden Mitarbeitenden",
+    "noSites": "Legen Sie unter Einrichtung eine Baustelle an, um den Status pro Baustelle zu sehen.",
+    "notFound": "Diese Person existiert nicht oder gehört zu einem anderen Unternehmen.",
+    "perSite": "Status pro Baustelle",
+    "recentAccess": "Letzte Einlasskontrollen",
+    "search": "Suche nach Name, Arbeitgeber, Gewerk oder Ausweisnummer",
+    "status": "Status",
+    "subtitle": "Alle mit einem Profil in Ihrem Unternehmen.",
+    "title": "Mitarbeitende",
+    "trade": "Gewerk",
+    "type": "Art",
+    "filters": {
+      "all": "Alle Status",
+      "blocked": "Gesperrt",
+      "clear": "Freigegeben",
+      "expiring": "Läuft bald ab",
+      "nocard": "Kein Ausweis",
+      "suspended": "Pausiert"
+    }
+  },
+  "card": {
+    "backLabel": "Rückseite des Ausweises",
+    "frontLabel": "Vorderseite des Ausweises von {{name}}",
+    "idCard": "Ausweis",
+    "idNumber": "Ausweisnummer",
+    "ifFound": "Bei Fund bitte zurückgeben an",
+    "issue": "Ausweis ausstellen",
+    "issued": "Ausweis ausgestellt",
+    "issuedBy": "Ausgestellt von",
+    "noPhotoWarning": "Für diese Person gibt es noch kein freigegebenes Foto. Auf dem Ausweis erscheint ein Platzhalter.",
+    "noneStaff": "Noch kein Ausweis. Stellen Sie ihn aus, sobald das Profil vollständig ist.",
+    "orVisit": "oder besuchen Sie",
+    "pdfPrint": "PDF zum Drucken",
+    "qrAdminsOnly": "Nur Admins und die Person selbst sehen den QR-Code.",
+    "qrPending": "QR-Code nicht verfügbar",
+    "reactivate": "Reaktivieren",
+    "reactivated": "Ausweis reaktiviert",
+    "reissue": "Neu ausstellen",
+    "reissueText": "Die Ausweisnummer bleibt gleich. Der alte QR-Code funktioniert sofort nicht mehr und ein neuer wird erzeugt. Drucken Sie den neuen Ausweis und übergeben Sie ihn.",
+    "reissueTitle": "Ausweis {{id}} neu ausstellen?",
+    "reissued": "Ausweis mit neuem QR-Code neu ausgestellt",
+    "revoke": "Widerrufen",
+    "revokeText": "Der Ausweis von {{name}} funktioniert dauerhaft nicht mehr. Das lässt sich nicht rückgängig machen; Sie können später einen neuen Ausweis ausstellen.",
+    "revokeTitle": "Ausweis {{id}} widerrufen?",
+    "revoked": "Ausweis widerrufen",
+    "scanForStatus": "Scannen für den aktuellen Status",
+    "showBack": "Rückseite des Ausweises anzeigen",
+    "showFront": "Vorderseite des Ausweises anzeigen",
+    "statusLine": "{{status}} · ausgestellt am {{date}}",
+    "suspend": "Pausieren",
+    "suspendText": "{{name}} wird an jedem Eingang als nicht freigegeben angezeigt, bis Sie den Ausweis reaktivieren.",
+    "suspendTitle": "Ausweis {{id}} pausieren?",
+    "suspended": "Ausweis pausiert",
+    "tapToFlip": "Tippen Sie auf den Ausweis, um ihn umzudrehen",
+    "title": "Ausweis",
+    "validUntil": "Gültig bis",
+    "validUntilInput": "Gültig bis",
+    "status": {
+      "active": "Aktiv",
+      "revoked": "Widerrufen",
+      "suspended": "Pausiert"
+    }
+  },
+  "cards": {
+    "cardStatus": "Ausweis",
+    "emptyText": "Stellen Sie Ausweise auf der Seite einer Person aus, sobald deren Profil vollständig ist.",
+    "emptyTitle": "Noch keine Ausweise",
+    "goWorkers": "Zu den Mitarbeitenden",
+    "managerNote": "Nur Admins können Ausweise drucken, da der Druck den QR-Code enthält.",
+    "printSheet_one": "Bogen drucken ({{count}} Ausweis)",
+    "printSheet_other": "Bogen drucken ({{count}} Ausweise)",
+    "select": "{{name}} auswählen",
+    "selectAll": "Alle auswählen",
+    "subtitle": "Drucken Sie A4-Bögen mit 8 Ausweisen, Vorderseiten und gespiegelten Rückseiten, mit Schnittmarken.",
+    "title": "Ausweise"
+  },
+  "credentials": {
+    "add": "Nachweis hinzufügen",
+    "addHelp": "Laden Sie ein Foto oder PDF des Nachweises hoch. Die Bauleitung prüft ihn, bevor er zählt.",
+    "addTitle": "Nachweis hinzufügen",
+    "emptyStaff": "Noch keine Nachweise hochgeladen.",
+    "emptyTitle": "Noch keine Nachweise",
+    "emptyWorker": "Fügen Sie die Nachweise hinzu, die Ihr Gewerk braucht. Was fehlt, sehen Sie oben.",
+    "expiredOn": "abgelaufen am {{date}}",
+    "expires": "Ablaufdatum",
+    "expiresHint": "Leer lassen, wenn er nie abläuft.",
+    "expiresOn": "läuft ab am {{date}}",
+    "file": "Nachweisdatei",
+    "fileHint": "JPEG, PNG, WebP oder PDF, bis zu 10 MB. Foto-Metadaten wie der Standort werden entfernt.",
+    "fileOptional": "Nachweisdatei (für diese Art optional)",
+    "issued": "Ausstellungsdatum",
+    "issuedOn": "ausgestellt am {{date}}",
+    "noExpiry": "läuft nicht ab",
+    "pickType": "Art wählen",
+    "rejectedBecause": "Abgelehnt: {{reason}}",
+    "submit": "Zur Prüfung senden",
+    "submitted": "Zur Prüfung gesendet",
+    "type": "Nachweisart",
+    "view": "Datei ansehen",
+    "withdraw": "{{name}} zurückziehen",
+    "withdrawn": "Nachweis zurückgezogen"
+  },
+  "review": {
+    "approve": "Genehmigen",
+    "approved": "Genehmigt",
+    "emptyText": "Neue Nachweise und Fotos erscheinen hier zur Prüfung.",
+    "emptyTitle": "Alles erledigt",
+    "noFile": "Keine Datei angehängt",
+    "photoDetail": "Prüfen Sie, ob das Gesicht gut erkennbar ist und zur Person passt.",
+    "photoTitle": "Ausweisfoto",
+    "reason": "Grund",
+    "reject": "Ablehnen",
+    "rejectHelp": "Die Person sieht diesen Grund und kann erneut hochladen.",
+    "rejectPhotoTitle": "Foto von {{name}} ablehnen?",
+    "rejectTitle": "{{name}} ablehnen?",
+    "rejected": "Abgelehnt",
+    "submitted": "Eingereicht am {{date}}",
+    "subtitle": "Nachweise und Fotos, die auf eine Entscheidung warten, die ältesten zuerst.",
+    "title": "Prüfungen",
+    "status": {
+      "approved": "Genehmigt",
+      "pending": "Wartet auf Prüfung",
+      "rejected": "Abgelehnt"
+    }
+  },
+  "setup": {
+    "add": "Hinzufügen",
+    "checklist": "Einrichtungsschritte",
+    "deleteLabel": "{{name}} löschen",
+    "deleteTitle": "{{name}} löschen?",
+    "new": "Neu",
+    "stepDone": "erledigt",
+    "stepTodo": "offen",
+    "subtitle": "Richten Sie Ihr Unternehmen einmal ein. Änderungen gelten sofort an jedem Eingang.",
+    "title": "Einrichtung",
+    "company": {
+      "accent": "Akzentfarbe",
+      "accentInvalid": "Verwenden Sie eine Farbe wie #2F5BFF.",
+      "accentLow": "Diese Farbe ist für Text auf einem weißen Ausweis zu hell. Die Ausweise verwenden stattdessen dunkle Schrift.",
+      "accentPicker": "Akzentfarbe wählen",
+      "logo": "Logo",
+      "logoAlt": "Logo von {{name}}",
+      "logoHint": "PNG, JPEG oder WebP, bis zu 1 MB. Wird auf Ausweisen und auf der Prüfseite angezeigt.",
+      "logoSaved": "Logo gespeichert",
+      "logoSize": "Das Logo darf höchstens 1 MB groß sein.",
+      "logoType": "Verwenden Sie eine PNG-, JPEG- oder WebP-Datei.",
+      "lostCard": "Kontakt bei Verlust",
+      "lostCardHint": "Wird auf die Rückseite jedes Ausweises gedruckt, z. B. eine Telefonnummer oder E-Mail-Adresse.",
+      "name": "Unternehmensname",
+      "removeLogo": "Logo entfernen",
+      "retention": "Zutrittsprotokoll aufbewahren für (Monate)",
+      "retentionHint": "Ältere Einträge werden automatisch gelöscht. Standard: 12 Monate.",
+      "retentionInvalid": "Geben Sie eine Zahl von 1 bis 120 ein.",
+      "uploadLogo": "Logo hochladen"
+    },
+    "deleteText": {
+      "credential_types": "Anforderungen und hochgeladene Nachweise dieser Art werden ebenfalls gelöscht.",
+      "sites": "Die zugehörigen Anforderungen werden gelöscht. Einträge im Zutrittsprotokoll bleiben ohne Baustelle erhalten.",
+      "trades": "Die zugehörigen Anforderungen werden gelöscht. Mitarbeitende mit diesem Gewerk behalten ihr Profil ohne Gewerk."
+    },
+    "join": {
+      "copy": "Beitrittslink kopieren",
+      "create": "Beitrittscode erstellen",
+      "help": "Wer diesen Code hat, kann Ihrem Unternehmen als Mitarbeiter beitreten. Hängen Sie das Plakat im Baubüro auf oder senden Sie den Link.",
+      "none": "Es gibt keinen Beitrittscode. Erstellen Sie einen, damit sich Mitarbeitende selbst registrieren können.",
+      "posterCode": "Oder registrieren Sie sich unter {{site}} und geben Sie diesen Code ein:",
+      "posterText": "Mit der Handykamera scannen, Konto anlegen und Nachweise hochladen. Ihren Ausweis erhalten Sie, sobald alles geprüft ist.",
+      "posterTitle": "{{name}} bei Passwerk beitreten",
+      "print": "Plakat drucken",
+      "qrAlt": "QR-Code mit dem Beitrittslink",
+      "regen": "Neuer Code",
+      "regenText": "Der aktuelle Code und das Plakat funktionieren sofort nicht mehr. Wer bereits beigetreten ist, bleibt unberührt.",
+      "regenTitle": "Neuen Beitrittscode erstellen?",
+      "regenerated": "Neuer Beitrittscode erstellt"
+    },
+    "people": {
+      "anyone": "Alle mit dem Link",
+      "copyLink": "Link kopieren",
+      "createLink": "Einladungslink erstellen",
+      "email": "E-Mail",
+      "emailOptional": "Optional: Nur diese Adresse kann den Link nutzen",
+      "expires": "läuft ab am {{date}}",
+      "inviteHelp": "Erstellen Sie einen persönlichen Einladungslink und senden Sie ihn, wie Sie möchten. Links funktionieren einmal und laufen nach 14 Tagen ab.",
+      "inviteTitle": "Jemanden einladen",
+      "language": "Sprache der Person",
+      "linkReady": "Einladungslink kopiert:",
+      "members": "Personen mit Zugang",
+      "noPending": "Keine offenen Einladungen.",
+      "pending": "Offene Einladungen",
+      "remove": "Zugang entfernen",
+      "removeLabel": "Zugang von {{name}} entfernen",
+      "removeText": "Die Person kann sich nicht mehr bei Ihrem Unternehmen anmelden. Profil und Ausweis eines Mitarbeiters bleiben, bis Sie sie löschen.",
+      "removeTitle": "Zugang von {{name}} entfernen?",
+      "revoke": "Widerrufen",
+      "revokeText": "Der Link funktioniert sofort nicht mehr.",
+      "revokeTitle": "Diese Einladung widerrufen?",
+      "role": "Rolle",
+      "roleOf": "Rolle von {{name}}",
+      "unnamed": "Konto ohne Namen",
+      "you": "Sie"
+    },
+    "requirements": {
+      "caption": "Erforderliche Nachweise pro Gewerk auf {{site}}",
+      "cell": "{{trade}} braucht {{type}}",
+      "copied": "Anforderungen kopiert",
+      "copy": "Auf andere Baustelle kopieren…",
+      "help": "Haken Sie an, was jedes Gewerk auf dieser Baustelle braucht. Eine Person ist nur freigegeben, wenn jeder angehakte Nachweis genehmigt und gültig ist.",
+      "needAll": "Legen Sie zuerst mindestens eine Baustelle, ein Gewerk und eine Nachweisart an.",
+      "site": "Baustelle",
+      "trade": "Gewerk"
+    },
+    "sites": {
+      "address": "Adresse",
+      "empty": "Noch keine Baustellen. Fügen Sie unten Ihre erste hinzu.",
+      "name": "Name der Baustelle"
+    },
+    "step": {
+      "people": "Mitarbeitende einladen",
+      "requirements": "Anforderungen festlegen",
+      "sites": "Baustellen hinzufügen",
+      "types": "Nachweisarten hinzufügen"
+    },
+    "tabs": {
+      "company": "Unternehmen",
+      "join": "Beitrittscode",
+      "people": "Personen",
+      "requirements": "Gewerke und Anforderungen",
+      "sites": "Baustellen",
+      "types": "Nachweisarten"
+    },
+    "trades": {
+      "empty": "Noch keine Gewerke. Fügen Sie unten eines hinzu.",
+      "name": "Gewerk",
+      "title": "Gewerke"
+    },
+    "types": {
+      "category": "Kategorie",
+      "empty": "Noch keine Nachweisarten. Fügen Sie unten eine hinzu.",
+      "evidence": "Datei erforderlich",
+      "name": "Name",
+      "validity": "Gültig für (Monate)",
+      "validityInvalid": "Geben Sie eine Anzahl Monate von 1 bis 240 ein oder lassen Sie das Feld leer."
+    }
+  },
+  "log": {
+    "allResults": "Alle Ergebnisse",
+    "allSites": "Alle Baustellen",
+    "checker": "Kontrolliert von",
+    "checkerSubtitle": "Die von Ihnen erfassten Kontrollen.",
+    "csv": "CSV herunterladen",
+    "direction": "Richtung",
+    "emptyOwn": "Ihre Einlasskontrollen erscheinen hier.",
+    "emptyText": "Einträge erscheinen hier, sobald eine Einlasskontrolle einen Zutritt oder Austritt erfasst.",
+    "emptyTitle": "Keine Einträge in diesem Zeitraum",
+    "from": "Von",
+    "goScan": "Scanner öffnen",
+    "historySubtitle": "Jedes Mal, wenn Ihr Ausweis an einem Eingang kontrolliert wurde, und von wem.",
+    "historyTitle": "Meine Einträge",
+    "reasons": "Gründe",
+    "result": "Ergebnis",
+    "site": "Baustelle",
+    "subtitle": "Wer wann welche Baustelle betreten hat, das Ergebnis und wer kontrolliert hat.",
+    "time": "Zeit",
+    "title": "Zutrittsprotokoll",
+    "to": "Bis",
+    "truncated": "Angezeigt werden die neuesten 1.000 Einträge. Grenzen Sie den Zeitraum ein, um mehr zu sehen.",
+    "worker": "Mitarbeiter",
+    "you": "Sie",
+    "dir": {
+      "in": "Ein",
+      "out": "Aus"
+    }
+  },
+  "scan": {
+    "addSite": "Baustelle hinzufügen",
+    "aim": "Richten Sie die Kamera auf den QR-Code auf der Rückseite des Ausweises",
+    "cameraLabel": "Kameraansicht",
+    "checking": "Wird geprüft…",
+    "demoHint": "Demo: Probieren Sie eine dieser Ausweisnummern:",
+    "demoHintChecker": "Kein Ausweis zur Hand? Nutzen Sie die manuelle Suche mit einer Demo-Ausweisnummer.",
+    "idHint": "Auf der Vorderseite des Ausweises gedruckt, z. B. PW-7K4M-2Q9Z",
+    "idLabel": "Ausweisnummer",
+    "invalidText": "Dieser QR-Code oder diese Ausweisnummer gehört zu keinem gültigen Ausweis. Lassen Sie die Person nicht hinein.",
+    "logEntry": "Zutritt erfassen",
+    "logExit": "Austritt erfassen",
+    "loggedIn": "Zutritt um {{time}} erfasst",
+    "loggedOut": "Austritt um {{time}} erfasst",
+    "lookup": "Suchen",
+    "manual": "Ausweisnummer eingeben",
+    "next": "Nächste Kontrolle",
+    "noSitesText": "Eine Einlasskontrolle scannt für eine Baustelle. Legen Sie unter Einrichtung Ihre erste Baustelle an.",
+    "noSitesTitle": "Noch keine Baustellen",
+    "otherCompany": "Dieser Ausweis gehört zu einem anderen Unternehmen. Es wird nur das öffentliche Ergebnis angezeigt.",
+    "pickSite": "Baustelle des Eingangs wählen",
+    "site": "Baustelle",
+    "starting": "Kamera wird gestartet…",
+    "torch": "Taschenlampe",
+    "useCamera": "Kamera verwenden",
+    "camera": {
+      "denied": "Der Kamerazugriff ist blockiert. Erlauben Sie die Kamera in den Browsereinstellungen oder geben Sie die Ausweisnummer ein.",
+      "paused": "Kamera pausiert.",
+      "running": "Kamera an",
+      "starting": "Kamera wird gestartet…",
+      "unavailable": "Keine Kamera gefunden. Geben Sie stattdessen die Ausweisnummer ein."
+    },
+    "idError": {
+      "checksum": "In dieser Ausweisnummer steckt ein Tippfehler: Das letzte Zeichen passt nicht.",
+      "format": "Eine Ausweisnummer sieht so aus: PW-XXXX-XXXX."
+    },
+    "result": {
+      "blocked": "Nicht freigegeben",
+      "clear": "Freigegeben",
+      "cleared": "Freigegeben",
+      "expiring": "Freigegeben, läuft bald ab",
+      "invalid": "Kein gültiger Ausweis",
+      "not_cleared": "Nicht freigegeben",
+      "suspended": "Ausweis pausiert"
+    }
+  },
+  "verify": {
+    "checkedAt": "Kontrolliert {{time}}",
+    "employer": "Arbeitgeber",
+    "invalidText": "Dieser Link gehört zu keinem gültigen Ausweis. Der Ausweis wurde möglicherweise ersetzt oder zurückgezogen.",
+    "issuedBy": "Ausweis ausgestellt von {{org}}",
+    "name": "Name",
+    "offline": "Der Ausweis konnte nicht geprüft werden. Prüfen Sie Ihre Verbindung.",
+    "photoAlt": "Foto von {{name}}",
+    "privacy": "Diese Seite zeigt nur, was am Eingang nötig ist. Nachweise und persönliche Daten bleiben privat.",
+    "retry": "Erneut versuchen",
+    "staffDetail": "Details für Ihr Unternehmen",
+    "title": "Ausweiskontrolle",
+    "trade": "Gewerk",
+    "validUntil": "Ausweis gültig bis",
+    "status": {
+      "cleared": "Freigegeben",
+      "invalid": "Kein gültiger Ausweis",
+      "not_cleared": "Nicht freigegeben"
+    }
+  },
+  "myCard": {
+    "allGood": "Alles in Ordnung.",
+    "completeProfile": "Profil vervollständigen",
+    "liveStatus": "Aktueller Status, so wie die Einlasskontrolle ihn sieht",
+    "noneText": "Ihr Ausweis wird ausgestellt, sobald Ihr Foto und Ihre Nachweise genehmigt sind.",
+    "noneTitle": "Noch kein Ausweis",
+    "present": "Der Kontrolle zeigen",
+    "qrLabel": "QR-Code für die Einlasskontrolle",
+    "subtitle": "Zeigen Sie ihn am Eingang oder lassen Sie die Kontrolle den gedruckten Ausweis scannen.",
+    "title": "Mein Ausweis",
+    "whoScanned": "Letzte Kontrollen",
+    "photo": {
+      "approved": "Foto genehmigt",
+      "none": "Noch kein Foto",
+      "pending": "Foto wartet auf Prüfung",
+      "rejected": "Foto abgelehnt"
+    }
+  },
+  "profile": {
+    "certificates": "Nachweise",
+    "details": "Angaben",
+    "employer": "Arbeitgeber",
+    "employerHint": "Das Unternehmen, für das Sie arbeiten, falls nicht der Bauherr.",
+    "needed": "Für Ihr Gewerk nötig",
+    "noTrade": "Wählen Sie Ihr Gewerk, um zu sehen, welche Nachweise Sie brauchen.",
+    "photo": "Ausweisfoto",
+    "photoAlt": "Ihr Ausweisfoto",
+    "photoHelp": "Ein deutliches, aktuelles Foto Ihres Gesichts, wie ein Passfoto. Es wird geprüft, bevor es auf Ihrem Ausweis erscheint.",
+    "replacePhoto": "Foto ersetzen",
+    "status": "Status",
+    "subtitle": "Ihre Angaben, Ihr Foto und Ihre Nachweise.",
+    "title": "Profil und Nachweise",
+    "trade": "Gewerk",
+    "tradeHint": "Davon hängt ab, welche Nachweise Sie brauchen.",
+    "uploadPhoto": "Foto hochladen"
+  },
+  "upload": {
+    "badType": "Verwenden Sie eine JPEG-, PNG-, WebP- oder PDF-Datei.",
+    "cropHelp": "Ziehen Sie, um Ihr Gesicht in der Markierung zu platzieren. Mit dem Regler zoomen Sie.",
+    "cropTitle": "Foto zuschneiden",
+    "failed": "Hochladen fehlgeschlagen. Bitte versuchen Sie es erneut.",
+    "fileRequired": "Fügen Sie die Nachweisdatei hinzu.",
+    "photoSaved": "Foto gespeichert. Es wird bald geprüft.",
+    "tooBig": "Diese Datei ist zu groß.",
+    "usePhoto": "Dieses Foto verwenden",
+    "zoom": "Zoom"
+  },
+  "notifications": {
+    "cardIssued": "Ihr Ausweis wurde ausgestellt. Sie können ihn unter Mein Ausweis zeigen.",
+    "dismiss": "Ausblenden",
+    "emptyText": "Erinnerungen an ablaufende Nachweise und an Prüfungen erscheinen hier.",
+    "emptyTitle": "Keine Benachrichtigungen",
+    "expired": "{{credential}} von {{worker}} ist am {{date}} abgelaufen.",
+    "expiredOwn": "Ihr Nachweis {{credential}} ist am {{date}} abgelaufen. Laden Sie einen neuen hoch, um freigegeben zu bleiben.",
+    "expiring_one": "{{credential}} von {{worker}} läuft in {{count}} Tag ab ({{date}}).",
+    "expiring_other": "{{credential}} von {{worker}} läuft in {{count}} Tagen ab ({{date}}).",
+    "expiringOwn_one": "Ihr Nachweis {{credential}} läuft in {{count}} Tag ab ({{date}}).",
+    "expiringOwn_other": "Ihr Nachweis {{credential}} läuft in {{count}} Tagen ab ({{date}}).",
+    "new": "Neu",
+    "openCard": "Meinen Ausweis öffnen",
+    "openProfile": "Nachweise aktualisieren",
+    "openReviews": "Prüfungen öffnen",
+    "openWorkers": "Mitarbeitende öffnen",
+    "reviews_one": "{{count}} Eintrag wartet auf Prüfung.",
+    "reviews_other": "{{count}} Einträge warten auf Prüfung.",
+    "subtitle": "Erinnerungen 30 Tage und 7 Tage vor sowie am Tag des Ablaufs eines Nachweises.",
+    "title": "Benachrichtigungen"
+  },
+  "settings": {
+    "account": "Konto",
+    "anonymous": "Demo-Konto (ohne E-Mail)",
+    "company": "Unternehmen",
+    "delete": "Mein Konto löschen",
+    "deleteConfirmText": "Ihr Konto und alles, was damit verknüpft ist, wird endgültig gelöscht. Geben Sie zur Bestätigung unten {{word}} ein.",
+    "deleteConfirmTitle": "Konto löschen?",
+    "deleteForever": "Endgültig löschen",
+    "deleteText": "Löscht Ihre Anmeldung, Ihr Mitarbeiterprofil, Foto, Nachweise und Ausweis. Einlasskontrollen bleiben ohne Ihren Namen im Protokoll Ihres Unternehmens.",
+    "deleteTextAdmin": "Wenn Sie die einzige Person in Ihrem Unternehmen sind, wird das gesamte Unternehmen gelöscht. Sind noch andere da, machen Sie zuerst jemand anderen zum Admin.",
+    "deleteTitle": "Konto löschen",
+    "deleteWord": "LÖSCHEN",
+    "deleted": "Ihr Konto wurde gelöscht.",
+    "display": "Darstellung",
+    "email": "E-Mail",
+    "export": "Meine Daten herunterladen (JSON)",
+    "lastAdmin": "Sie sind der letzte Admin. Machen Sie zuerst unter Einrichtung → Personen jemand anderen zum Admin.",
+    "notRemembered": "Ihr Design wird auf diesem Gerät nicht gespeichert, da Einstellungen in den Cookie-Einstellungen deaktiviert sind.",
+    "privacy": "Datenschutz und Ihre Daten",
+    "privacyText": "Ändern Sie, was dieses Gerät speichert, oder laden Sie alles herunter, was Passwerk über Sie gespeichert hat.",
+    "role": "Rolle",
+    "subtitle": "Ihre Sprache, Ihr Design und Ihre Daten.",
+    "title": "Einstellungen",
+    "typeWord": "Geben Sie {{word}} ein"
+  },
+  "landing": {
+    "ctaDemo": "Live-Demo ausprobieren",
+    "ctaNote": "Die Demo braucht keine Registrierung. Sie erstellt ein privates, fiktives Unternehmen, das nach 24 Stunden gelöscht wird.",
+    "ctaStart": "Ihr Unternehmen anlegen",
+    "eyebrow": "Personalausweise für Bau- und Industriestellen",
+    "sampleCaption": "Beispielausweis einer fiktiven Person. Tippen Sie darauf, um den QR-Code auf der Rückseite zu sehen.",
+    "subtitle": "Passwerk bündelt die Nachweise jedes Mitarbeiters an einem Ort, druckt einen Fotoausweis mit QR-Code und sagt dem Eingang in zwei Sekunden, ob die Person heute für diese Baustelle freigegeben ist.",
+    "title": "Wissen, wer freigegeben ist, bevor jemand die Baustelle betritt",
+    "titleTag": "Personalausweise mit Echtzeit-Compliance",
+    "faq": {
+      "title": "Fragen",
+      "items": [
+        {
+          "q": "Was steckt im QR-Code?",
+          "a": "Nur ein zufälliger Link. Der Code selbst enthält keinen Namen, keinen Nachweis und keine personenbezogenen Daten. Wird der Ausweis neu ausgestellt, funktioniert der alte Link nicht mehr."
+        },
+        {
+          "q": "Was sieht jemand, der einen Ausweis scannt?",
+          "a": "Jeder sieht freigegeben oder nicht freigegeben, den Namen, das Foto, das Gewerk, den Arbeitgeber und das Ablaufdatum des Ausweises. Nachweise, Gründe und weitere Details sehen nur Mitarbeitende des Unternehmens, das den Ausweis ausgestellt hat."
+        },
+        {
+          "q": "Müssen Einlasskontrollen eine App installieren?",
+          "a": "Nein. Der Scanner läuft im Browser des Handys. Mit jeder Handykamera lässt sich auch die öffentliche Prüfseite öffnen."
+        },
+        {
+          "q": "Was passiert, wenn ein Ausweis verloren geht?",
+          "a": "Ein Admin pausiert oder ersetzt ihn mit wenigen Klicks. Ein neu ausgestellter Ausweis behält dieselbe Ausweisnummer, erhält einen neuen QR-Code, und der alte funktioniert sofort nicht mehr."
+        },
+        {
+          "q": "Wie werden Mitarbeitende aufgenommen?",
+          "a": "Mit einem persönlichen Einladungslink oder einem Beitrittscode des Unternehmens, auch als druckbares QR-Plakat. Die Mitarbeitenden laden ihr Foto und ihre Nachweise selbst hoch, die Bauleitung genehmigt sie."
+        },
+        {
+          "q": "Können Mitarbeitende ihre Daten einsehen und löschen?",
+          "a": "Ja. Jede Person kann alle ihre Daten als JSON herunterladen und in den Einstellungen ihr Konto löschen. Mitarbeitende sehen außerdem, wann ihr Ausweis kontrolliert wurde und von wem."
+        },
+        {
+          "q": "Sind die Preise echt?",
+          "a": "Nein. Passwerk ist ein funktionierendes Produkt, das als Portfolioprojekt entstanden ist. Die Preise auf dieser Seite sind Beispiele, die zeigen, wie eine Abrechnung pro Mitarbeiter aussehen könnte."
+        }
+      ]
+    },
+    "features": {
+      "subtitle": "Echte Screenshots aus dem Demo-Unternehmen.",
+      "title": "Alles, was das Baubüro braucht",
+      "access-log": {
+        "alt": "Tabelle des Zutrittsprotokolls, gefiltert nach Baustelle und Datum",
+        "h": "Zutrittsprotokoll",
+        "p": "Wer wann welche Baustelle betreten hat, das Ergebnis und wer kontrolliert hat. Filtern Sie es und laden Sie es als CSV herunter."
+      },
+      "cards": {
+        "alt": "Seite zum Ausweisdruck mit ausgewählten Mitarbeitenden für einen A4-Bogen",
+        "h": "Druckfertige Ausweise",
+        "p": "Ausweise im ISO-ID-1-Format als PNG oder PDF oder A4-Bögen mit acht Ausweisen, Schnittmarken und gespiegelten Rückseiten."
+      },
+      "dashboard": {
+        "alt": "Übersicht mit Mitarbeitenden auf der Baustelle, ablaufenden Nachweisen und Abweisungen",
+        "h": "Übersicht",
+        "p": "Wer gerade auf der Baustelle ist, was in den nächsten 30 Tagen abläuft und was auf Prüfung wartet."
+      },
+      "reviews": {
+        "alt": "Prüfliste mit einem Nachweis, der auf Genehmigung wartet",
+        "h": "Prüfliste",
+        "p": "Genehmigen oder lehnen Sie Nachweise und Fotos ab. Ablehnungen brauchen einen Grund, damit die Person weiß, was zu korrigieren ist."
+      },
+      "scanner": {
+        "alt": "Handy-Scanner mit vollflächigem grünen Ergebnis „Freigegeben“",
+        "h": "Eingangsscanner",
+        "p": "Eine vollflächige grüne oder rote Antwort mit den Gründen, lesbar im Sonnenlicht und mit Handschuhen."
+      },
+      "worker": {
+        "alt": "Seite eines Mitarbeiters mit Nachweisen, Ausweis und Status pro Baustelle",
+        "h": "Mitarbeiterakte",
+        "p": "Nachweise, Ausweisverlauf und Status pro Baustelle auf einer Seite."
+      }
+    },
+    "final": {
+      "text": "Richten Sie Ihre Baustellen und Anforderungen an einem Nachmittag ein. Oder sehen Sie sich zuerst die Demo an.",
+      "title": "Machen Sie die Einlasskontrolle zur leichtesten Übung"
+    },
+    "how": {
+      "step": "Schritt {{n}}",
+      "title": "So funktioniert es",
+      "steps": [
+        {
+          "h": "Anforderungen festlegen",
+          "p": "Legen Sie Ihre Baustellen und Nachweisarten an und haken Sie an, welche Nachweise jedes Gewerk auf jeder Baustelle braucht."
+        },
+        {
+          "h": "Mitarbeitende aufnehmen",
+          "p": "Die Mitarbeitenden treten per Link oder Code bei, fügen ein Foto hinzu und laden Nachweise hoch. Sie genehmigen diese und drucken den Ausweis."
+        },
+        {
+          "h": "Am Eingang scannen",
+          "p": "Die Kontrolle scannt den Ausweis. Grün heißt: heute für diese Baustelle freigegeben; Rot zeigt genau, was fehlt."
+        }
+      ]
+    },
+    "phone": {
+      "caption": "Illustration: Das Handy einer Einlasskontrolle zeigt für die Beispielperson das grüne Ergebnis „Freigegeben“.",
+      "cleared": "Freigegeben",
+      "logEntry": "Zutritt erfassen"
+    },
+    "pricing": {
+      "example": "Beispielpreise: kein echtes Angebot",
+      "note": "Preise pro aktivem Mitarbeiter und Monat, zzgl. MwSt. Ein Mitarbeiter ist in einem Monat aktiv, wenn sein Ausweis mindestens einmal kontrolliert wurde.",
+      "title": "Preise",
+      "plans": [
+        {
+          "name": "Baustelle",
+          "price": 1.5,
+          "unit": "pro aktivem Mitarbeiter / Monat",
+          "features": [
+            "Eine Baustelle",
+            "Ausweise und Eingangsscanner",
+            "Erinnerungen an Nachweise",
+            "Zutrittsprotokoll für 12 Monate"
+          ]
+        },
+        {
+          "name": "Unternehmen",
+          "price": 2.5,
+          "unit": "pro aktivem Mitarbeiter / Monat",
+          "features": [
+            "Unbegrenzt viele Baustellen",
+            "Anforderungen pro Baustelle und Gewerk",
+            "Druckbögen für Ausweise",
+            "Zutrittsprotokoll bis zu 10 Jahre",
+            "Firmenlogo und Firmenfarbe"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Gruppe",
+          "price": 3.5,
+          "unit": "pro aktivem Mitarbeiter / Monat",
+          "features": [
+            "Alles aus Unternehmen",
+            "Mehrere Unternehmen unter einem Konto",
+            "Datenexport für Audits",
+            "Vorrangiger Support"
+          ]
+        }
+      ]
+    },
+    "problem": {
+      "title": "Das Problem am Eingang",
+      "items": [
+        {
+          "h": "Papier läuft nicht von selbst ab",
+          "p": "Ein laminierter Ausweis sieht am Tag nach dem Ablauf eines Sicherheitsnachweises genauso aus. Der Eingang kann das nicht erkennen."
+        },
+        {
+          "h": "Jede Baustelle braucht etwas anderes",
+          "p": "Heißarbeiten auf der einen Baustelle, Arbeiten in der Höhe auf der anderen. Das morgens um 6:30 Uhr von Hand zu prüfen, bedeutet Schlangen oder Raten."
+        },
+        {
+          "h": "Niemand weiß, wer auf der Baustelle ist",
+          "p": "Bei einem Vorfall ist die Liste derer, die hineingegangen sind, ein Klemmbrett, falls es überhaupt eine gibt."
+        }
+      ]
+    }
+  }
+}

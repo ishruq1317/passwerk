@@ -1,0 +1,923 @@
+{
+  "common": {
+    "actions": "Azioni",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "copied": "Copiato negli appunti",
+    "copy": "Copia",
+    "copyFailed": "Impossibile copiare. Seleziona il testo e copialo manualmente.",
+    "delete": "Elimina",
+    "deleted": "Eliminato",
+    "language": "Lingua",
+    "save": "Salva",
+    "saved": "Salvato",
+    "skip": "Vai al contenuto"
+  },
+  "nav": {
+    "accessLog": "Registro accessi",
+    "app": "App",
+    "cards": "Tesserini",
+    "countLabel_one": "{{count}} elemento in attesa",
+    "countLabel_other": "{{count}} elementi in attesa",
+    "dashboard": "Dashboard",
+    "faq": "FAQ",
+    "history": "I miei accessi",
+    "home": "Home di Passwerk",
+    "main": "Principale",
+    "myCard": "Il mio tesserino",
+    "notifications": "Notifiche",
+    "notificationsCount_one": "Notifiche, {{count}} non letta",
+    "notificationsCount_other": "Notifiche, {{count}} non lette",
+    "openApp": "Apri l'app",
+    "openMenu": "Apri il menu",
+    "pricing": "Prezzi",
+    "profile": "Profilo e attestati",
+    "reviews": "Verifiche",
+    "scan": "Scansiona",
+    "settings": "Impostazioni",
+    "setup": "Configurazione",
+    "signOut": "Esci",
+    "start": "Inizia",
+    "workers": "Lavoratori"
+  },
+  "footer": {
+    "cookieSettings": "Impostazioni cookie",
+    "label": "Note legali"
+  },
+  "legal": {
+    "cookies": "Cookie Policy",
+    "imprint": "Note legali",
+    "privacy": "Informativa sulla privacy",
+    "terms": "Termini"
+  },
+  "theme": {
+    "dark": "Scuro",
+    "label": "Tema",
+    "light": "Chiaro",
+    "system": "Sistema"
+  },
+  "roles": {
+    "admin": "Amministratore",
+    "checker": "Controllo accessi",
+    "manager": "Responsabile di cantiere",
+    "worker": "Lavoratore"
+  },
+  "workerType": {
+    "contractor": "Appaltatore",
+    "employee": "Dipendente",
+    "visitor": "Visitatore"
+  },
+  "status": {
+    "blocked": "Bloccato",
+    "clear": "Autorizzato",
+    "expiring": "In scadenza",
+    "suspended": "Sospeso"
+  },
+  "reasons": {
+    "card_expired": "Il tesserino è scaduto il {{date}}",
+    "card_revoked": "Il tesserino è stato revocato",
+    "card_suspended": "Il tesserino è sospeso",
+    "expired": "{{credential}}: scaduto il {{date}}",
+    "expiring": "{{credential}}: scade il {{date}}",
+    "missing": "Manca: {{credential}}",
+    "no_card": "Nessun tesserino emesso",
+    "pending": "{{credential}}: in attesa di verifica",
+    "rejected": "{{credential}}: rifiutato"
+  },
+  "errors": {
+    "already_member": "Questo account appartiene già a un'azienda.",
+    "card_revoked": "Un tesserino revocato non può essere modificato. Emettine uno nuovo.",
+    "crashText": "Qualcosa è andato storto in questa pagina. Ricarica e riprova.",
+    "crashTitle": "Questa pagina ha smesso di funzionare",
+    "demo_only": "Funziona solo nella demo.",
+    "email": "Inserisci un indirizzo email valido.",
+    "forbidden": "Non hai i permessi per farlo.",
+    "generic": "Qualcosa è andato storto. Riprova.",
+    "goHome": "Vai alla pagina iniziale",
+    "invalid_code": "Questo codice di accesso non è valido. Controllalo con l'ufficio di cantiere.",
+    "invalid_date": "Controlla la data.",
+    "invalid_invite": "Questo link d'invito non è valido o è scaduto.",
+    "last_admin": "Sei l'ultimo amministratore. Nomina prima un altro amministratore.",
+    "nameShort": "Inserisci almeno 2 caratteri.",
+    "network": "Nessuna connessione. Controlla la rete e riprova.",
+    "notFoundText": "La pagina che cerchi non esiste o è stata spostata.",
+    "notFoundTitle": "Pagina non trovata",
+    "rate_limit": "Troppi tentativi. Aspetta un minuto e riprova.",
+    "reload": "Ricarica",
+    "required": "Questo campo è obbligatorio.",
+    "tooLong": "Il testo è troppo lungo."
+  },
+  "v": {
+    "companyMin": "Inserisci il nome della tua azienda (almeno 2 caratteri).",
+    "date": "Inserisci una data valida.",
+    "email": "Inserisci un indirizzo email valido.",
+    "emailRequired": "Inserisci il tuo indirizzo email.",
+    "expiresBeforeIssued": "La data di scadenza deve essere successiva alla data di rilascio.",
+    "issuedFuture": "La data di rilascio non può essere nel futuro.",
+    "joinCode": "Un codice di accesso è composto da 8 lettere e numeri.",
+    "nameMin": "Inserisci il tuo nome e cognome.",
+    "passwordMax": "Usa al massimo 72 caratteri.",
+    "passwordMin": "Usa almeno 10 caratteri.",
+    "passwordRequired": "Inserisci la tua password.",
+    "pickType": "Scegli un tipo di attestato.",
+    "reasonRequired": "Indica un motivo, così il lavoratore sa cosa correggere.",
+    "terms": "Per continuare accetta i Termini e l'Informativa sulla privacy.",
+    "tooLong": "Il testo è troppo lungo."
+  },
+  "consent": {
+    "acceptAll": "Accetta tutti",
+    "customise": "Scegli",
+    "description": "Memorizziamo solo ciò che serve al funzionamento del sito. Con il tuo consenso ricordiamo anche il tema e l'ultimo varco e, se attivato, contiamo le visite senza cookie. Puoi cambiare scelta in qualsiasi momento da Impostazioni cookie.",
+    "moreTitle": "Ulteriori informazioni",
+    "prefsIntro": "Scegli cosa può memorizzare Passwerk su questo dispositivo. Gli elementi necessari sono sempre attivi, perché senza di essi l'accesso e questa scelta non funzionerebbero.",
+    "prefsTitle": "Impostazioni cookie",
+    "rejectAll": "Rifiuta tutti",
+    "save": "Salva le mie scelte",
+    "title": "La tua privacy",
+    "categories": {
+      "analytics": {
+        "description": "Conta le visite alle pagine con Plausible, senza cookie e senza dati personali, così possiamo vedere quali pagine vengono usate.",
+        "title": "Statistiche"
+      },
+      "necessary": {
+        "description": "Ti mantiene connesso, ricorda la tua lingua e questa scelta. Sempre attivi.",
+        "title": "Necessari"
+      },
+      "preferences": {
+        "description": "Ricorda il tuo tema e l'ultimo varco in cui hai effettuato controlli.",
+        "title": "Preferenze"
+      }
+    },
+    "items": {
+      "analytics": {
+        "lifetime": "Non memorizzato",
+        "purpose": "Conteggio anonimo delle visite"
+      },
+      "consent": {
+        "lifetime": "6 mesi",
+        "purpose": "Memorizza le tue scelte sui cookie"
+      },
+      "language": {
+        "lifetime": "Fino alla cancellazione",
+        "purpose": "Ricorda la lingua scelta"
+      },
+      "session": {
+        "lifetime": "Fino alla disconnessione",
+        "purpose": "Ti mantiene connesso"
+      },
+      "site": {
+        "lifetime": "Fino alla cancellazione",
+        "purpose": "Ricorda l'ultimo varco in cui hai effettuato controlli"
+      },
+      "theme": {
+        "lifetime": "Fino alla cancellazione",
+        "purpose": "Ricorda il tema chiaro o scuro"
+      }
+    },
+    "kind": {
+      "cookie": "Cookie",
+      "localStorage": "Local storage"
+    },
+    "table": {
+      "lifetime": "Conservato per",
+      "name": "Nome",
+      "provider": "Fornitore",
+      "purpose": "Finalità",
+      "type": "Tipo"
+    }
+  },
+  "cookiePolicy": {
+    "intro": "Questa pagina elenca tutto ciò che Passwerk memorizza sul tuo dispositivo, perché e per quanto tempo. È generata dallo stesso elenco che alimenta il banner dei cookie, quindi i due coincidono sempre.",
+    "noThirdParty": "Passwerk non carica pubblicità, widget dei social media né pixel di tracciamento.",
+    "version": "Versione {{version}}"
+  },
+  "auth": {
+    "backToLogin": "Torna all'accesso",
+    "badCredentials": "Email o password errata.",
+    "capsLock": "Bloc Maiusc attivo",
+    "company": "Nome dell'azienda",
+    "createCompany": "Crea azienda",
+    "creating": "Creazione in corso…",
+    "email": "Email",
+    "forgot": "Password dimenticata?",
+    "forgotSubtitle": "Inserisci la tua email e ti invieremo un link per scegliere una nuova password.",
+    "forgotTitle": "Reimposta la password",
+    "google": "Continua con Google",
+    "haveAccount": "Hai già un account?",
+    "hidePassword": "Nascondi password",
+    "loginSubtitle": "Accedi per controllare i tesserini, gestire i tuoi lavoratori o mostrare il tuo tesserino.",
+    "loginTitle": "Accedi",
+    "magicLink": "Inviami un link di accesso via email",
+    "magicSent": "Controlla la posta: ti abbiamo inviato un link di accesso.",
+    "newPassword": "Nuova password",
+    "noAccount": "Sei nuovo su Passwerk?",
+    "noSmtpNote": "L'invio delle email di reimpostazione della password è disattivato in questa installazione. Chiedi aiuto all'amministratore della tua azienda.",
+    "notConfigured": "Questa installazione non è ancora collegata al suo database. Accesso e demo non sono disponibili per ora.",
+    "password": "Password",
+    "passwordChanged": "La tua password è stata cambiata.",
+    "passwordHint": "Almeno 10 caratteri. Una frase breve è facile da ricordare.",
+    "promise": "Un tesserino per ogni lavoratore. Al varco, una risposta verde o rossa in due secondi.",
+    "resend": "Invia di nuovo",
+    "resent": "Inviato di nuovo.",
+    "resetExpired": "Questo link di reimpostazione è scaduto. Richiedine uno nuovo.",
+    "resetSent": "Se esiste un account con questo indirizzo, un link di reimpostazione è in arrivo.",
+    "resetTitle": "Scegli una nuova password",
+    "sampleCard": "Tesserino di esempio di un lavoratore fittizio",
+    "savePassword": "Salva password",
+    "sendReset": "Invia link di reimpostazione",
+    "showPassword": "Mostra password",
+    "signIn": "Accedi",
+    "signingIn": "Accesso in corso…",
+    "signupFailed": "Non siamo riusciti a creare il tuo account. Riprova.",
+    "signupSubtitle": "Sarai il primo amministratore. Potrai invitare il tuo team in seguito.",
+    "signupTitle": "Crea la tua azienda",
+    "strengthLabel": "Sicurezza della password",
+    "verifyText": "Abbiamo inviato un link di conferma a {{email}}. Aprilo per completare la registrazione.",
+    "verifyTitle": "Conferma la tua email",
+    "workEmail": "Email di lavoro",
+    "workerHint": "Ti unisci come lavoratore? Usa il link d'invito o il codice di accesso dell'ufficio di cantiere.",
+    "strength": {
+      "0": "Troppo corta",
+      "1": "Debole",
+      "2": "Discreta",
+      "3": "Buona",
+      "4": "Forte"
+    }
+  },
+  "welcome": {
+    "haveCode": "Hai un codice di accesso dall'ufficio di cantiere?",
+    "subtitle": "Il tuo account è pronto ma non è ancora collegato a un'azienda.",
+    "title": "Benvenuto su Passwerk",
+    "useCode": "Entra con il codice"
+  },
+  "join": {
+    "fullName": "Nome e cognome",
+    "fullNameHint": "Come deve comparire sul tuo tesserino.",
+    "invalidCode": "Questo codice di accesso non esiste. Controllalo con l'ufficio di cantiere.",
+    "invalidInvite": "Questo link d'invito non è valido o è scaduto. Richiedine uno nuovo.",
+    "invalidTitle": "Link non valido",
+    "submit": "Entra",
+    "subtitle": "Stai entrando come {{role}}. Poi aggiungerai la tua foto e i tuoi attestati.",
+    "subtitleStaff": "Stai entrando come {{role}}.",
+    "title": "Entra in {{org}}"
+  },
+  "demo": {
+    "badge": "Demo",
+    "leave": "Esci dalla demo",
+    "notice": "Sei in un'azienda demo con persone fittizie. Viene eliminata dopo 24 ore.",
+    "text": "Prova Passwerk con un'azienda fittizia. Nessuna registrazione; la tua demo è privata e viene eliminata dopo 24 ore.",
+    "title": "Prova la demo",
+    "as": {
+      "admin": "Come amministratore",
+      "checker": "Come addetto al controllo accessi",
+      "worker": "Come lavoratore"
+    }
+  },
+  "palette": {
+    "cards": "Tesserini",
+    "description": "Cerca pagine, lavoratori, cantieri e tesserini",
+    "empty": "Nessun risultato.",
+    "pages": "Pagine",
+    "placeholder": "Cerca…",
+    "sites": "Cantieri",
+    "title": "Cerca",
+    "trigger": "Cerca",
+    "workers": "Lavoratori"
+  },
+  "dashboard": {
+    "complianceHint_one": "su {{count}} lavoratore con tesserino",
+    "complianceHint_other": "su {{count}} lavoratori con tesserino",
+    "complianceRate": "Autorizzati oggi",
+    "emptyAction": "Avvia la configurazione",
+    "emptyText": "Aggiungi i tuoi cantieri, i tipi di attestato e i requisiti, poi invita i primi lavoratori.",
+    "emptyTitle": "Ancora niente qui",
+    "expiring": "In scadenza entro 30 giorni",
+    "expiringHint": "attestati",
+    "expiringList": "In scadenza",
+    "noRefusals": "Nessun accesso negato negli ultimi 7 giorni.",
+    "nobodyOnSite": "Al momento nessuno è registrato in ingresso.",
+    "onSite": "Presenti in cantiere",
+    "onSiteHint": "entrati, non ancora usciti",
+    "onSiteList": "Presenti in cantiere",
+    "pending": "In attesa di verifica",
+    "pendingHint": "attestati e foto",
+    "refusals": "Accessi negati al varco, ultimi 7 giorni",
+    "subtitle": "Oggi, su tutti i tuoi cantieri.",
+    "title": "Dashboard"
+  },
+  "workers": {
+    "add": "Aggiungi lavoratore",
+    "addHelp": "Aggiungi una persona che non ha ancora un account. Potrai inviarle un invito più tardi.",
+    "addTitle": "Aggiungi un lavoratore",
+    "assignment": "Assegnazione",
+    "card": "Tesserino",
+    "clearFilters": "Azzera i filtri",
+    "delete": "Elimina lavoratore",
+    "deleteText": "Il profilo, gli attestati e il tesserino vengono eliminati. Le voci del registro accessi restano, senza il collegamento a questa persona.",
+    "deleteTitle": "Eliminare {{name}}?",
+    "deleted": "Lavoratore eliminato",
+    "emailOptional": "Email (facoltativa)",
+    "employer": "Datore di lavoro",
+    "emptyText": "Invita i lavoratori con un link o un codice di accesso, oppure aggiungili tu.",
+    "emptyTitle": "Ancora nessun lavoratore",
+    "filter": "Filtra per stato",
+    "invite": "Invita lavoratori",
+    "name": "Nome",
+    "noCard": "Nessun tesserino",
+    "noMatchText": "Prova un'altra ricerca o azzera i filtri.",
+    "noMatchTitle": "Nessun lavoratore corrisponde",
+    "noSites": "Aggiungi un cantiere in Configurazione per vedere lo stato per cantiere.",
+    "notFound": "Questo lavoratore non esiste o appartiene a un'altra azienda.",
+    "perSite": "Stato per cantiere",
+    "recentAccess": "Controlli recenti al varco",
+    "search": "Cerca per nome, datore di lavoro, mansione o ID",
+    "status": "Stato",
+    "subtitle": "Tutte le persone con un profilo nella tua azienda.",
+    "title": "Lavoratori",
+    "trade": "Mansione",
+    "type": "Tipo",
+    "filters": {
+      "all": "Tutti gli stati",
+      "blocked": "Bloccato",
+      "clear": "Autorizzato",
+      "expiring": "In scadenza",
+      "nocard": "Nessun tesserino",
+      "suspended": "Sospeso"
+    }
+  },
+  "card": {
+    "backLabel": "Retro del tesserino",
+    "frontLabel": "Fronte del tesserino di {{name}}",
+    "idCard": "Tesserino di riconoscimento",
+    "idNumber": "Numero ID",
+    "ifFound": "In caso di ritrovamento, restituire a",
+    "issue": "Emetti tesserino",
+    "issued": "Tesserino emesso",
+    "issuedBy": "Emesso da",
+    "noPhotoWarning": "Questo lavoratore non ha ancora una foto approvata. Il tesserino mostrerà un segnaposto.",
+    "noneStaff": "Ancora nessun tesserino. Emettilo quando il profilo è completo.",
+    "orVisit": "oppure visita",
+    "pdfPrint": "PDF per la stampa",
+    "qrAdminsOnly": "Solo gli amministratori e il lavoratore possono vedere il codice QR.",
+    "qrPending": "Codice QR non disponibile",
+    "reactivate": "Riattiva",
+    "reactivated": "Tesserino riattivato",
+    "reissue": "Riemetti",
+    "reissueText": "Il numero ID resta lo stesso. Il vecchio codice QR smette subito di funzionare e ne viene creato uno nuovo. Stampa e consegna il nuovo tesserino.",
+    "reissueTitle": "Riemettere il tesserino {{id}}?",
+    "reissued": "Tesserino riemesso con un nuovo codice QR",
+    "revoke": "Revoca",
+    "revokeText": "Il tesserino di {{name}} smette di funzionare definitivamente. L'azione non si può annullare; potrai emettere un nuovo tesserino in seguito.",
+    "revokeTitle": "Revocare il tesserino {{id}}?",
+    "revoked": "Tesserino revocato",
+    "scanForStatus": "Scansiona per lo stato in tempo reale",
+    "showBack": "Mostra il retro del tesserino",
+    "showFront": "Mostra il fronte del tesserino",
+    "statusLine": "{{status}} · emesso il {{date}}",
+    "suspend": "Sospendi",
+    "suspendText": "{{name}} risulterà non autorizzato a ogni varco finché non riattivi il tesserino.",
+    "suspendTitle": "Sospendere il tesserino {{id}}?",
+    "suspended": "Tesserino sospeso",
+    "tapToFlip": "Tocca il tesserino per girarlo",
+    "title": "Tesserino di riconoscimento",
+    "validUntil": "Valido fino al",
+    "validUntilInput": "Valido fino al",
+    "status": {
+      "active": "Attivo",
+      "revoked": "Revocato",
+      "suspended": "Sospeso"
+    }
+  },
+  "cards": {
+    "cardStatus": "Tesserino",
+    "emptyText": "Emetti i tesserini dalla pagina di un lavoratore quando il suo profilo è completo.",
+    "emptyTitle": "Ancora nessun tesserino",
+    "goWorkers": "Vai ai lavoratori",
+    "managerNote": "Solo gli amministratori possono stampare i tesserini, perché la stampa contiene il codice QR.",
+    "printSheet_one": "Stampa foglio ({{count}} tesserino)",
+    "printSheet_other": "Stampa foglio ({{count}} tesserini)",
+    "select": "Seleziona {{name}}",
+    "selectAll": "Seleziona tutti",
+    "subtitle": "Stampa fogli A4 da 8 tesserini, fronti e retri speculari, con crocini di taglio.",
+    "title": "Tesserini"
+  },
+  "credentials": {
+    "add": "Aggiungi attestato",
+    "addHelp": "Carica una foto o un PDF dell'attestato. Un responsabile lo verifica prima che venga considerato valido.",
+    "addTitle": "Aggiungi un attestato",
+    "emptyStaff": "Nessun attestato caricato.",
+    "emptyTitle": "Ancora nessun attestato",
+    "emptyWorker": "Aggiungi gli attestati richiesti dalla tua mansione. Qui sopra vedrai cosa manca.",
+    "expiredOn": "scaduto il {{date}}",
+    "expires": "Data di scadenza",
+    "expiresHint": "Lascia vuoto se non scade mai.",
+    "expiresOn": "scade il {{date}}",
+    "file": "File dell'attestato",
+    "fileHint": "JPEG, PNG, WebP o PDF, fino a 10 MB. I metadati della foto, come la posizione, vengono rimossi.",
+    "fileOptional": "File dell'attestato (facoltativo per questo tipo)",
+    "issued": "Data di rilascio",
+    "issuedOn": "rilasciato il {{date}}",
+    "noExpiry": "senza scadenza",
+    "pickType": "Scegli un tipo",
+    "rejectedBecause": "Rifiutato: {{reason}}",
+    "submit": "Invia per la verifica",
+    "submitted": "Inviato per la verifica",
+    "type": "Tipo di attestato",
+    "view": "Visualizza il file",
+    "withdraw": "Ritira {{name}}",
+    "withdrawn": "Attestato ritirato"
+  },
+  "review": {
+    "approve": "Approva",
+    "approved": "Approvato",
+    "emptyText": "Qui compaiono i nuovi attestati e le nuove foto da verificare.",
+    "emptyTitle": "Tutto in ordine",
+    "noFile": "Nessun file allegato",
+    "photoDetail": "Controlla che il volto sia ben visibile e corrisponda alla persona.",
+    "photoTitle": "Foto del tesserino",
+    "reason": "Motivo",
+    "reject": "Rifiuta",
+    "rejectHelp": "Il lavoratore vede questo motivo e può caricare di nuovo il documento.",
+    "rejectPhotoTitle": "Rifiutare la foto di {{name}}?",
+    "rejectTitle": "Rifiutare {{name}}?",
+    "rejected": "Rifiutato",
+    "submitted": "Inviato il {{date}}",
+    "subtitle": "Attestati e foto in attesa di una decisione, dal più vecchio.",
+    "title": "Verifiche",
+    "status": {
+      "approved": "Approvato",
+      "pending": "In attesa di verifica",
+      "rejected": "Rifiutato"
+    }
+  },
+  "setup": {
+    "add": "Aggiungi",
+    "checklist": "Passaggi di configurazione",
+    "deleteLabel": "Elimina {{name}}",
+    "deleteTitle": "Eliminare {{name}}?",
+    "new": "Nuovo",
+    "stepDone": "fatto",
+    "stepTodo": "da fare",
+    "subtitle": "Configura la tua azienda una volta sola. Le modifiche valgono subito a ogni varco.",
+    "title": "Configurazione",
+    "company": {
+      "accent": "Colore principale",
+      "accentInvalid": "Usa un colore come #2F5BFF.",
+      "accentLow": "Questo colore è troppo chiaro per il testo su un tesserino bianco. I tesserini useranno inchiostro scuro.",
+      "accentPicker": "Scegli il colore principale",
+      "logo": "Logo",
+      "logoAlt": "Logo di {{name}}",
+      "logoHint": "PNG, JPEG o WebP, fino a 1 MB. Compare sui tesserini e nella pagina di verifica.",
+      "logoSaved": "Logo salvato",
+      "logoSize": "Il logo deve pesare al massimo 1 MB.",
+      "logoType": "Usa un file PNG, JPEG o WebP.",
+      "lostCard": "Contatto per tesserino smarrito",
+      "lostCardHint": "Stampato sul retro di ogni tesserino, ad esempio un numero di telefono o un'email.",
+      "name": "Nome dell'azienda",
+      "removeLogo": "Rimuovi logo",
+      "retention": "Conserva il registro accessi per (mesi)",
+      "retentionHint": "Le voci più vecchie vengono eliminate automaticamente. Predefinito: 12 mesi.",
+      "retentionInvalid": "Inserisci un numero da 1 a 120.",
+      "uploadLogo": "Carica logo"
+    },
+    "deleteText": {
+      "credential_types": "Vengono eliminati anche i requisiti e gli attestati caricati di questo tipo.",
+      "sites": "I suoi requisiti vengono eliminati. Le voci del registro accessi restano, senza il cantiere.",
+      "trades": "I suoi requisiti vengono eliminati. I lavoratori con questa mansione mantengono il profilo, senza mansione."
+    },
+    "join": {
+      "copy": "Copia il link di accesso",
+      "create": "Crea codice di accesso",
+      "help": "Chiunque abbia questo codice può entrare nella tua azienda come lavoratore. Appendi il poster nell'ufficio di cantiere o invia il link.",
+      "none": "Non c'è nessun codice di accesso. Creane uno per permettere ai lavoratori di registrarsi da soli.",
+      "posterCode": "Oppure registrati su {{site}} e inserisci questo codice:",
+      "posterText": "Inquadra con la fotocamera del telefono, crea il tuo account e carica i tuoi attestati. Riceverai il tuo tesserino dopo la verifica.",
+      "posterTitle": "Entra in {{name}} su Passwerk",
+      "print": "Stampa poster",
+      "qrAlt": "Codice QR con il link di accesso",
+      "regen": "Nuovo codice",
+      "regenText": "Il codice attuale e il poster smettono subito di funzionare. Chi è già entrato non è interessato.",
+      "regenTitle": "Creare un nuovo codice di accesso?",
+      "regenerated": "Nuovo codice di accesso creato"
+    },
+    "people": {
+      "anyone": "Chiunque abbia il link",
+      "copyLink": "Copia link",
+      "createLink": "Crea link d'invito",
+      "email": "Email",
+      "emailOptional": "Facoltativo: solo questo indirizzo potrà usare il link",
+      "expires": "scade il {{date}}",
+      "inviteHelp": "Crea un link d'invito personale e invialo come preferisci. I link funzionano una sola volta e scadono dopo 14 giorni.",
+      "inviteTitle": "Invita qualcuno",
+      "language": "La sua lingua",
+      "linkReady": "Link d'invito copiato:",
+      "members": "Persone con accesso",
+      "noPending": "Nessun invito in sospeso.",
+      "pending": "Inviti in sospeso",
+      "remove": "Rimuovi accesso",
+      "removeLabel": "Rimuovi l'accesso di {{name}}",
+      "removeText": "Non potrà più accedere alla tua azienda. Il profilo e il tesserino di un lavoratore restano finché non li elimini.",
+      "removeTitle": "Rimuovere l'accesso di {{name}}?",
+      "revoke": "Revoca",
+      "revokeText": "Il link smette subito di funzionare.",
+      "revokeTitle": "Revocare questo invito?",
+      "role": "Ruolo",
+      "roleOf": "Ruolo di {{name}}",
+      "unnamed": "Account senza nome",
+      "you": "tu"
+    },
+    "requirements": {
+      "caption": "Attestati richiesti per mansione presso {{site}}",
+      "cell": "{{trade}} richiede {{type}}",
+      "copied": "Requisiti copiati",
+      "copy": "Copia questi requisiti su un altro cantiere…",
+      "help": "Spunta ciò che ogni mansione richiede in questo cantiere. Un lavoratore è autorizzato solo quando ogni attestato spuntato è approvato e valido.",
+      "needAll": "Aggiungi prima almeno un cantiere, una mansione e un tipo di attestato.",
+      "site": "Cantiere",
+      "trade": "Mansione"
+    },
+    "sites": {
+      "address": "Indirizzo",
+      "empty": "Ancora nessun cantiere. Aggiungi il primo qui sotto.",
+      "name": "Nome del cantiere"
+    },
+    "step": {
+      "people": "Invita lavoratori",
+      "requirements": "Imposta i requisiti",
+      "sites": "Aggiungi cantieri",
+      "types": "Aggiungi tipi di attestato"
+    },
+    "tabs": {
+      "company": "Azienda",
+      "join": "Codice di accesso",
+      "people": "Persone",
+      "requirements": "Mansioni e requisiti",
+      "sites": "Cantieri",
+      "types": "Tipi di attestato"
+    },
+    "trades": {
+      "empty": "Ancora nessuna mansione. Aggiungine una qui sotto.",
+      "name": "Mansione",
+      "title": "Mansioni"
+    },
+    "types": {
+      "category": "Categoria",
+      "empty": "Ancora nessun tipo di attestato. Aggiungine uno qui sotto.",
+      "evidence": "File obbligatorio",
+      "name": "Nome",
+      "validity": "Validità (mesi)",
+      "validityInvalid": "Inserisci un numero di mesi da 1 a 240, oppure lascia vuoto."
+    }
+  },
+  "log": {
+    "allResults": "Tutti gli esiti",
+    "allSites": "Tutti i cantieri",
+    "checker": "Controllato da",
+    "checkerSubtitle": "I controlli che hai registrato.",
+    "csv": "Scarica CSV",
+    "direction": "Direzione",
+    "emptyOwn": "I controlli al varco compariranno qui.",
+    "emptyText": "Le voci compaiono qui quando un addetto registra un ingresso o un'uscita.",
+    "emptyTitle": "Nessuna voce in questo periodo",
+    "from": "Dal",
+    "goScan": "Apri lo scanner",
+    "historySubtitle": "Ogni volta che il tuo tesserino è stato controllato a un varco, e da chi.",
+    "historyTitle": "I miei accessi",
+    "reasons": "Motivi",
+    "result": "Esito",
+    "site": "Cantiere",
+    "subtitle": "Chi è entrato in quale cantiere, quando, con quale esito e chi ha controllato.",
+    "time": "Ora",
+    "title": "Registro accessi",
+    "to": "Al",
+    "truncated": "Vengono mostrate le 1.000 voci più recenti. Restringi le date per vederne altre.",
+    "worker": "Lavoratore",
+    "you": "Tu",
+    "dir": {
+      "in": "Ingresso",
+      "out": "Uscita"
+    }
+  },
+  "scan": {
+    "addSite": "Aggiungi un cantiere",
+    "aim": "Inquadra il codice QR sul retro del tesserino",
+    "cameraLabel": "Vista della fotocamera",
+    "checking": "Controllo in corso…",
+    "demoHint": "Demo: prova uno di questi numeri ID:",
+    "demoHintChecker": "Nessun tesserino a portata di mano? Usa la ricerca manuale con un numero ID demo.",
+    "idHint": "Stampato sul fronte del tesserino, ad es. PW-7K4M-2Q9Z",
+    "idLabel": "Numero ID",
+    "invalidText": "Questo codice QR o numero ID non corrisponde a un tesserino valido. Non far entrare la persona.",
+    "logEntry": "Registra ingresso",
+    "logExit": "Registra uscita",
+    "loggedIn": "Ingresso registrato alle {{time}}",
+    "loggedOut": "Uscita registrata alle {{time}}",
+    "lookup": "Cerca",
+    "manual": "Inserisci numero ID",
+    "next": "Prossimo controllo",
+    "noSitesText": "Un addetto esegue le scansioni per un cantiere. Aggiungi il tuo primo cantiere in Configurazione.",
+    "noSitesTitle": "Ancora nessun cantiere",
+    "otherCompany": "Questo tesserino appartiene a un'altra azienda. Viene mostrato solo l'esito pubblico.",
+    "pickSite": "Scegli il cantiere del varco",
+    "site": "Cantiere",
+    "starting": "Avvio della fotocamera…",
+    "torch": "Torcia",
+    "useCamera": "Usa la fotocamera",
+    "camera": {
+      "denied": "L'accesso alla fotocamera è bloccato. Consentilo nelle impostazioni del browser, oppure inserisci il numero ID.",
+      "paused": "Fotocamera in pausa.",
+      "running": "Fotocamera attiva",
+      "starting": "Avvio della fotocamera…",
+      "unavailable": "Nessuna fotocamera trovata. Inserisci invece il numero ID."
+    },
+    "idError": {
+      "checksum": "Questo numero ID contiene un errore di battitura: l'ultimo carattere non corrisponde.",
+      "format": "Un numero ID ha questo aspetto: PW-XXXX-XXXX."
+    },
+    "result": {
+      "blocked": "Non autorizzato",
+      "clear": "Autorizzato",
+      "cleared": "Autorizzato",
+      "expiring": "Autorizzato, in scadenza",
+      "invalid": "Tesserino non valido",
+      "not_cleared": "Non autorizzato",
+      "suspended": "Tesserino sospeso"
+    }
+  },
+  "verify": {
+    "checkedAt": "Controllato {{time}}",
+    "employer": "Datore di lavoro",
+    "invalidText": "Questo link non corrisponde a un tesserino valido. Il tesserino potrebbe essere stato sostituito o ritirato.",
+    "issuedBy": "Tesserino emesso da {{org}}",
+    "name": "Nome",
+    "offline": "Impossibile controllare il tesserino. Verifica la connessione.",
+    "photoAlt": "Foto di {{name}}",
+    "privacy": "Questa pagina mostra solo ciò che serve a un varco. Gli attestati e i dati personali restano riservati.",
+    "retry": "Riprova",
+    "staffDetail": "Dettagli per la tua azienda",
+    "title": "Controllo del tesserino",
+    "trade": "Mansione",
+    "validUntil": "Tesserino valido fino al",
+    "status": {
+      "cleared": "Autorizzato",
+      "invalid": "Tesserino non valido",
+      "not_cleared": "Non autorizzato"
+    }
+  },
+  "myCard": {
+    "allGood": "Tutto in regola.",
+    "completeProfile": "Completa il tuo profilo",
+    "liveStatus": "Stato in tempo reale, lo stesso che vede l'addetto al controllo accessi",
+    "noneText": "Il tuo tesserino viene emesso quando la tua foto e i tuoi attestati sono approvati.",
+    "noneTitle": "Ancora nessun tesserino",
+    "present": "Mostra all'addetto",
+    "qrLabel": "Codice QR per i controlli al varco",
+    "subtitle": "Mostralo al varco, oppure lascia che l'addetto scansioni il tesserino stampato.",
+    "title": "Il mio tesserino",
+    "whoScanned": "Controlli recenti",
+    "photo": {
+      "approved": "Foto approvata",
+      "none": "Ancora nessuna foto",
+      "pending": "Foto in attesa di verifica",
+      "rejected": "Foto rifiutata"
+    }
+  },
+  "profile": {
+    "certificates": "Attestati",
+    "details": "Dati personali",
+    "employer": "Datore di lavoro",
+    "employerHint": "L'azienda per cui lavori, se non è il proprietario del cantiere.",
+    "needed": "Richiesti per la tua mansione",
+    "noTrade": "Scegli la tua mansione per vedere quali attestati ti servono.",
+    "photo": "Foto del tesserino",
+    "photoAlt": "La tua foto del tesserino",
+    "photoHelp": "Una foto nitida e recente del tuo volto, come una foto tessera. Viene verificata prima di comparire sul tesserino.",
+    "replacePhoto": "Sostituisci foto",
+    "status": "Stato",
+    "subtitle": "I tuoi dati, la tua foto e i tuoi attestati.",
+    "title": "Profilo e attestati",
+    "trade": "Mansione",
+    "tradeHint": "Da questa dipende quali attestati ti servono.",
+    "uploadPhoto": "Carica foto"
+  },
+  "upload": {
+    "badType": "Usa un file JPEG, PNG, WebP o PDF.",
+    "cropHelp": "Trascina per posizionare il volto dentro la guida. Usa il cursore per ingrandire.",
+    "cropTitle": "Ritaglia la tua foto",
+    "failed": "Caricamento non riuscito. Riprova.",
+    "fileRequired": "Aggiungi il file dell'attestato.",
+    "photoSaved": "Foto salvata. Sarà verificata a breve.",
+    "tooBig": "Questo file è troppo grande.",
+    "usePhoto": "Usa questa foto",
+    "zoom": "Zoom"
+  },
+  "notifications": {
+    "cardIssued": "Il tuo tesserino è stato emesso. Puoi mostrarlo da Il mio tesserino.",
+    "dismiss": "Nascondi",
+    "emptyText": "Qui compaiono i promemoria su attestati in scadenza e verifiche.",
+    "emptyTitle": "Nessuna notifica",
+    "expired": "{{credential}} di {{worker}} è scaduto il {{date}}.",
+    "expiredOwn": "Il tuo {{credential}} è scaduto il {{date}}. Caricane uno nuovo per restare autorizzato.",
+    "expiring_one": "{{credential}} di {{worker}} scade tra {{count}} giorno ({{date}}).",
+    "expiring_other": "{{credential}} di {{worker}} scade tra {{count}} giorni ({{date}}).",
+    "expiringOwn_one": "Il tuo {{credential}} scade tra {{count}} giorno ({{date}}).",
+    "expiringOwn_other": "Il tuo {{credential}} scade tra {{count}} giorni ({{date}}).",
+    "new": "Nuova",
+    "openCard": "Apri il mio tesserino",
+    "openProfile": "Aggiorna gli attestati",
+    "openReviews": "Apri le verifiche",
+    "openWorkers": "Apri i lavoratori",
+    "reviews_one": "{{count}} elemento è in attesa di verifica.",
+    "reviews_other": "{{count}} elementi sono in attesa di verifica.",
+    "subtitle": "Promemoria a 30 giorni, a 7 giorni e il giorno in cui un attestato scade.",
+    "title": "Notifiche"
+  },
+  "settings": {
+    "account": "Account",
+    "anonymous": "Account demo (senza email)",
+    "company": "Azienda",
+    "delete": "Elimina il mio account",
+    "deleteConfirmText": "Il tuo account e tutto ciò che vi è collegato vengono eliminati definitivamente. Per confermare, scrivi {{word}} qui sotto.",
+    "deleteConfirmTitle": "Eliminare il tuo account?",
+    "deleteForever": "Elimina definitivamente",
+    "deleteText": "Elimina il tuo accesso, il tuo profilo di lavoratore, la foto, gli attestati e il tesserino. I controlli al varco restano nel registro della tua azienda senza il tuo nome.",
+    "deleteTextAdmin": "Se sei l'unica persona della tua azienda, viene eliminata l'intera azienda. Se ci sono altre persone, nomina prima un altro amministratore.",
+    "deleteTitle": "Elimina account",
+    "deleteWord": "ELIMINA",
+    "deleted": "Il tuo account è stato eliminato.",
+    "display": "Visualizzazione",
+    "email": "Email",
+    "export": "Scarica i miei dati (JSON)",
+    "lastAdmin": "Sei l'ultimo amministratore. Nomina prima un altro amministratore in Configurazione → Persone.",
+    "notRemembered": "Il tuo tema non viene ricordato su questo dispositivo, perché le preferenze sono disattivate in Impostazioni cookie.",
+    "privacy": "Privacy e i tuoi dati",
+    "privacyText": "Cambia ciò che questo dispositivo memorizza, oppure scarica tutto ciò che Passwerk conserva su di te.",
+    "role": "Ruolo",
+    "subtitle": "La tua lingua, il tuo tema e i tuoi dati.",
+    "title": "Impostazioni",
+    "typeWord": "Scrivi {{word}}"
+  },
+  "landing": {
+    "ctaDemo": "Prova la demo dal vivo",
+    "ctaNote": "La demo non richiede registrazione. Crea un'azienda fittizia e privata che viene eliminata dopo 24 ore.",
+    "ctaStart": "Crea la tua azienda",
+    "eyebrow": "Identificazione dei lavoratori per cantieri e siti industriali",
+    "sampleCaption": "Tesserino di esempio di un lavoratore fittizio. Toccalo per vedere il codice QR sul retro.",
+    "subtitle": "Passwerk riunisce in un unico posto gli attestati di ogni lavoratore, stampa un tesserino con foto e codice QR e dice al varco in due secondi se quella persona è autorizzata a entrare oggi in questo cantiere.",
+    "title": "Sai chi è autorizzato prima che metta piede in cantiere",
+    "titleTag": "Tesserini di riconoscimento con conformità in tempo reale",
+    "faq": {
+      "title": "Domande",
+      "items": [
+        {
+          "q": "Cosa contiene il codice QR?",
+          "a": "Solo un link casuale. Il codice stesso non contiene nomi, attestati né dati personali. Quando il tesserino viene riemesso, il vecchio link smette di funzionare."
+        },
+        {
+          "q": "Cosa vede chi scansiona un tesserino?",
+          "a": "Chiunque vede se la persona è autorizzata o non autorizzata, il nome, la foto, la mansione, il datore di lavoro e la data di scadenza del tesserino. Attestati, motivi e altri dettagli sono visibili solo al personale dell'azienda che ha emesso il tesserino."
+        },
+        {
+          "q": "Gli addetti al controllo accessi devono installare un'app?",
+          "a": "No. Lo scanner funziona nel browser del telefono. Anche la fotocamera di qualsiasi telefono può aprire la pagina pubblica di controllo."
+        },
+        {
+          "q": "Cosa succede se un tesserino viene smarrito?",
+          "a": "Un amministratore lo sospende o lo riemette in pochi clic. Un tesserino riemesso mantiene lo stesso numero ID, ottiene un nuovo codice QR e il vecchio smette subito di funzionare."
+        },
+        {
+          "q": "Come vengono inseriti i lavoratori?",
+          "a": "Con un link d'invito personale o un codice di accesso dell'azienda, anche come poster stampabile con codice QR. I lavoratori aggiungono da soli foto e attestati, e un responsabile li approva."
+        },
+        {
+          "q": "I lavoratori possono vedere ed eliminare i propri dati?",
+          "a": "Sì. Ogni utente può scaricare tutti i suoi dati in formato JSON ed eliminare il proprio account dalle Impostazioni. I lavoratori possono anche vedere ogni volta che il loro tesserino è stato controllato, e da chi."
+        },
+        {
+          "q": "I prezzi sono reali?",
+          "a": "No. Passwerk è un prodotto funzionante realizzato come progetto di portfolio. I prezzi in questa pagina sono esempi per mostrare come sarebbe un prezzo per lavoratore."
+        }
+      ]
+    },
+    "features": {
+      "subtitle": "Schermate reali dell'azienda demo.",
+      "title": "Tutto ciò che serve all'ufficio di cantiere",
+      "access-log": {
+        "alt": "Tabella del registro accessi filtrata per cantiere e data",
+        "h": "Registro accessi",
+        "p": "Chi è entrato in quale cantiere, quando, con quale esito e chi ha controllato. Filtralo e scaricalo in CSV."
+      },
+      "cards": {
+        "alt": "Pagina di stampa dei tesserini con lavoratori selezionati per un foglio A4",
+        "h": "Tesserini pronti da stampare",
+        "p": "Tesserini ISO ID-1 in PNG o PDF, oppure fogli A4 da otto con crocini di taglio e retri speculari."
+      },
+      "dashboard": {
+        "alt": "Dashboard con lavoratori presenti in cantiere, attestati in scadenza e accessi negati",
+        "h": "Dashboard",
+        "p": "Chi è in cantiere adesso, cosa scade nei prossimi 30 giorni, cosa è in attesa di verifica."
+      },
+      "reviews": {
+        "alt": "Coda di verifica con un attestato in attesa di approvazione",
+        "h": "Coda di verifica",
+        "p": "Approva o rifiuta attestati e foto. I rifiuti richiedono un motivo, così il lavoratore sa cosa correggere."
+      },
+      "scanner": {
+        "alt": "Scanner su telefono con un risultato verde Autorizzato a schermo intero",
+        "h": "Scanner al varco",
+        "p": "Una risposta verde o rossa a schermo intero con i motivi, leggibile alla luce del sole e con i guanti."
+      },
+      "worker": {
+        "alt": "Pagina del lavoratore con attestati, tesserino e stato per cantiere",
+        "h": "Scheda del lavoratore",
+        "p": "Attestati, ciclo di vita del tesserino e stato per cantiere in un'unica pagina."
+      }
+    },
+    "final": {
+      "text": "Configura cantieri e requisiti in un pomeriggio. Oppure dai prima un'occhiata alla demo.",
+      "title": "Fai del controllo al varco la parte facile"
+    },
+    "how": {
+      "step": "Passo {{n}}",
+      "title": "Come funziona",
+      "steps": [
+        {
+          "h": "Imposta i requisiti",
+          "p": "Aggiungi i tuoi cantieri e i tipi di attestato, poi spunta quali attestati richiede ogni mansione in ogni cantiere."
+        },
+        {
+          "h": "Inserisci i lavoratori",
+          "p": "I lavoratori entrano con un link o un codice, aggiungono una foto e caricano gli attestati. Tu li approvi e stampi il tesserino."
+        },
+        {
+          "h": "Scansiona al varco",
+          "p": "L'addetto scansiona il tesserino. Verde significa autorizzato per questo cantiere oggi; rosso mostra esattamente cosa manca."
+        }
+      ]
+    },
+    "phone": {
+      "caption": "Illustrazione: il telefono di un addetto che mostra un risultato verde Autorizzato per il lavoratore di esempio.",
+      "cleared": "Autorizzato",
+      "logEntry": "Registra ingresso"
+    },
+    "pricing": {
+      "example": "Prezzi di esempio: non è un'offerta reale",
+      "note": "Prezzi per lavoratore attivo al mese, IVA esclusa. Un lavoratore è attivo in un mese se il suo tesserino è stato controllato almeno una volta.",
+      "title": "Prezzi",
+      "plans": [
+        {
+          "name": "Cantiere",
+          "price": 1.5,
+          "unit": "per lavoratore attivo / mese",
+          "features": [
+            "Un cantiere",
+            "Tesserini e scanner al varco",
+            "Promemoria sugli attestati",
+            "Registro accessi per 12 mesi"
+          ]
+        },
+        {
+          "name": "Azienda",
+          "price": 2.5,
+          "unit": "per lavoratore attivo / mese",
+          "features": [
+            "Cantieri illimitati",
+            "Requisiti per cantiere e mansione",
+            "Fogli di stampa dei tesserini",
+            "Registro accessi fino a 10 anni",
+            "Logo e colore aziendali"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Gruppo",
+          "price": 3.5,
+          "unit": "per lavoratore attivo / mese",
+          "features": [
+            "Tutto ciò che è incluso in Azienda",
+            "Più aziende sotto un unico account",
+            "Esportazione dei dati per gli audit",
+            "Assistenza prioritaria"
+          ]
+        }
+      ]
+    },
+    "problem": {
+      "title": "Il problema al varco",
+      "items": [
+        {
+          "h": "La carta non scade da sola",
+          "p": "Un tesserino plastificato ha lo stesso aspetto il giorno dopo la scadenza di un attestato di sicurezza. Il varco non può accorgersene."
+        },
+        {
+          "h": "Ogni cantiere richiede qualcosa di diverso",
+          "p": "Lavori a caldo in un cantiere, lavori in quota in un altro. Controllarlo a mano alle 6:30 del mattino significa code o tentativi alla cieca."
+        },
+        {
+          "h": "Nessuno sa chi è in cantiere",
+          "p": "In caso di incidente, l'elenco di chi è entrato è un foglio su una tavoletta, sempre che esista."
+        }
+      ]
+    }
+  }
+}

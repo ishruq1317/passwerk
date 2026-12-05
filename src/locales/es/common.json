@@ -1,0 +1,923 @@
+{
+  "common": {
+    "actions": "Acciones",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "copied": "Copiado al portapapeles",
+    "copy": "Copiar",
+    "copyFailed": "No se pudo copiar. Selecciona el texto y cópialo tú mismo.",
+    "delete": "Eliminar",
+    "deleted": "Eliminado",
+    "language": "Idioma",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "skip": "Saltar al contenido"
+  },
+  "nav": {
+    "accessLog": "Registro de accesos",
+    "app": "App",
+    "cards": "Tarjetas",
+    "countLabel_one": "{{count}} elemento pendiente",
+    "countLabel_other": "{{count}} elementos pendientes",
+    "dashboard": "Panel",
+    "faq": "Preguntas frecuentes",
+    "history": "Mis entradas",
+    "home": "Inicio de Passwerk",
+    "main": "Principal",
+    "myCard": "Mi tarjeta",
+    "notifications": "Notificaciones",
+    "notificationsCount_one": "Notificaciones, {{count}} sin leer",
+    "notificationsCount_other": "Notificaciones, {{count}} sin leer",
+    "openApp": "Abrir la app",
+    "openMenu": "Abrir el menú",
+    "pricing": "Precios",
+    "profile": "Perfil y certificados",
+    "reviews": "Revisiones",
+    "scan": "Escanear",
+    "settings": "Ajustes",
+    "setup": "Configuración",
+    "signOut": "Cerrar sesión",
+    "start": "Empezar",
+    "workers": "Trabajadores"
+  },
+  "footer": {
+    "cookieSettings": "Ajustes de cookies",
+    "label": "Legal"
+  },
+  "legal": {
+    "cookies": "Política de cookies",
+    "imprint": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "terms": "Condiciones"
+  },
+  "theme": {
+    "dark": "Oscuro",
+    "label": "Tema",
+    "light": "Claro",
+    "system": "Sistema"
+  },
+  "roles": {
+    "admin": "Administrador",
+    "checker": "Control de acceso",
+    "manager": "Responsable de obra",
+    "worker": "Trabajador"
+  },
+  "workerType": {
+    "contractor": "Subcontratista",
+    "employee": "Empleado",
+    "visitor": "Visitante"
+  },
+  "status": {
+    "blocked": "Bloqueado",
+    "clear": "Autorizado",
+    "expiring": "Caduca pronto",
+    "suspended": "Suspendido"
+  },
+  "reasons": {
+    "card_expired": "La tarjeta caducó el {{date}}",
+    "card_revoked": "La tarjeta ha sido revocada",
+    "card_suspended": "La tarjeta está suspendida",
+    "expired": "{{credential}} caducó el {{date}}",
+    "expiring": "{{credential}} caduca el {{date}}",
+    "missing": "Falta {{credential}}",
+    "no_card": "No se ha emitido ninguna tarjeta",
+    "pending": "{{credential}} está pendiente de revisión",
+    "rejected": "{{credential}} fue rechazado"
+  },
+  "errors": {
+    "already_member": "Esta cuenta ya pertenece a una empresa.",
+    "card_revoked": "Una tarjeta revocada no se puede modificar. Emite una nueva.",
+    "crashText": "Algo ha fallado en esta página. Vuelve a cargarla para intentarlo de nuevo.",
+    "crashTitle": "Esta página ha dejado de funcionar",
+    "demo_only": "Eso solo funciona en la demo.",
+    "email": "Introduce un correo electrónico válido.",
+    "forbidden": "No tienes permiso para hacer eso.",
+    "generic": "Algo ha salido mal. Inténtalo de nuevo.",
+    "goHome": "Ir a la página de inicio",
+    "invalid_code": "Este código de acceso no es válido. Compruébalo con la oficina de obra.",
+    "invalid_date": "Revisa la fecha.",
+    "invalid_invite": "Este enlace de invitación no es válido o ha caducado.",
+    "last_admin": "Eres el último administrador. Nombra primero a otra persona administradora.",
+    "nameShort": "Introduce al menos 2 caracteres.",
+    "network": "Sin conexión. Revisa tu red e inténtalo de nuevo.",
+    "notFoundText": "La página que buscas no existe o se ha movido.",
+    "notFoundTitle": "Página no encontrada",
+    "rate_limit": "Demasiados intentos. Espera un minuto e inténtalo de nuevo.",
+    "reload": "Recargar",
+    "required": "Este campo es obligatorio.",
+    "tooLong": "Es demasiado largo."
+  },
+  "v": {
+    "companyMin": "Introduce el nombre de tu empresa (al menos 2 caracteres).",
+    "date": "Introduce una fecha válida.",
+    "email": "Introduce un correo electrónico válido.",
+    "emailRequired": "Introduce tu correo electrónico.",
+    "expiresBeforeIssued": "La fecha de caducidad debe ser posterior a la de emisión.",
+    "issuedFuture": "La fecha de emisión no puede ser futura.",
+    "joinCode": "Un código de acceso tiene 8 letras y números.",
+    "nameMin": "Introduce tu nombre completo.",
+    "passwordMax": "Usa como máximo 72 caracteres.",
+    "passwordMin": "Usa al menos 10 caracteres.",
+    "passwordRequired": "Introduce tu contraseña.",
+    "pickType": "Elige un tipo de certificado.",
+    "reasonRequired": "Indica un motivo para que el trabajador sepa qué corregir.",
+    "terms": "Acepta las Condiciones y la Política de privacidad para continuar.",
+    "tooLong": "Es demasiado largo."
+  },
+  "consent": {
+    "acceptAll": "Aceptar todas",
+    "customise": "Elegir",
+    "description": "Solo guardamos lo que el sitio necesita para funcionar. Con tu permiso, también recordamos tu tema y el último acceso, y, si está activado, contamos las visitas sin cookies. Puedes cambiarlo en cualquier momento en Ajustes de cookies.",
+    "moreTitle": "Más información",
+    "prefsIntro": "Elige qué puede guardar Passwerk en este dispositivo. Los elementos necesarios están siempre activos, porque el inicio de sesión y esta elección no pueden funcionar sin ellos.",
+    "prefsTitle": "Ajustes de cookies",
+    "rejectAll": "Rechazar todas",
+    "save": "Guardar mi elección",
+    "title": "Tu privacidad",
+    "categories": {
+      "analytics": {
+        "description": "Cuenta las visitas a las páginas con Plausible, sin cookies y sin datos personales, para saber qué páginas se usan.",
+        "title": "Analítica"
+      },
+      "necessary": {
+        "description": "Mantiene tu sesión iniciada y recuerda tu idioma y esta elección. Siempre activo.",
+        "title": "Necesarias"
+      },
+      "preferences": {
+        "description": "Recuerda tu tema y el acceso donde hiciste el último control.",
+        "title": "Preferencias"
+      }
+    },
+    "items": {
+      "analytics": {
+        "lifetime": "No se guarda",
+        "purpose": "Recuento anónimo de visitas"
+      },
+      "consent": {
+        "lifetime": "6 meses",
+        "purpose": "Guarda tu elección sobre cookies"
+      },
+      "language": {
+        "lifetime": "Hasta que lo borres",
+        "purpose": "Recuerda el idioma que elegiste"
+      },
+      "session": {
+        "lifetime": "Hasta que cierres sesión",
+        "purpose": "Mantiene tu sesión iniciada"
+      },
+      "site": {
+        "lifetime": "Hasta que lo borres",
+        "purpose": "Recuerda el último acceso donde hiciste un control"
+      },
+      "theme": {
+        "lifetime": "Hasta que lo borres",
+        "purpose": "Recuerda el tema claro u oscuro"
+      }
+    },
+    "kind": {
+      "cookie": "Cookie",
+      "localStorage": "Almacenamiento local"
+    },
+    "table": {
+      "lifetime": "Se conserva",
+      "name": "Nombre",
+      "provider": "Proveedor",
+      "purpose": "Finalidad",
+      "type": "Tipo"
+    }
+  },
+  "cookiePolicy": {
+    "intro": "Esta página enumera todo lo que Passwerk guarda en tu dispositivo, por qué y durante cuánto tiempo. Se genera a partir de la misma lista que alimenta el aviso de cookies, así que ambos coinciden siempre.",
+    "noThirdParty": "Passwerk no carga publicidad, ni widgets de redes sociales, ni píxeles de seguimiento.",
+    "version": "Versión {{version}}"
+  },
+  "auth": {
+    "backToLogin": "Volver a iniciar sesión",
+    "badCredentials": "El correo o la contraseña no son correctos.",
+    "capsLock": "Bloq Mayús está activado",
+    "company": "Nombre de la empresa",
+    "createCompany": "Crear empresa",
+    "creating": "Creando…",
+    "email": "Correo electrónico",
+    "forgot": "¿Has olvidado la contraseña?",
+    "forgotSubtitle": "Introduce tu correo y te enviaremos un enlace para elegir una nueva contraseña.",
+    "forgotTitle": "Restablece tu contraseña",
+    "google": "Continuar con Google",
+    "haveAccount": "¿Ya tienes una cuenta?",
+    "hidePassword": "Ocultar contraseña",
+    "loginSubtitle": "Inicia sesión para comprobar tarjetas, gestionar a tu personal o mostrar tu propia tarjeta.",
+    "loginTitle": "Iniciar sesión",
+    "magicLink": "Envíame un enlace de acceso por correo",
+    "magicSent": "Revisa tu bandeja de entrada: te hemos enviado un enlace de acceso.",
+    "newPassword": "Nueva contraseña",
+    "noAccount": "¿Eres nuevo en Passwerk?",
+    "noSmtpNote": "Los correos de restablecimiento de contraseña están desactivados en esta instalación. Pide ayuda al administrador de tu empresa.",
+    "notConfigured": "Esta instalación aún no está conectada a su base de datos. El inicio de sesión y la demo no están disponibles por ahora.",
+    "password": "Contraseña",
+    "passwordChanged": "Tu contraseña se ha cambiado.",
+    "passwordHint": "Al menos 10 caracteres. Una frase corta es fácil de recordar.",
+    "promise": "Una tarjeta por trabajador. Una respuesta verde o roja en el acceso en dos segundos.",
+    "resend": "Enviar de nuevo",
+    "resent": "Enviado de nuevo.",
+    "resetExpired": "Este enlace de restablecimiento ha caducado. Solicita uno nuevo.",
+    "resetSent": "Si existe una cuenta con esa dirección, te hemos enviado un enlace de restablecimiento.",
+    "resetTitle": "Elige una nueva contraseña",
+    "sampleCard": "Tarjeta de identificación de ejemplo de un trabajador ficticio",
+    "savePassword": "Guardar contraseña",
+    "sendReset": "Enviar enlace de restablecimiento",
+    "showPassword": "Mostrar contraseña",
+    "signIn": "Iniciar sesión",
+    "signingIn": "Iniciando sesión…",
+    "signupFailed": "No hemos podido crear tu cuenta. Inténtalo de nuevo.",
+    "signupSubtitle": "Serás el primer administrador. Después podrás invitar a tu equipo.",
+    "signupTitle": "Crea tu empresa",
+    "strengthLabel": "Seguridad de la contraseña",
+    "verifyText": "Hemos enviado un enlace de confirmación a {{email}}. Ábrelo para terminar el registro.",
+    "verifyTitle": "Confirma tu correo",
+    "workEmail": "Correo de trabajo",
+    "workerHint": "¿Te unes como trabajador? Usa el enlace de invitación o el código de acceso de la oficina de obra.",
+    "strength": {
+      "0": "Demasiado corta",
+      "1": "Débil",
+      "2": "Aceptable",
+      "3": "Buena",
+      "4": "Fuerte"
+    }
+  },
+  "welcome": {
+    "haveCode": "¿Tienes un código de acceso de la oficina de obra?",
+    "subtitle": "Tu cuenta está lista, pero aún no está vinculada a una empresa.",
+    "title": "Te damos la bienvenida a Passwerk",
+    "useCode": "Unirme con código"
+  },
+  "join": {
+    "fullName": "Nombre completo",
+    "fullNameHint": "Tal como debe aparecer en tu tarjeta de identificación.",
+    "invalidCode": "Este código de acceso no existe. Compruébalo con la oficina de obra.",
+    "invalidInvite": "Este enlace de invitación no es válido o ha caducado. Solicita uno nuevo.",
+    "invalidTitle": "Enlace no válido",
+    "submit": "Unirme",
+    "subtitle": "Te unes como {{role}}. A continuación añadirás tu foto y tus certificados.",
+    "subtitleStaff": "Te unes como {{role}}.",
+    "title": "Únete a {{org}}"
+  },
+  "demo": {
+    "badge": "Demo",
+    "leave": "Salir de la demo",
+    "notice": "Estás en una empresa de demostración con personas ficticias. Se elimina a las 24 horas.",
+    "text": "Prueba Passwerk con una empresa ficticia. Sin registro; tu demo es privada y se elimina a las 24 horas.",
+    "title": "Prueba la demo",
+    "as": {
+      "admin": "Como administrador",
+      "checker": "Como control de acceso",
+      "worker": "Como trabajador"
+    }
+  },
+  "palette": {
+    "cards": "Tarjetas",
+    "description": "Busca páginas, trabajadores, obras y tarjetas",
+    "empty": "No se ha encontrado nada.",
+    "pages": "Páginas",
+    "placeholder": "Buscar…",
+    "sites": "Obras",
+    "title": "Buscar",
+    "trigger": "Buscar",
+    "workers": "Trabajadores"
+  },
+  "dashboard": {
+    "complianceHint_one": "de {{count}} trabajador con tarjeta",
+    "complianceHint_other": "de {{count}} trabajadores con tarjeta",
+    "complianceRate": "Autorizados hoy",
+    "emptyAction": "Empezar la configuración",
+    "emptyText": "Añade tus obras, tipos de certificado y requisitos, y luego invita a tus primeros trabajadores.",
+    "emptyTitle": "Aún no hay nada aquí",
+    "expiring": "Caducan en 30 días",
+    "expiringHint": "certificados",
+    "expiringList": "Caducan pronto",
+    "noRefusals": "Ningún rechazo en los últimos 7 días.",
+    "nobodyOnSite": "Ahora mismo no hay nadie registrado.",
+    "onSite": "En obra ahora",
+    "onSiteHint": "con entrada, sin salida",
+    "onSiteList": "En obra ahora",
+    "pending": "Pendientes de revisión",
+    "pendingHint": "certificados y fotos",
+    "refusals": "Rechazados en el acceso, últimos 7 días",
+    "subtitle": "Hoy en todas tus obras.",
+    "title": "Panel"
+  },
+  "workers": {
+    "add": "Añadir trabajador",
+    "addHelp": "Añade a alguien que aún no tiene cuenta. Podrás enviarle una invitación más tarde.",
+    "addTitle": "Añadir un trabajador",
+    "assignment": "Asignación",
+    "card": "Tarjeta",
+    "clearFilters": "Quitar filtros",
+    "delete": "Eliminar trabajador",
+    "deleteText": "Se eliminan su perfil, sus certificados y su tarjeta. Las entradas del registro de accesos se conservan, sin vínculo con esta persona.",
+    "deleteTitle": "¿Eliminar a {{name}}?",
+    "deleted": "Trabajador eliminado",
+    "emailOptional": "Correo electrónico (opcional)",
+    "employer": "Empresa",
+    "emptyText": "Invita a trabajadores con un enlace o un código de acceso, o añádelos tú mismo.",
+    "emptyTitle": "Aún no hay trabajadores",
+    "filter": "Filtrar por estado",
+    "invite": "Invitar trabajadores",
+    "name": "Nombre",
+    "noCard": "Sin tarjeta",
+    "noMatchText": "Prueba con otra búsqueda o quita los filtros.",
+    "noMatchTitle": "Ningún trabajador coincide",
+    "noSites": "Añade una obra en Configuración para ver el estado por obra.",
+    "notFound": "Este trabajador no existe o pertenece a otra empresa.",
+    "perSite": "Estado por obra",
+    "recentAccess": "Controles recientes",
+    "search": "Buscar por nombre, empresa, oficio o ID",
+    "status": "Estado",
+    "subtitle": "Todas las personas con un perfil en tu empresa.",
+    "title": "Trabajadores",
+    "trade": "Oficio",
+    "type": "Tipo",
+    "filters": {
+      "all": "Todos los estados",
+      "blocked": "Bloqueado",
+      "clear": "Autorizado",
+      "expiring": "Caduca pronto",
+      "nocard": "Sin tarjeta",
+      "suspended": "Suspendido"
+    }
+  },
+  "card": {
+    "backLabel": "Reverso de la tarjeta de identificación",
+    "frontLabel": "Anverso de la tarjeta de identificación de {{name}}",
+    "idCard": "Tarjeta de identificación",
+    "idNumber": "Número de ID",
+    "ifFound": "Si la encuentras, devuélvela a",
+    "issue": "Emitir tarjeta",
+    "issued": "Tarjeta emitida",
+    "issuedBy": "Emitida por",
+    "noPhotoWarning": "Este trabajador aún no tiene una foto aprobada. La tarjeta mostrará una imagen provisional.",
+    "noneStaff": "Aún no hay tarjeta. Emítela cuando el perfil esté completo.",
+    "orVisit": "o visita",
+    "pdfPrint": "PDF para imprimir",
+    "qrAdminsOnly": "Solo los administradores y el trabajador pueden ver el código QR.",
+    "qrPending": "Código QR no disponible",
+    "reactivate": "Reactivar",
+    "reactivated": "Tarjeta reactivada",
+    "reissue": "Reemitir",
+    "reissueText": "El número de ID se mantiene. El código QR anterior deja de funcionar de inmediato y se crea uno nuevo. Imprime y entrega la nueva tarjeta.",
+    "reissueTitle": "¿Reemitir la tarjeta {{id}}?",
+    "reissued": "Tarjeta reemitida con un nuevo código QR",
+    "revoke": "Revocar",
+    "revokeText": "La tarjeta de {{name}} deja de funcionar para siempre. No se puede deshacer; más adelante podrás emitir una nueva.",
+    "revokeTitle": "¿Revocar la tarjeta {{id}}?",
+    "revoked": "Tarjeta revocada",
+    "scanForStatus": "Escanea para ver el estado en directo",
+    "showBack": "Mostrar el reverso de la tarjeta",
+    "showFront": "Mostrar el anverso de la tarjeta",
+    "statusLine": "{{status}} · emitida el {{date}}",
+    "suspend": "Suspender",
+    "suspendText": "{{name}} aparecerá como no autorizado en todos los accesos hasta que reactives la tarjeta.",
+    "suspendTitle": "¿Suspender la tarjeta {{id}}?",
+    "suspended": "Tarjeta suspendida",
+    "tapToFlip": "Toca la tarjeta para darle la vuelta",
+    "title": "Tarjeta de identificación",
+    "validUntil": "Válida hasta",
+    "validUntilInput": "Válida hasta",
+    "status": {
+      "active": "Activa",
+      "revoked": "Revocada",
+      "suspended": "Suspendida"
+    }
+  },
+  "cards": {
+    "cardStatus": "Tarjeta",
+    "emptyText": "Emite tarjetas desde la página de un trabajador cuando su perfil esté completo.",
+    "emptyTitle": "Aún no hay tarjetas",
+    "goWorkers": "Ir a trabajadores",
+    "managerNote": "Solo los administradores pueden imprimir tarjetas, porque la impresión contiene el código QR.",
+    "printSheet_one": "Imprimir hoja ({{count}} tarjeta)",
+    "printSheet_other": "Imprimir hoja ({{count}} tarjetas)",
+    "select": "Seleccionar a {{name}}",
+    "selectAll": "Seleccionar todo",
+    "subtitle": "Imprime hojas A4 de 8 tarjetas, con anversos y reversos en espejo, y marcas de corte.",
+    "title": "Tarjetas"
+  },
+  "credentials": {
+    "add": "Añadir certificado",
+    "addHelp": "Sube una foto o un PDF del certificado. Un responsable lo revisa antes de que cuente.",
+    "addTitle": "Añadir un certificado",
+    "emptyStaff": "Aún no se ha subido ningún certificado.",
+    "emptyTitle": "Aún no hay certificados",
+    "emptyWorker": "Añade los certificados que exige tu oficio. Arriba verás lo que falta.",
+    "expiredOn": "caducó el {{date}}",
+    "expires": "Fecha de caducidad",
+    "expiresHint": "Déjalo vacío si no caduca nunca.",
+    "expiresOn": "caduca el {{date}}",
+    "file": "Archivo del certificado",
+    "fileHint": "JPEG, PNG, WebP o PDF, hasta 10 MB. Se eliminan los metadatos de la foto, como la ubicación.",
+    "fileOptional": "Archivo del certificado (opcional para este tipo)",
+    "issued": "Fecha de emisión",
+    "issuedOn": "emitido el {{date}}",
+    "noExpiry": "sin caducidad",
+    "pickType": "Elige un tipo",
+    "rejectedBecause": "Rechazado: {{reason}}",
+    "submit": "Enviar a revisión",
+    "submitted": "Enviado a revisión",
+    "type": "Tipo de certificado",
+    "view": "Ver archivo",
+    "withdraw": "Retirar {{name}}",
+    "withdrawn": "Certificado retirado"
+  },
+  "review": {
+    "approve": "Aprobar",
+    "approved": "Aprobado",
+    "emptyText": "Los nuevos certificados y fotos aparecen aquí para su revisión.",
+    "emptyTitle": "Todo al día",
+    "noFile": "Sin archivo adjunto",
+    "photoDetail": "Comprueba que el rostro se vea con claridad y corresponda a la persona.",
+    "photoTitle": "Foto de la tarjeta",
+    "reason": "Motivo",
+    "reject": "Rechazar",
+    "rejectHelp": "El trabajador verá este motivo y podrá volver a subirlo.",
+    "rejectPhotoTitle": "¿Rechazar la foto de {{name}}?",
+    "rejectTitle": "¿Rechazar {{name}}?",
+    "rejected": "Rechazado",
+    "submitted": "Enviado el {{date}}",
+    "subtitle": "Certificados y fotos pendientes de decisión, los más antiguos primero.",
+    "title": "Revisiones",
+    "status": {
+      "approved": "Aprobado",
+      "pending": "Pendiente de revisión",
+      "rejected": "Rechazado"
+    }
+  },
+  "setup": {
+    "add": "Añadir",
+    "checklist": "Pasos de configuración",
+    "deleteLabel": "Eliminar {{name}}",
+    "deleteTitle": "¿Eliminar {{name}}?",
+    "new": "Nuevo",
+    "stepDone": "hecho",
+    "stepTodo": "pendiente",
+    "subtitle": "Configura tu empresa una sola vez. Los cambios se aplican de inmediato en todos los accesos.",
+    "title": "Configuración",
+    "company": {
+      "accent": "Color de acento",
+      "accentInvalid": "Usa un color como #2F5BFF.",
+      "accentLow": "Este color es demasiado claro para el texto sobre una tarjeta blanca. Las tarjetas usarán tinta oscura.",
+      "accentPicker": "Elegir color de acento",
+      "logo": "Logotipo",
+      "logoAlt": "Logotipo de {{name}}",
+      "logoHint": "PNG, JPEG o WebP, hasta 1 MB. Se muestra en las tarjetas y en la página de verificación.",
+      "logoSaved": "Logotipo guardado",
+      "logoSize": "El logotipo debe pesar 1 MB o menos.",
+      "logoType": "Usa un archivo PNG, JPEG o WebP.",
+      "lostCard": "Contacto en caso de pérdida",
+      "lostCardHint": "Se imprime en el reverso de cada tarjeta, p. ej. un teléfono o un correo electrónico.",
+      "name": "Nombre de la empresa",
+      "removeLogo": "Quitar logotipo",
+      "retention": "Conservar el registro de accesos durante (meses)",
+      "retentionHint": "Las entradas más antiguas se eliminan automáticamente. Por defecto, 12 meses.",
+      "retentionInvalid": "Introduce un número del 1 al 120.",
+      "uploadLogo": "Subir logotipo"
+    },
+    "deleteText": {
+      "credential_types": "También se eliminan los requisitos y los certificados subidos de este tipo.",
+      "sites": "Se eliminan sus requisitos. Las entradas del registro de accesos se conservan, sin la obra.",
+      "trades": "Se eliminan sus requisitos. Los trabajadores con este oficio conservan su perfil sin oficio."
+    },
+    "join": {
+      "copy": "Copiar enlace de acceso",
+      "create": "Crear código de acceso",
+      "help": "Cualquiera con este código puede unirse a tu empresa como trabajador. Cuelga el cartel en la oficina de obra o envía el enlace.",
+      "none": "No hay ningún código de acceso. Crea uno para que los trabajadores se registren por su cuenta.",
+      "posterCode": "O regístrate en {{site}} e introduce este código:",
+      "posterText": "Escanea con la cámara del móvil, crea tu cuenta y sube tus certificados. Recibirás tu tarjeta de identificación cuando se hayan comprobado.",
+      "posterTitle": "Únete a {{name}} en Passwerk",
+      "print": "Imprimir cartel",
+      "qrAlt": "Código QR con el enlace de acceso",
+      "regen": "Nuevo código",
+      "regenText": "El código actual y el cartel dejan de funcionar de inmediato. Las personas que ya se han unido no se ven afectadas.",
+      "regenTitle": "¿Crear un nuevo código de acceso?",
+      "regenerated": "Nuevo código de acceso creado"
+    },
+    "people": {
+      "anyone": "Cualquiera con el enlace",
+      "copyLink": "Copiar enlace",
+      "createLink": "Crear enlace de invitación",
+      "email": "Correo electrónico",
+      "emailOptional": "Opcional: solo esta dirección podrá usar el enlace",
+      "expires": "caduca el {{date}}",
+      "inviteHelp": "Crea un enlace de invitación personal y envíalo como prefieras. Los enlaces funcionan una sola vez y caducan a los 14 días.",
+      "inviteTitle": "Invitar a alguien",
+      "language": "Su idioma",
+      "linkReady": "Enlace de invitación copiado:",
+      "members": "Personas con acceso",
+      "noPending": "No hay invitaciones abiertas.",
+      "pending": "Invitaciones abiertas",
+      "remove": "Quitar acceso",
+      "removeLabel": "Quitar el acceso de {{name}}",
+      "removeText": "Ya no podrá iniciar sesión en tu empresa. El perfil y la tarjeta de un trabajador se conservan hasta que los elimines.",
+      "removeTitle": "¿Quitar el acceso de {{name}}?",
+      "revoke": "Revocar",
+      "revokeText": "El enlace deja de funcionar de inmediato.",
+      "revokeTitle": "¿Revocar esta invitación?",
+      "role": "Rol",
+      "roleOf": "Rol de {{name}}",
+      "unnamed": "Cuenta sin nombre",
+      "you": "tú"
+    },
+    "requirements": {
+      "caption": "Certificados exigidos por oficio en {{site}}",
+      "cell": "{{trade}} necesita {{type}}",
+      "copied": "Requisitos copiados",
+      "copy": "Copiar estos a otra obra…",
+      "help": "Marca lo que necesita cada oficio en esta obra. Un trabajador solo queda autorizado cuando todos los certificados marcados están aprobados y vigentes.",
+      "needAll": "Primero añade al menos una obra, un oficio y un tipo de certificado.",
+      "site": "Obra",
+      "trade": "Oficio"
+    },
+    "sites": {
+      "address": "Dirección",
+      "empty": "Aún no hay obras. Añade tu primera obra más abajo.",
+      "name": "Nombre de la obra"
+    },
+    "step": {
+      "people": "Invitar trabajadores",
+      "requirements": "Definir requisitos",
+      "sites": "Añadir obras",
+      "types": "Añadir tipos de certificado"
+    },
+    "tabs": {
+      "company": "Empresa",
+      "join": "Código de acceso",
+      "people": "Personas",
+      "requirements": "Oficios y requisitos",
+      "sites": "Obras",
+      "types": "Tipos de certificado"
+    },
+    "trades": {
+      "empty": "Aún no hay oficios. Añade uno más abajo.",
+      "name": "Oficio",
+      "title": "Oficios"
+    },
+    "types": {
+      "category": "Categoría",
+      "empty": "Aún no hay tipos de certificado. Añade uno más abajo.",
+      "evidence": "Archivo obligatorio",
+      "name": "Nombre",
+      "validity": "Vigencia (meses)",
+      "validityInvalid": "Introduce un número de meses del 1 al 240, o déjalo vacío."
+    }
+  },
+  "log": {
+    "allResults": "Todos los resultados",
+    "allSites": "Todas las obras",
+    "checker": "Controlado por",
+    "checkerSubtitle": "Los controles que has registrado.",
+    "csv": "Descargar CSV",
+    "direction": "Sentido",
+    "emptyOwn": "Tus controles de acceso aparecerán aquí.",
+    "emptyText": "Las entradas aparecen aquí cuando un control de acceso registra una entrada o una salida.",
+    "emptyTitle": "No hay entradas en este periodo",
+    "from": "Desde",
+    "goScan": "Abrir el escáner",
+    "historySubtitle": "Cada vez que tu tarjeta se controló en un acceso, y quién lo hizo.",
+    "historyTitle": "Mis entradas",
+    "reasons": "Motivos",
+    "result": "Resultado",
+    "site": "Obra",
+    "subtitle": "Quién entró en qué obra, cuándo, el resultado y quién lo controló.",
+    "time": "Hora",
+    "title": "Registro de accesos",
+    "to": "Hasta",
+    "truncated": "Se muestran las 1000 entradas más recientes. Acota las fechas para ver más.",
+    "worker": "Trabajador",
+    "you": "Tú",
+    "dir": {
+      "in": "Entrada",
+      "out": "Salida"
+    }
+  },
+  "scan": {
+    "addSite": "Añadir una obra",
+    "aim": "Apunta la cámara al código QR del reverso de la tarjeta",
+    "cameraLabel": "Vista de la cámara",
+    "checking": "Comprobando…",
+    "demoHint": "Demo: prueba con uno de estos números de ID:",
+    "demoHintChecker": "¿No tienes la tarjeta a mano? Usa la búsqueda manual con un número de ID de la demo.",
+    "idHint": "Impreso en el anverso de la tarjeta, p. ej. PW-7K4M-2Q9Z",
+    "idLabel": "Número de ID",
+    "invalidText": "Este código QR o número de ID no corresponde a una tarjeta válida. No dejes pasar a la persona.",
+    "logEntry": "Registrar entrada",
+    "logExit": "Registrar salida",
+    "loggedIn": "Entrada registrada a las {{time}}",
+    "loggedOut": "Salida registrada a las {{time}}",
+    "lookup": "Buscar",
+    "manual": "Introducir número de ID",
+    "next": "Siguiente control",
+    "noSitesText": "Un control de acceso escanea para una obra. Añade tu primera obra en Configuración.",
+    "noSitesTitle": "Aún no hay obras",
+    "otherCompany": "Esta tarjeta pertenece a otra empresa. Solo se muestra el resultado público.",
+    "pickSite": "Elige la obra del acceso",
+    "site": "Obra",
+    "starting": "Iniciando la cámara…",
+    "torch": "Linterna",
+    "useCamera": "Usar la cámara",
+    "camera": {
+      "denied": "El acceso a la cámara está bloqueado. Permite la cámara en los ajustes del navegador o introduce el número de ID.",
+      "paused": "Cámara en pausa.",
+      "running": "Cámara activada",
+      "starting": "Iniciando la cámara…",
+      "unavailable": "No se ha encontrado ninguna cámara. Introduce el número de ID."
+    },
+    "idError": {
+      "checksum": "Este número de ID tiene un error: el último carácter no coincide.",
+      "format": "Un número de ID tiene este aspecto: PW-XXXX-XXXX."
+    },
+    "result": {
+      "blocked": "No autorizado",
+      "clear": "Autorizado",
+      "cleared": "Autorizado",
+      "expiring": "Autorizado, caduca pronto",
+      "invalid": "Tarjeta no válida",
+      "not_cleared": "No autorizado",
+      "suspended": "Tarjeta suspendida"
+    }
+  },
+  "verify": {
+    "checkedAt": "Controlada {{time}}",
+    "employer": "Empresa",
+    "invalidText": "Este enlace no corresponde a una tarjeta válida. Puede que la tarjeta se haya sustituido o retirado.",
+    "issuedBy": "Tarjeta emitida por {{org}}",
+    "name": "Nombre",
+    "offline": "No se pudo comprobar la tarjeta. Revisa tu conexión.",
+    "photoAlt": "Foto de {{name}}",
+    "privacy": "Esta página muestra solo lo necesario en un acceso. Los certificados y los datos personales permanecen privados.",
+    "retry": "Reintentar",
+    "staffDetail": "Detalles para tu empresa",
+    "title": "Control de tarjeta",
+    "trade": "Oficio",
+    "validUntil": "Tarjeta válida hasta",
+    "status": {
+      "cleared": "Autorizado",
+      "invalid": "Tarjeta no válida",
+      "not_cleared": "No autorizado"
+    }
+  },
+  "myCard": {
+    "allGood": "Todo en orden.",
+    "completeProfile": "Completa tu perfil",
+    "liveStatus": "Estado en directo, el mismo que ve el control de acceso",
+    "noneText": "Tu tarjeta se emite cuando tu foto y tus certificados estén aprobados.",
+    "noneTitle": "Aún no hay tarjeta",
+    "present": "Mostrar al control",
+    "qrLabel": "Código QR para los controles de acceso",
+    "subtitle": "Muéstrala en el acceso o deja que el control escanee la tarjeta impresa.",
+    "title": "Mi tarjeta",
+    "whoScanned": "Controles recientes",
+    "photo": {
+      "approved": "Foto aprobada",
+      "none": "Aún no hay foto",
+      "pending": "Foto pendiente de revisión",
+      "rejected": "Foto rechazada"
+    }
+  },
+  "profile": {
+    "certificates": "Certificados",
+    "details": "Datos",
+    "employer": "Empresa",
+    "employerHint": "La empresa para la que trabajas, si no es la propietaria de la obra.",
+    "needed": "Necesarios para tu oficio",
+    "noTrade": "Elige tu oficio para ver qué certificados necesitas.",
+    "photo": "Foto de la tarjeta",
+    "photoAlt": "Tu foto de la tarjeta",
+    "photoHelp": "Una foto reciente y nítida de tu rostro, como la de un pasaporte. Se revisa antes de que aparezca en tu tarjeta.",
+    "replacePhoto": "Cambiar foto",
+    "status": "Estado",
+    "subtitle": "Tus datos, tu foto y tus certificados.",
+    "title": "Perfil y certificados",
+    "trade": "Oficio",
+    "tradeHint": "Esto determina qué certificados necesitas.",
+    "uploadPhoto": "Subir foto"
+  },
+  "upload": {
+    "badType": "Usa un archivo JPEG, PNG, WebP o PDF.",
+    "cropHelp": "Arrastra para colocar tu rostro dentro de la guía. Usa el control deslizante para ampliar.",
+    "cropTitle": "Recorta tu foto",
+    "failed": "Error al subir el archivo. Inténtalo de nuevo.",
+    "fileRequired": "Añade el archivo del certificado.",
+    "photoSaved": "Foto guardada. Se revisará pronto.",
+    "tooBig": "Este archivo es demasiado grande.",
+    "usePhoto": "Usar esta foto",
+    "zoom": "Ampliar"
+  },
+  "notifications": {
+    "cardIssued": "Tu tarjeta de identificación ha sido emitida. Puedes mostrarla desde Mi tarjeta.",
+    "dismiss": "Descartar",
+    "emptyText": "Aquí aparecen los avisos sobre certificados que caducan y sobre revisiones.",
+    "emptyTitle": "No hay notificaciones",
+    "expired": "{{credential}} de {{worker}} caducó el {{date}}.",
+    "expiredOwn": "Tu {{credential}} caducó el {{date}}. Sube uno nuevo para seguir autorizado.",
+    "expiring_one": "{{credential}} de {{worker}} caduca en {{count}} día ({{date}}).",
+    "expiring_other": "{{credential}} de {{worker}} caduca en {{count}} días ({{date}}).",
+    "expiringOwn_one": "Tu {{credential}} caduca en {{count}} día ({{date}}).",
+    "expiringOwn_other": "Tu {{credential}} caduca en {{count}} días ({{date}}).",
+    "new": "Nuevo",
+    "openCard": "Abrir mi tarjeta",
+    "openProfile": "Actualizar certificados",
+    "openReviews": "Abrir revisiones",
+    "openWorkers": "Abrir trabajadores",
+    "reviews_one": "{{count}} elemento está pendiente de revisión.",
+    "reviews_other": "{{count}} elementos están pendientes de revisión.",
+    "subtitle": "Avisos a los 30 días, a los 7 días y el día en que caduca un certificado.",
+    "title": "Notificaciones"
+  },
+  "settings": {
+    "account": "Cuenta",
+    "anonymous": "Cuenta de demo (sin correo)",
+    "company": "Empresa",
+    "delete": "Eliminar mi cuenta",
+    "deleteConfirmText": "Tu cuenta y todo lo vinculado a ella se eliminan para siempre. Para confirmar, escribe {{word}} abajo.",
+    "deleteConfirmTitle": "¿Eliminar tu cuenta?",
+    "deleteForever": "Eliminar para siempre",
+    "deleteText": "Elimina tu acceso, tu perfil de trabajador, tu foto, tus certificados y tu tarjeta. Los controles de acceso permanecen en el registro de tu empresa sin tu nombre.",
+    "deleteTextAdmin": "Si eres la única persona de tu empresa, se elimina toda la empresa. Si quedan otras personas, nombra primero a otra persona administradora.",
+    "deleteTitle": "Eliminar cuenta",
+    "deleteWord": "ELIMINAR",
+    "deleted": "Tu cuenta ha sido eliminada.",
+    "display": "Visualización",
+    "email": "Correo electrónico",
+    "export": "Descargar mis datos (JSON)",
+    "lastAdmin": "Eres el último administrador. Nombra primero a otra persona administradora en Configuración → Personas.",
+    "notRemembered": "Tu tema no se recuerda en este dispositivo, porque las preferencias están desactivadas en Ajustes de cookies.",
+    "privacy": "Privacidad y tus datos",
+    "privacyText": "Cambia lo que guarda este dispositivo o descarga todo lo que Passwerk tiene sobre ti.",
+    "role": "Rol",
+    "subtitle": "Tu idioma, tu tema y tus datos.",
+    "title": "Ajustes",
+    "typeWord": "Escribe {{word}}"
+  },
+  "landing": {
+    "ctaDemo": "Prueba la demo en vivo",
+    "ctaNote": "La demo no requiere registro. Crea una empresa ficticia y privada que se elimina a las 24 horas.",
+    "ctaStart": "Crea tu empresa",
+    "eyebrow": "Identificación del personal para obras de construcción e industriales",
+    "sampleCaption": "Tarjeta de identificación de ejemplo de un trabajador ficticio. Tócala para ver el código QR del reverso.",
+    "subtitle": "Passwerk reúne en un solo lugar los certificados de cada trabajador, imprime una tarjeta de identificación con foto y código QR, y le dice al acceso en dos segundos si esa persona está autorizada hoy para esta obra.",
+    "title": "Sabe quién está autorizado antes de que pise la obra",
+    "titleTag": "Tarjetas de identificación del personal con cumplimiento en directo",
+    "faq": {
+      "title": "Preguntas",
+      "items": [
+        {
+          "q": "¿Qué hay dentro del código QR?",
+          "a": "Solo un enlace aleatorio. El código en sí no contiene ningún nombre, certificado ni dato personal. Cuando se reemite la tarjeta, el enlace anterior deja de funcionar."
+        },
+        {
+          "q": "¿Qué ve alguien cuando escanea una tarjeta?",
+          "a": "Cualquiera puede ver si está autorizado o no, el nombre, la foto, el oficio, la empresa y la fecha de caducidad de la tarjeta. Los certificados, los motivos y otros detalles solo se muestran al personal de la empresa que emitió la tarjeta."
+        },
+        {
+          "q": "¿Los controles de acceso necesitan instalar una app?",
+          "a": "No. El escáner funciona en el navegador del móvil. Además, cualquier cámara de móvil puede abrir la página pública de comprobación."
+        },
+        {
+          "q": "¿Qué pasa cuando se pierde una tarjeta?",
+          "a": "Un administrador la suspende o la reemite en unos pocos clics. Una tarjeta reemitida conserva el mismo número de ID, recibe un nuevo código QR y el anterior deja de funcionar de inmediato."
+        },
+        {
+          "q": "¿Cómo se incorpora a los trabajadores?",
+          "a": "Con un enlace de invitación personal o un código de acceso de la empresa, también en forma de cartel QR imprimible. Los trabajadores añaden su propia foto y sus certificados, y un responsable los aprueba."
+        },
+        {
+          "q": "¿Pueden los trabajadores ver y eliminar sus datos?",
+          "a": "Sí. Cada usuario puede descargar todos sus datos en JSON y eliminar su cuenta desde Ajustes. Los trabajadores también pueden ver cada vez que se controló su tarjeta, y quién lo hizo."
+        },
+        {
+          "q": "¿Los precios son reales?",
+          "a": "No. Passwerk es un producto funcional creado como proyecto de portfolio. Los precios de esta página son ejemplos para mostrar cómo sería una tarifa por trabajador."
+        }
+      ]
+    },
+    "features": {
+      "subtitle": "Capturas reales de la empresa de demostración.",
+      "title": "Todo lo que necesita la oficina de obra",
+      "access-log": {
+        "alt": "Tabla del registro de accesos filtrada por obra y fecha",
+        "h": "Registro de accesos",
+        "p": "Quién entró en qué obra, cuándo, el resultado y quién lo controló. Fíltralo y descárgalo como CSV."
+      },
+      "cards": {
+        "alt": "Página de impresión de tarjetas con trabajadores seleccionados para una hoja A4",
+        "h": "Tarjetas listas para imprimir",
+        "p": "Tarjetas ISO ID-1 en PNG o PDF, o hojas A4 de ocho con marcas de corte y reversos en espejo."
+      },
+      "dashboard": {
+        "alt": "Panel con trabajadores en obra, certificados que caducan y rechazos",
+        "h": "Panel",
+        "p": "Quién está en obra ahora, qué caduca en los próximos 30 días y qué espera revisión."
+      },
+      "reviews": {
+        "alt": "Cola de revisión con un certificado pendiente de aprobación",
+        "h": "Cola de revisión",
+        "p": "Aprueba o rechaza certificados y fotos. Los rechazos requieren un motivo, para que el trabajador sepa qué corregir."
+      },
+      "scanner": {
+        "alt": "Escáner en el móvil con un resultado verde de autorizado a pantalla completa",
+        "h": "Escáner de acceso",
+        "p": "Una respuesta verde o roja a pantalla completa con los motivos, legible a pleno sol y con guantes."
+      },
+      "worker": {
+        "alt": "Página de un trabajador con certificados, tarjeta y estado por obra",
+        "h": "Ficha del trabajador",
+        "p": "Certificados, ciclo de vida de la tarjeta y estado por obra en una sola página."
+      }
+    },
+    "final": {
+      "text": "Configura tus obras y requisitos en una tarde. O echa un vistazo antes a la demo.",
+      "title": "Haz que el control de acceso sea lo más fácil"
+    },
+    "how": {
+      "step": "Paso {{n}}",
+      "title": "Cómo funciona",
+      "steps": [
+        {
+          "h": "Define los requisitos",
+          "p": "Añade tus obras y tipos de certificado, y marca qué certificados necesita cada oficio en cada obra."
+        },
+        {
+          "h": "Incorpora a los trabajadores",
+          "p": "Los trabajadores se unen con un enlace o un código, añaden una foto y suben sus certificados. Tú los apruebas e imprimes la tarjeta."
+        },
+        {
+          "h": "Escanea en el acceso",
+          "p": "El control escanea la tarjeta. Verde significa autorizado para esta obra hoy; rojo muestra exactamente qué falta."
+        }
+      ]
+    },
+    "phone": {
+      "caption": "Ilustración: el móvil de un control de acceso con un resultado verde de autorizado para el trabajador de ejemplo.",
+      "cleared": "Autorizado",
+      "logEntry": "Registrar entrada"
+    },
+    "pricing": {
+      "example": "Precios de ejemplo: no es una oferta real",
+      "note": "Precios por trabajador activo al mes, sin IVA. Un trabajador está activo en un mes cuando su tarjeta se controló al menos una vez.",
+      "title": "Precios",
+      "plans": [
+        {
+          "name": "Obra",
+          "price": 1.5,
+          "unit": "por trabajador activo / mes",
+          "features": [
+            "Una obra",
+            "Tarjetas de identificación y escáner de acceso",
+            "Avisos de caducidad de certificados",
+            "Registro de accesos durante 12 meses"
+          ]
+        },
+        {
+          "name": "Empresa",
+          "price": 2.5,
+          "unit": "por trabajador activo / mes",
+          "features": [
+            "Obras ilimitadas",
+            "Requisitos por obra y oficio",
+            "Hojas de impresión de tarjetas",
+            "Registro de accesos hasta 10 años",
+            "Logotipo y color de la empresa"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Grupo",
+          "price": 3.5,
+          "unit": "por trabajador activo / mes",
+          "features": [
+            "Todo lo de Empresa",
+            "Varias empresas en una sola cuenta",
+            "Exportación de datos para auditorías",
+            "Soporte prioritario"
+          ]
+        }
+      ]
+    },
+    "problem": {
+      "title": "El problema en el acceso",
+      "items": [
+        {
+          "h": "El papel no caduca por sí solo",
+          "p": "Una tarjeta plastificada se ve igual el día después de que caduque un certificado de seguridad. El acceso no puede saberlo."
+        },
+        {
+          "h": "Cada obra necesita algo distinto",
+          "p": "Trabajos en caliente en una obra, trabajo en altura en otra. Comprobarlo a mano a las 6:30 de la mañana significa colas o suposiciones."
+        },
+        {
+          "h": "Nadie sabe quién está en la obra",
+          "p": "Cuando hay un incidente, la lista de quién entró es una tablilla con papeles, si es que existe."
+        }
+      ]
+    }
+  }
+}

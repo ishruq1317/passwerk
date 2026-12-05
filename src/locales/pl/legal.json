@@ -1,0 +1,160 @@
+{
+  "templateNote": "Wzór, nie porada prawna. Ten tekst opisuje, jak Passwerk faktycznie działa, ale nie został sprawdzony przez prawnika. Przed rzeczywistym użyciem zleć jego weryfikację i uzupełnij dane operatora.",
+  "updated": "Ostatnia aktualizacja: 6 grudnia 2026",
+  "privacy": {
+    "title": "Polityka prywatności",
+    "sections": [
+      {
+        "h": "Kto odpowiada za dane",
+        "p": [
+          "Passwerk jest prowadzony przez [nazwa operatora, adres, e-mail] („my”). Dane kontaktowe znajdziesz w Nocie prawnej.",
+          "W przypadku danych pracowników to firma, która prowadzi budowy i zaprasza swoich pracowników („firma”), decyduje, co jest zbierane i w jakim celu. Firma jest administratorem tych danych; my przetwarzamy je w jej imieniu na podstawie umowy powierzenia przetwarzania danych. W odniesieniu do odwiedzających publiczną stronę internetową oraz własnych kont administratorów firm jesteśmy administratorem danych my."
+        ]
+      },
+      {
+        "h": "Co przetwarzamy",
+        "p": [
+          "Dane konta: adres e-mail, zahaszowane hasło lub link do logowania, firma, do której należysz, i Twoja rola.",
+          "Profil pracownika: imię i nazwisko, zawód, pracodawca, typ pracownika, zdjęcie portretowe i preferowany język.",
+          "Zaświadczenia: rodzaj, daty wydania i ważności oraz przesłany plik. Metadane zdjęcia, takie jak lokalizacja, są usuwane w Twojej przeglądarce przed przesłaniem.",
+          "Identyfikatory: numer ID identyfikatora, status i ważność oraz losowy token używany w kodzie QR. Sam kod QR nie zawiera danych osobowych.",
+          "Dziennik wejść: kiedy identyfikator został sprawdzony, na której budowie, w którym kierunku, wynik i powody w tamtym momencie oraz kto dokonał sprawdzenia.",
+          "Dane techniczne: nasi dostawcy hostingu przetwarzają adresy IP i logi żądań, aby udostępniać stronę i chronić ją przed nadużyciami."
+        ]
+      },
+      {
+        "h": "Dlaczego to przetwarzamy",
+        "p": [
+          "Aby świadczyć usługę, na którą zdecydowała się firma: sprawdzanie przy bramie, czy dana osoba posiada zaświadczenia wymagane na budowie (wykonanie umowy oraz prawnie uzasadniony interes i obowiązki prawne firmy w zakresie bezpieczeństwa na budowie).",
+          "Aby przypominać pracownikom i kierownikom przed wygaśnięciem zaświadczeń.",
+          "Aby prowadzić zapis tego, kto wszedł na budowę, który firma może potrzebować ze względów bezpieczeństwa i do badania zdarzeń.",
+          "Jeśli na to pozwolisz, aby anonimowo liczyć odwiedziny stron (Plausible, bez plików cookie, bez danych osobowych)."
+        ]
+      },
+      {
+        "h": "Co widzi publiczność",
+        "p": [
+          "Każdy, kto zeskanuje identyfikator, widzi tylko: dopuszczony lub niedopuszczony, imię i nazwisko, zdjęcie, zawód, pracodawcę, datę ważności identyfikatora i firmę, która go wydała. Zaświadczenia, powody i inne szczegóły widzi wyłącznie personel firmy wydającej. Publiczna strona kontroli jest wyłączona z wyszukiwarek."
+        ]
+      },
+      {
+        "h": "Dostawcy usług",
+        "p": [
+          "Supabase, Inc. hostuje bazę danych, logowanie i przechowywanie plików. Vercel, Inc. hostuje stronę internetową. Jeśli analityka jest włączona i wyrazisz zgodę, Plausible Insights OÜ (Estonia) liczy odwiedziny bez plików cookie. Ci dostawcy działają jako podmioty przetwarzające na podstawie umów powierzenia przetwarzania danych. Gdy dane są przekazywane poza UE/EOG, opiera się to na unijno-amerykańskich ramach ochrony danych (EU-US Data Privacy Framework) lub standardowych klauzulach umownych. [Potwierdź regiony skonfigurowane dla tego wdrożenia.]"
+        ]
+      },
+      {
+        "h": "Jak długo przechowujemy dane",
+        "p": [
+          "Konto, profil, zaświadczenia i identyfikatory: do usunięcia konta lub usunięcia pracownika przez firmę.",
+          "Dziennik wejść: przez okres ustawiony przez firmę, domyślnie 12 miesięcy (od 1 do 120 miesięcy). Starsze wpisy są usuwane automatycznie każdej nocy.",
+          "Firmy demonstracyjne: usuwane automatycznie po 24 godzinach."
+        ]
+      },
+      {
+        "h": "Twoje prawa",
+        "p": [
+          "Możesz uzyskać dostęp do swoich danych, poprawiać je, eksportować i usuwać. W aplikacji w Ustawieniach możesz pobrać wszystkie dane o sobie jako JSON i usunąć konto. Możesz także sprzeciwić się przetwarzaniu, żądać jego ograniczenia i złożyć skargę do organu nadzorczego ds. ochrony danych.",
+          "Jeśli Twoje dane są przechowywane na rzecz firmy, możesz też skontaktować się bezpośrednio z firmą. Przekażemy jej Twoje żądanie."
+        ]
+      },
+      {
+        "h": "Pliki cookie i pamięć lokalna",
+        "p": [
+          "Zapisujemy tylko to, co jest potrzebne do działania strony, a także preferencje i anonimową analitykę, jeśli na to pozwolisz. Polityka cookies wymienia każdy element, a Ustawienia plików cookie w stopce pozwalają w każdej chwili zmienić Twój wybór."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Regulamin",
+    "sections": [
+      {
+        "h": "Zakres",
+        "p": [
+          "Niniejszy regulamin dotyczy korzystania z Passwerk przez firmy („klientów”) oraz osoby, które zapraszają (administratorów, kierowników, kontrolerów wejścia i pracowników). Passwerk jest oferowany wyłącznie przedsiębiorcom, nie konsumentom."
+        ]
+      },
+      {
+        "h": "Usługa",
+        "p": [
+          "Passwerk pozwala klientowi zapisać, jakich zaświadczeń wymagają jego budowy, zbierać zaświadczenia pracowników, wydawać identyfikatory z kodami QR i sprawdzać przy bramie, czy dana osoba jest dopuszczona. Wynik opiera się na danych wprowadzonych przez klienta i jego pracowników. Klient pozostaje odpowiedzialny za bezpieczeństwo na budowie i za decyzję, kto może na nią wejść."
+        ]
+      },
+      {
+        "h": "Konta",
+        "p": [
+          "Zachowaj dane logowania w tajemnicy. Administratorzy odpowiadają za to, kogo zapraszają i jaką rolę mu nadają. Możemy zawiesić konta używane do łamania prawa lub niniejszego regulaminu."
+        ]
+      },
+      {
+        "h": "Dane klienta",
+        "p": [
+          "Klient jest właścicielem danych, które wprowadza on i jego pracownicy. Przetwarzamy je wyłącznie w celu świadczenia usługi oraz w sposób opisany w Polityce prywatności i umowie powierzenia przetwarzania danych. Użytkownicy mogą w każdej chwili wyeksportować swoje dane i usunąć konto."
+        ]
+      },
+      {
+        "h": "Dopuszczalne użycie",
+        "p": [
+          "Nie przesyłaj dokumentów, do udostępniania których nie masz prawa, nie fałszuj zaświadczeń ani nie próbuj uzyskać dostępu do danych innej firmy lub obejść zabezpieczeń usługi."
+        ]
+      },
+      {
+        "h": "Ceny",
+        "p": [
+          "Ceny pokazane na stronie internetowej są przykładowe. Każdy płatny plan zostanie uzgodniony osobno na piśmie. [Dodaj rzeczywiste warunki handlowe przed rozpoczęciem pobierania opłat.]"
+        ]
+      },
+      {
+        "h": "Dostępność i odpowiedzialność",
+        "p": [
+          "Dążymy do wysokiej dostępności, ale nie możemy zagwarantować nieprzerwanego działania usługi. Miej awaryjną procedurę dla bramy. Odpowiedzialność jest ograniczona w zakresie dozwolonym przez prawo; nie ogranicza to odpowiedzialności za winę umyślną, rażące niedbalstwo ani uszkodzenie życia, ciała lub zdrowia. [Zleć weryfikację tego postanowienia pod kątem Twojej jurysdykcji.]"
+        ]
+      },
+      {
+        "h": "Zmiany i zakończenie",
+        "p": [
+          "Możemy zmieniać niniejszy regulamin z zachowaniem rozsądnego terminu powiadomienia. Klienci mogą w każdej chwili zaprzestać korzystania z usługi; ich dane są usuwane wraz z usunięciem firmy."
+        ]
+      },
+      {
+        "h": "Prawo właściwe",
+        "p": [
+          "[Prawo właściwe i miejsce jurysdykcji.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Nota prawna",
+    "sections": [
+      {
+        "h": "Operator",
+        "p": [
+          "[Nazwa firmy lub osoby]",
+          "[Ulica i numer]",
+          "[Kod pocztowy i miejscowość, kraj]"
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "p": [
+          "E-mail: [adres e-mail]",
+          "Telefon: [numer telefonu]"
+        ]
+      },
+      {
+        "h": "Rejestr i VAT",
+        "p": [
+          "[Rejestr handlowy, numer rejestru, numer VAT, jeśli dotyczy]"
+        ]
+      },
+      {
+        "h": "Odpowiedzialny za treść",
+        "p": [
+          "[Imię, nazwisko i adres osoby odpowiedzialnej za treść]"
+        ]
+      }
+    ]
+  }
+}

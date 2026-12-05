@@ -1,0 +1,160 @@
+{
+  "templateNote": "Vorlage, keine Rechtsberatung. Dieser Text beschreibt, wie Passwerk tatsächlich funktioniert, wurde aber nicht von einem Rechtsanwalt geprüft. Lassen Sie ihn vor dem echten Einsatz prüfen und ergänzen Sie die Angaben zum Betreiber.",
+  "updated": "Zuletzt aktualisiert: 6. Dezember 2026",
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "sections": [
+      {
+        "h": "Wer verantwortlich ist",
+        "p": [
+          "Passwerk wird betrieben von [Name, Adresse und E-Mail des Betreibers] („wir“). Kontaktdaten finden Sie im Impressum.",
+          "Für die Daten von Mitarbeitenden entscheidet das Unternehmen, das die Baustellen betreibt und seine Mitarbeitenden einlädt (das „Unternehmen“), was erhoben wird und warum. Das Unternehmen ist für diese Daten der Verantwortliche; wir verarbeiten sie in seinem Auftrag auf Grundlage eines Auftragsverarbeitungsvertrags. Für Besucher der öffentlichen Website und für die eigenen Konten von Unternehmens-Admins sind wir der Verantwortliche."
+        ]
+      },
+      {
+        "h": "Was wir verarbeiten",
+        "p": [
+          "Kontodaten: E-Mail-Adresse, ein gehashtes Passwort oder ein Anmeldelink, das Unternehmen, dem Sie angehören, und Ihre Rolle.",
+          "Mitarbeiterprofil: vollständiger Name, Gewerk, Arbeitgeber, Mitarbeiterart, ein Porträtfoto und Ihre bevorzugte Sprache.",
+          "Nachweise: die Art, Ausstellungs- und Ablaufdatum und die Datei, die Sie hochladen. Foto-Metadaten wie der Standort werden vor dem Hochladen in Ihrem Browser entfernt.",
+          "Ausweise: die Ausweisnummer, der Status und die Gültigkeit des Ausweises sowie ein zufälliges Token, das im QR-Code verwendet wird. Der QR-Code selbst enthält keine personenbezogenen Daten.",
+          "Zutrittsprotokoll: wann ein Ausweis kontrolliert wurde, an welcher Baustelle, in welcher Richtung, das Ergebnis und die Gründe zu diesem Zeitpunkt sowie wer kontrolliert hat.",
+          "Technische Daten: Unsere Hosting-Anbieter verarbeiten IP-Adressen und Anfrageprotokolle, um die Website auszuliefern und vor Missbrauch zu schützen."
+        ]
+      },
+      {
+        "h": "Warum wir sie verarbeiten",
+        "p": [
+          "Um den Dienst bereitzustellen, für den sich das Unternehmen angemeldet hat: am Eingang zu prüfen, ob eine Person die Nachweise besitzt, die eine Baustelle verlangt (Vertragserfüllung sowie berechtigtes Interesse und rechtliche Pflichten des Unternehmens im Bereich der Sicherheit auf der Baustelle).",
+          "Um Mitarbeitende und die Bauleitung zu erinnern, bevor Nachweise ablaufen.",
+          "Um festzuhalten, wer eine Baustelle betreten hat, was das Unternehmen für die Sicherheit und für die Untersuchung von Vorfällen benötigen kann.",
+          "Wenn Sie es erlauben, um Seitenaufrufe anonym zu zählen (Plausible, keine Cookies, keine personenbezogenen Daten)."
+        ]
+      },
+      {
+        "h": "Was die Öffentlichkeit sehen kann",
+        "p": [
+          "Wer einen Ausweis scannt, sieht nur: freigegeben oder nicht freigegeben, den Namen, das Foto, das Gewerk, den Arbeitgeber, das Ablaufdatum des Ausweises und das ausstellende Unternehmen. Nachweise, Gründe und weitere Details sehen nur Mitarbeitende des ausstellenden Unternehmens. Die öffentliche Prüfseite ist von Suchmaschinen ausgeschlossen."
+        ]
+      },
+      {
+        "h": "Dienstleister",
+        "p": [
+          "Supabase, Inc. hostet die Datenbank, die Anmeldung und den Dateispeicher. Vercel, Inc. hostet die Website. Wenn die Analyse aktiviert ist und Sie einwilligen, zählt Plausible Insights OÜ (Estland) Besuche ohne Cookies. Diese Anbieter handeln als Auftragsverarbeiter auf Grundlage von Auftragsverarbeitungsverträgen. Werden Daten außerhalb der EU/des EWR übermittelt, beruht dies auf dem EU-US Data Privacy Framework oder auf Standardvertragsklauseln. [Bestätigen Sie die für diese Installation konfigurierten Regionen.]"
+        ]
+      },
+      {
+        "h": "Wie lange wir sie aufbewahren",
+        "p": [
+          "Konto, Profil, Nachweise und Ausweise: bis das Konto gelöscht wird oder das Unternehmen den Mitarbeiter entfernt.",
+          "Zutrittsprotokoll: für den vom Unternehmen festgelegten Zeitraum, standardmäßig 12 Monate (1 bis 120 Monate). Ältere Einträge werden jede Nacht automatisch gelöscht.",
+          "Demo-Unternehmen: werden nach 24 Stunden automatisch gelöscht."
+        ]
+      },
+      {
+        "h": "Ihre Rechte",
+        "p": [
+          "Sie können Ihre Daten einsehen, berichtigen, exportieren und löschen. In der App können Sie unter Einstellungen alle Daten über Sie als JSON herunterladen und Ihr Konto löschen. Sie können außerdem der Verarbeitung widersprechen, uns um deren Einschränkung bitten und sich bei einer Datenschutz-Aufsichtsbehörde beschweren.",
+          "Wenn Ihre Daten für ein Unternehmen gespeichert sind, können Sie sich auch direkt an das Unternehmen wenden. Wir leiten Ihre Anfrage weiter."
+        ]
+      },
+      {
+        "h": "Cookies und lokaler Speicher",
+        "p": [
+          "Wir speichern nur, was die Website braucht, sowie Einstellungen und anonyme Analyse, wenn Sie diese erlauben. Die Cookie-Richtlinie listet jeden Eintrag auf, und über die Cookie-Einstellungen in der Fußzeile können Sie Ihre Auswahl jederzeit ändern."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "sections": [
+      {
+        "h": "Geltungsbereich",
+        "p": [
+          "Diese Bedingungen gelten für die Nutzung von Passwerk durch Unternehmen („Kunden“) und durch die Personen, die diese einladen (Admins, Bauleitung, Einlasskontrollen und Mitarbeitende). Passwerk wird nur für Unternehmen angeboten, nicht für Verbraucher."
+        ]
+      },
+      {
+        "h": "Der Dienst",
+        "p": [
+          "Mit Passwerk kann ein Kunde festhalten, welche Nachweise seine Baustellen verlangen, die Nachweise der Mitarbeitenden sammeln, Ausweise mit QR-Codes ausstellen und am Eingang prüfen, ob eine Person freigegeben ist. Das Ergebnis beruht auf den Daten, die der Kunde und seine Mitarbeitenden eingeben. Der Kunde bleibt verantwortlich für die Sicherheit auf der Baustelle und dafür, zu entscheiden, wer eine Baustelle betreten darf."
+        ]
+      },
+      {
+        "h": "Konten",
+        "p": [
+          "Halten Sie Ihre Anmeldedaten geheim. Admins sind dafür verantwortlich, wen sie einladen und welche Rolle sie vergeben. Wir können Konten sperren, die genutzt werden, um gegen Gesetze oder diese Bedingungen zu verstoßen."
+        ]
+      },
+      {
+        "h": "Kundendaten",
+        "p": [
+          "Dem Kunden gehören die Daten, die er und seine Mitarbeitenden eingeben. Wir verarbeiten sie nur, um den Dienst bereitzustellen, und wie in der Datenschutzerklärung und im Auftragsverarbeitungsvertrag beschrieben. Nutzer können ihre Daten jederzeit exportieren und ihr Konto löschen."
+        ]
+      },
+      {
+        "h": "Zulässige Nutzung",
+        "p": [
+          "Laden Sie keine Dokumente hoch, die Sie nicht weitergeben dürfen, fälschen Sie keine Nachweise und versuchen Sie nicht, auf Daten eines anderen Unternehmens zuzugreifen oder die Sicherheitsvorkehrungen des Dienstes zu umgehen."
+        ]
+      },
+      {
+        "h": "Preise",
+        "p": [
+          "Die auf der Website gezeigten Preise sind Beispiele. Ein kostenpflichtiger Tarif wird gesondert schriftlich vereinbart. [Ergänzen Sie die echten Geschäftsbedingungen, bevor Sie Gebühren erheben.]"
+        ]
+      },
+      {
+        "h": "Verfügbarkeit und Haftung",
+        "p": [
+          "Wir streben eine hohe Verfügbarkeit an, können aber keinen unterbrechungsfreien Betrieb garantieren. Halten Sie ein Ausweichverfahren für den Eingang bereit. Die Haftung ist im gesetzlich zulässigen Umfang beschränkt; dies beschränkt nicht die Haftung für Vorsatz, grobe Fahrlässigkeit oder die Verletzung von Leben, Körper oder Gesundheit. [Lassen Sie diese Klausel für Ihre Rechtsordnung prüfen.]"
+        ]
+      },
+      {
+        "h": "Änderungen und Beendigung",
+        "p": [
+          "Wir können diese Bedingungen mit angemessener Frist ändern. Kunden können den Dienst jederzeit nicht mehr nutzen; ihre Daten werden gelöscht, wenn das Unternehmen gelöscht wird."
+        ]
+      },
+      {
+        "h": "Anwendbares Recht",
+        "p": [
+          "[Anwendbares Recht und Gerichtsstand.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Impressum",
+    "sections": [
+      {
+        "h": "Betreiber",
+        "p": [
+          "[Name des Unternehmens oder der Person]",
+          "[Straße und Hausnummer]",
+          "[Postleitzahl und Ort, Land]"
+        ]
+      },
+      {
+        "h": "Kontakt",
+        "p": [
+          "E-Mail: [E-Mail-Adresse]",
+          "Telefon: [Telefonnummer]"
+        ]
+      },
+      {
+        "h": "Register und USt-IdNr.",
+        "p": [
+          "[Handelsregister, Registernummer, USt-IdNr., falls zutreffend]"
+        ]
+      },
+      {
+        "h": "Verantwortlich für den Inhalt",
+        "p": [
+          "[Name und Anschrift der für den Inhalt verantwortlichen Person]"
+        ]
+      }
+    ]
+  }
+}

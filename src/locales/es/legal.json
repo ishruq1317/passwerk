@@ -1,0 +1,160 @@
+{
+  "templateNote": "Plantilla, no asesoramiento jurídico. Este texto describe cómo funciona realmente Passwerk, pero no ha sido revisado por un abogado. Haz que lo revisen y completa los datos del responsable antes de usarlo de verdad.",
+  "updated": "Última actualización: 6 de diciembre de 2026",
+  "privacy": {
+    "title": "Política de privacidad",
+    "sections": [
+      {
+        "h": "Quién es el responsable",
+        "p": [
+          "Passwerk es operado por [nombre del responsable, dirección, correo electrónico] («nosotros»). Consulta el Aviso legal para los datos de contacto.",
+          "Respecto a los datos de los trabajadores, la empresa que gestiona las obras e invita a sus trabajadores (la «empresa») decide qué se recopila y por qué. La empresa es la responsable del tratamiento de esos datos; nosotros los tratamos por cuenta de la empresa en virtud de un contrato de encargado del tratamiento. Respecto a los visitantes del sitio web público y a las cuentas propias de los administradores de las empresas, somos nosotros los responsables del tratamiento."
+        ]
+      },
+      {
+        "h": "Qué datos tratamos",
+        "p": [
+          "Datos de la cuenta: correo electrónico, una contraseña cifrada (hash) o un enlace de acceso, la empresa a la que perteneces y tu rol.",
+          "Perfil del trabajador: nombre completo, oficio, empresa, tipo de trabajador, una foto de retrato y tu idioma preferido.",
+          "Certificados: el tipo, las fechas de emisión y de caducidad y el archivo que subes. Los metadatos de la foto, como la ubicación, se eliminan en tu navegador antes de subirla.",
+          "Tarjetas de identificación: el número de ID de la tarjeta, su estado y vigencia, y un token aleatorio que se usa en el código QR. El código QR en sí no contiene datos personales.",
+          "Registro de accesos: cuándo se controló una tarjeta, en qué obra, en qué sentido, el resultado y los motivos en ese momento, y quién la controló.",
+          "Datos técnicos: nuestros proveedores de alojamiento tratan direcciones IP y registros de solicitudes para prestar el sitio y protegerlo frente a abusos."
+        ]
+      },
+      {
+        "h": "Por qué los tratamos",
+        "p": [
+          "Para prestar el servicio contratado por la empresa: comprobar en el acceso si una persona cuenta con los certificados que exige una obra (ejecución de un contrato, y el interés legítimo y las obligaciones legales de la empresa en materia de seguridad en la obra).",
+          "Para avisar a trabajadores y responsables antes de que caduquen los certificados.",
+          "Para mantener un registro de quién entró en una obra, que la empresa puede necesitar para la seguridad y para investigar incidentes.",
+          "Si lo permites, para contar las visitas a las páginas de forma anónima (Plausible, sin cookies, sin datos personales)."
+        ]
+      },
+      {
+        "h": "Qué puede ver el público",
+        "p": [
+          "Cualquiera que escanee una tarjeta ve solo: autorizado o no autorizado, el nombre, la foto, el oficio, la empresa, la fecha de caducidad de la tarjeta y la empresa emisora. Los certificados, los motivos y otros detalles solo se muestran al personal de la empresa emisora. La página pública de comprobación está excluida de los motores de búsqueda."
+        ]
+      },
+      {
+        "h": "Proveedores de servicios",
+        "p": [
+          "Supabase, Inc. aloja la base de datos, el inicio de sesión y el almacenamiento de archivos. Vercel, Inc. aloja el sitio web. Si la analítica está activada y das tu consentimiento, Plausible Insights OÜ (Estonia) cuenta las visitas sin cookies. Estos proveedores actúan como encargados del tratamiento en virtud de contratos de encargado del tratamiento. Cuando los datos se transfieren fuera de la UE/EEE, esto se basa en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo. [Confirmar las regiones configuradas para esta instalación.]"
+        ]
+      },
+      {
+        "h": "Cuánto tiempo los conservamos",
+        "p": [
+          "Cuenta, perfil, certificados y tarjetas: hasta que se elimine la cuenta o la empresa dé de baja al trabajador.",
+          "Registro de accesos: durante el periodo que fije la empresa, 12 meses por defecto (de 1 a 120 meses). Las entradas más antiguas se eliminan automáticamente cada noche.",
+          "Empresas de demostración: se eliminan automáticamente a las 24 horas."
+        ]
+      },
+      {
+        "h": "Tus derechos",
+        "p": [
+          "Puedes acceder a tus datos, rectificarlos, exportarlos y eliminarlos. En la app, Ajustes te permite descargar todos los datos sobre ti en JSON y eliminar tu cuenta. También puedes oponerte al tratamiento, solicitarnos que lo limitemos y presentar una reclamación ante una autoridad de control de protección de datos.",
+          "Si tus datos se conservan para una empresa, también puedes ponerte en contacto directamente con ella. Nosotros le trasladaremos tu solicitud."
+        ]
+      },
+      {
+        "h": "Cookies y almacenamiento local",
+        "p": [
+          "Guardamos solo lo que el sitio necesita, más las preferencias y la analítica anónima si las permites. La Política de cookies enumera cada elemento, y Ajustes de cookies, en el pie de página, te permite cambiar tu elección en cualquier momento."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Condiciones del servicio",
+    "sections": [
+      {
+        "h": "Ámbito",
+        "p": [
+          "Estas condiciones se aplican al uso de Passwerk por parte de empresas («clientes») y de las personas que estas invitan (administradores, responsables, controles de acceso y trabajadores). Passwerk se ofrece solo a empresas, no a consumidores."
+        ]
+      },
+      {
+        "h": "El servicio",
+        "p": [
+          "Passwerk permite a un cliente registrar qué certificados exigen sus obras, recopilar los certificados de los trabajadores, emitir tarjetas de identificación con códigos QR y comprobar en el acceso si una persona está autorizada. El resultado se basa en los datos que introducen el cliente y sus trabajadores. El cliente sigue siendo responsable de la seguridad en la obra y de decidir quién puede entrar en ella."
+        ]
+      },
+      {
+        "h": "Cuentas",
+        "p": [
+          "Mantén en secreto tus datos de acceso. Los administradores son responsables de a quién invitan y del rol que asignan. Podemos suspender las cuentas que se usen para infringir la ley o estas condiciones."
+        ]
+      },
+      {
+        "h": "Datos del cliente",
+        "p": [
+          "El cliente es titular de los datos que introducen él y sus trabajadores. Los tratamos únicamente para prestar el servicio y según lo descrito en la Política de privacidad y en el contrato de encargado del tratamiento. Los usuarios pueden exportar sus datos y eliminar su cuenta en cualquier momento."
+        ]
+      },
+      {
+        "h": "Uso aceptable",
+        "p": [
+          "No subas documentos que no tengas derecho a compartir, no falsifiques certificados ni intentes acceder a los datos de otra empresa o eludir la seguridad del servicio."
+        ]
+      },
+      {
+        "h": "Precios",
+        "p": [
+          "Los precios que se muestran en el sitio web son ejemplos. Cualquier plan de pago se acordará por separado y por escrito. [Añadir las condiciones comerciales reales antes de cobrar.]"
+        ]
+      },
+      {
+        "h": "Disponibilidad y responsabilidad",
+        "p": [
+          "Aspiramos a una alta disponibilidad, pero no podemos garantizar un servicio ininterrumpido. Ten un procedimiento alternativo para el acceso. La responsabilidad se limita en la medida permitida por la ley; esto no limita la responsabilidad por dolo, negligencia grave o daños a la vida, la integridad física o la salud. [Hacer revisar esta cláusula para tu jurisdicción.]"
+        ]
+      },
+      {
+        "h": "Cambios y terminación",
+        "p": [
+          "Podemos modificar estas condiciones con un preaviso razonable. Los clientes pueden dejar de usar el servicio en cualquier momento; sus datos se eliminan cuando se elimina la empresa."
+        ]
+      },
+      {
+        "h": "Ley aplicable",
+        "p": [
+          "[Ley aplicable y fuero competente.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Aviso legal",
+    "sections": [
+      {
+        "h": "Responsable",
+        "p": [
+          "[Nombre de la empresa o persona]",
+          "[Calle y número]",
+          "[Código postal y ciudad, país]"
+        ]
+      },
+      {
+        "h": "Contacto",
+        "p": [
+          "Correo electrónico: [dirección de correo electrónico]",
+          "Teléfono: [número de teléfono]"
+        ]
+      },
+      {
+        "h": "Registro e IVA",
+        "p": [
+          "[Registro mercantil, número de registro, NIF-IVA, si procede]"
+        ]
+      },
+      {
+        "h": "Responsable del contenido",
+        "p": [
+          "[Nombre y dirección de la persona responsable del contenido]"
+        ]
+      }
+    ]
+  }
+}

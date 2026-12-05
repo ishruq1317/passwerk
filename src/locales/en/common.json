@@ -1,0 +1,923 @@
+{
+  "common": {
+    "actions": "Actions",
+    "cancel": "Cancel",
+    "close": "Close",
+    "copied": "Copied to clipboard",
+    "copy": "Copy",
+    "copyFailed": "Could not copy. Select the text and copy it yourself.",
+    "delete": "Delete",
+    "deleted": "Deleted",
+    "language": "Language",
+    "save": "Save",
+    "saved": "Saved",
+    "skip": "Skip to content"
+  },
+  "nav": {
+    "accessLog": "Access log",
+    "app": "App",
+    "cards": "Cards",
+    "countLabel_one": "{{count}} item waiting",
+    "countLabel_other": "{{count}} items waiting",
+    "dashboard": "Dashboard",
+    "faq": "FAQ",
+    "history": "My entries",
+    "home": "Passwerk home",
+    "main": "Main",
+    "myCard": "My card",
+    "notifications": "Notifications",
+    "notificationsCount_one": "Notifications, {{count}} unread",
+    "notificationsCount_other": "Notifications, {{count}} unread",
+    "openApp": "Open the app",
+    "openMenu": "Open menu",
+    "pricing": "Pricing",
+    "profile": "Profile and certificates",
+    "reviews": "Reviews",
+    "scan": "Scan",
+    "settings": "Settings",
+    "setup": "Setup",
+    "signOut": "Sign out",
+    "start": "Get started",
+    "workers": "Workers"
+  },
+  "footer": {
+    "cookieSettings": "Cookie settings",
+    "label": "Legal"
+  },
+  "legal": {
+    "cookies": "Cookie Policy",
+    "imprint": "Imprint",
+    "privacy": "Privacy Policy",
+    "terms": "Terms"
+  },
+  "theme": {
+    "dark": "Dark",
+    "label": "Theme",
+    "light": "Light",
+    "system": "System"
+  },
+  "roles": {
+    "admin": "Admin",
+    "checker": "Gate checker",
+    "manager": "Site manager",
+    "worker": "Worker"
+  },
+  "workerType": {
+    "contractor": "Contractor",
+    "employee": "Employee",
+    "visitor": "Visitor"
+  },
+  "status": {
+    "blocked": "Blocked",
+    "clear": "Clear",
+    "expiring": "Expiring soon",
+    "suspended": "Suspended"
+  },
+  "reasons": {
+    "card_expired": "The card expired on {{date}}",
+    "card_revoked": "The card has been revoked",
+    "card_suspended": "The card is suspended",
+    "expired": "{{credential}} expired on {{date}}",
+    "expiring": "{{credential}} expires on {{date}}",
+    "missing": "{{credential}} is missing",
+    "no_card": "No card has been issued",
+    "pending": "{{credential}} is waiting for review",
+    "rejected": "{{credential}} was rejected"
+  },
+  "errors": {
+    "already_member": "This account already belongs to a company.",
+    "card_revoked": "A revoked card cannot be changed. Issue a new one.",
+    "crashText": "Something went wrong on this page. Reload to try again.",
+    "crashTitle": "This page stopped working",
+    "demo_only": "That only works in the demo.",
+    "email": "Enter a valid email address.",
+    "forbidden": "You do not have permission to do that.",
+    "generic": "Something went wrong. Please try again.",
+    "goHome": "Go to the start page",
+    "invalid_code": "This join code is not valid. Check it with your site office.",
+    "invalid_date": "Check the date.",
+    "invalid_invite": "This invite link is not valid or has expired.",
+    "last_admin": "You are the last admin. Make someone else an admin first.",
+    "nameShort": "Enter at least 2 characters.",
+    "network": "No connection. Check your network and try again.",
+    "notFoundText": "The page you are looking for does not exist or has moved.",
+    "notFoundTitle": "Page not found",
+    "rate_limit": "Too many attempts. Wait a minute and try again.",
+    "reload": "Reload",
+    "required": "This field is required.",
+    "tooLong": "This is too long."
+  },
+  "v": {
+    "companyMin": "Enter your company name (at least 2 characters).",
+    "date": "Enter a valid date.",
+    "email": "Enter a valid email address.",
+    "emailRequired": "Enter your email address.",
+    "expiresBeforeIssued": "The expiry date must be after the issue date.",
+    "issuedFuture": "The issue date cannot be in the future.",
+    "joinCode": "A join code has 8 letters and numbers.",
+    "nameMin": "Enter your full name.",
+    "passwordMax": "Use at most 72 characters.",
+    "passwordMin": "Use at least 10 characters.",
+    "passwordRequired": "Enter your password.",
+    "pickType": "Choose a credential type.",
+    "reasonRequired": "Give a reason so the worker knows what to fix.",
+    "terms": "Accept the Terms and Privacy Policy to continue.",
+    "tooLong": "This is too long."
+  },
+  "consent": {
+    "acceptAll": "Accept all",
+    "customise": "Choose",
+    "description": "We only store what the site needs to work. With your permission we also remember your theme and last gate, and, if switched on, count visits without cookies. You can change this at any time under Cookie settings.",
+    "moreTitle": "More information",
+    "prefsIntro": "Choose what Passwerk may store on this device. Necessary items are always on, because sign-in and this choice cannot work without them.",
+    "prefsTitle": "Cookie settings",
+    "rejectAll": "Reject all",
+    "save": "Save my choices",
+    "title": "Your privacy",
+    "categories": {
+      "analytics": {
+        "description": "Counts page visits with Plausible, without cookies and without personal data, so we can see which pages are used.",
+        "title": "Analytics"
+      },
+      "necessary": {
+        "description": "Keeps you signed in, remembers your language and this choice. Always on.",
+        "title": "Necessary"
+      },
+      "preferences": {
+        "description": "Remembers your theme and the gate you last checked at.",
+        "title": "Preferences"
+      }
+    },
+    "items": {
+      "analytics": {
+        "lifetime": "Not stored",
+        "purpose": "Anonymous visit counts"
+      },
+      "consent": {
+        "lifetime": "6 months",
+        "purpose": "Stores your cookie choices"
+      },
+      "language": {
+        "lifetime": "Until you clear it",
+        "purpose": "Remembers the language you chose"
+      },
+      "session": {
+        "lifetime": "Until you sign out",
+        "purpose": "Keeps you signed in"
+      },
+      "site": {
+        "lifetime": "Until you clear it",
+        "purpose": "Remembers the last gate you checked at"
+      },
+      "theme": {
+        "lifetime": "Until you clear it",
+        "purpose": "Remembers light or dark theme"
+      }
+    },
+    "kind": {
+      "cookie": "Cookie",
+      "localStorage": "Local storage"
+    },
+    "table": {
+      "lifetime": "Kept for",
+      "name": "Name",
+      "provider": "Provider",
+      "purpose": "Purpose",
+      "type": "Type"
+    }
+  },
+  "cookiePolicy": {
+    "intro": "This page lists everything Passwerk stores on your device, why, and for how long. It is generated from the same list that drives the cookie banner, so the two always match.",
+    "noThirdParty": "Passwerk loads no advertising, no social media widgets and no tracking pixels.",
+    "version": "Version {{version}}"
+  },
+  "auth": {
+    "backToLogin": "Back to sign in",
+    "badCredentials": "Email or password is wrong.",
+    "capsLock": "Caps Lock is on",
+    "company": "Company name",
+    "createCompany": "Create company",
+    "creating": "Creating…",
+    "email": "Email",
+    "forgot": "Forgot password?",
+    "forgotSubtitle": "Enter your email and we will send you a link to choose a new password.",
+    "forgotTitle": "Reset your password",
+    "google": "Continue with Google",
+    "haveAccount": "Already have an account?",
+    "hidePassword": "Hide password",
+    "loginSubtitle": "Sign in to check cards, manage your workforce or show your own card.",
+    "loginTitle": "Sign in",
+    "magicLink": "Email me a sign-in link",
+    "magicSent": "Check your inbox for a sign-in link.",
+    "newPassword": "New password",
+    "noAccount": "New to Passwerk?",
+    "noSmtpNote": "Password reset emails are switched off in this deployment. Ask your company admin for help.",
+    "notConfigured": "This deployment is not connected to its database yet. Sign-in and the demo are unavailable for now.",
+    "password": "Password",
+    "passwordChanged": "Your password has been changed.",
+    "passwordHint": "At least 10 characters. A short sentence is easy to remember.",
+    "promise": "One card per worker. A green or red answer at the gate in two seconds.",
+    "resend": "Send again",
+    "resent": "Sent again.",
+    "resetExpired": "This reset link has expired. Ask for a new one.",
+    "resetSent": "If an account exists for that address, a reset link is on its way.",
+    "resetTitle": "Choose a new password",
+    "sampleCard": "Sample ID card of a fictional worker",
+    "savePassword": "Save password",
+    "sendReset": "Send reset link",
+    "showPassword": "Show password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "signupFailed": "We could not create your account. Please try again.",
+    "signupSubtitle": "You will be the first admin. You can invite your team afterwards.",
+    "signupTitle": "Create your company",
+    "strengthLabel": "Password strength",
+    "verifyText": "We sent a confirmation link to {{email}}. Open it to finish signing up.",
+    "verifyTitle": "Confirm your email",
+    "workEmail": "Work email",
+    "workerHint": "Joining as a worker? Use the invite link or join code from your site office.",
+    "strength": {
+      "0": "Too short",
+      "1": "Weak",
+      "2": "Fair",
+      "3": "Good",
+      "4": "Strong"
+    }
+  },
+  "welcome": {
+    "haveCode": "Have a join code from your site office?",
+    "subtitle": "Your account is ready but not linked to a company yet.",
+    "title": "Welcome to Passwerk",
+    "useCode": "Join with code"
+  },
+  "join": {
+    "fullName": "Full name",
+    "fullNameHint": "As it should appear on your ID card.",
+    "invalidCode": "This join code does not exist. Check it with your site office.",
+    "invalidInvite": "This invite link is not valid or has expired. Ask for a new one.",
+    "invalidTitle": "Link not valid",
+    "submit": "Join",
+    "subtitle": "You are joining as {{role}}. Next you add your photo and certificates.",
+    "subtitleStaff": "You are joining as {{role}}.",
+    "title": "Join {{org}}"
+  },
+  "demo": {
+    "badge": "Demo",
+    "leave": "Leave the demo",
+    "notice": "You are in a demo company with fictional people. It is deleted after 24 hours.",
+    "text": "Try Passwerk with a fictional company. No sign-up; your demo is private and deleted after 24 hours.",
+    "title": "Try the demo",
+    "as": {
+      "admin": "As an admin",
+      "checker": "As a gate checker",
+      "worker": "As a worker"
+    }
+  },
+  "palette": {
+    "cards": "Cards",
+    "description": "Search pages, workers, sites and cards",
+    "empty": "Nothing found.",
+    "pages": "Pages",
+    "placeholder": "Search…",
+    "sites": "Sites",
+    "title": "Search",
+    "trigger": "Search",
+    "workers": "Workers"
+  },
+  "dashboard": {
+    "complianceHint_one": "of {{count}} worker with a card",
+    "complianceHint_other": "of {{count}} workers with a card",
+    "complianceRate": "Cleared today",
+    "emptyAction": "Start setup",
+    "emptyText": "Add your sites, credential types and requirements, then invite your first workers.",
+    "emptyTitle": "Nothing here yet",
+    "expiring": "Expiring in 30 days",
+    "expiringHint": "certificates",
+    "expiringList": "Expiring soon",
+    "noRefusals": "No refusals in the last 7 days.",
+    "nobodyOnSite": "Nobody is checked in right now.",
+    "onSite": "On site now",
+    "onSiteHint": "checked in, not out",
+    "onSiteList": "On site now",
+    "pending": "Waiting for review",
+    "pendingHint": "certificates and photos",
+    "refusals": "Refused at the gate, last 7 days",
+    "subtitle": "Today across all your sites.",
+    "title": "Dashboard"
+  },
+  "workers": {
+    "add": "Add worker",
+    "addHelp": "Add someone who has no account yet. You can send them an invite later.",
+    "addTitle": "Add a worker",
+    "assignment": "Assignment",
+    "card": "Card",
+    "clearFilters": "Clear filters",
+    "delete": "Delete worker",
+    "deleteText": "Their profile, certificates and card are deleted. Access-log entries stay, without the link to this person.",
+    "deleteTitle": "Delete {{name}}?",
+    "deleted": "Worker deleted",
+    "emailOptional": "Email (optional)",
+    "employer": "Employer",
+    "emptyText": "Invite workers with a link or a join code, or add them yourself.",
+    "emptyTitle": "No workers yet",
+    "filter": "Filter by status",
+    "invite": "Invite workers",
+    "name": "Name",
+    "noCard": "No card",
+    "noMatchText": "Try another search or clear the filters.",
+    "noMatchTitle": "No workers match",
+    "noSites": "Add a site in Setup to see per-site status.",
+    "notFound": "This worker does not exist or belongs to another company.",
+    "perSite": "Status per site",
+    "recentAccess": "Recent gate checks",
+    "search": "Search by name, employer, trade or ID",
+    "status": "Status",
+    "subtitle": "Everyone with a profile in your company.",
+    "title": "Workers",
+    "trade": "Trade",
+    "type": "Type",
+    "filters": {
+      "all": "All statuses",
+      "blocked": "Blocked",
+      "clear": "Clear",
+      "expiring": "Expiring soon",
+      "nocard": "No card",
+      "suspended": "Suspended"
+    }
+  },
+  "card": {
+    "backLabel": "Back of the ID card",
+    "frontLabel": "Front of the ID card of {{name}}",
+    "idCard": "ID card",
+    "idNumber": "ID number",
+    "ifFound": "If found, please return to",
+    "issue": "Issue card",
+    "issued": "Card issued",
+    "issuedBy": "Issued by",
+    "noPhotoWarning": "This worker has no approved photo yet. The card will show a placeholder.",
+    "noneStaff": "No card yet. Issue one when the profile is complete.",
+    "orVisit": "or visit",
+    "pdfPrint": "PDF for printing",
+    "qrAdminsOnly": "Only admins and the worker can see the QR code.",
+    "qrPending": "QR code not available",
+    "reactivate": "Reactivate",
+    "reactivated": "Card reactivated",
+    "reissue": "Reissue",
+    "reissueText": "The ID number stays the same. The old QR code stops working at once and a new one is created. Print and hand over the new card.",
+    "reissueTitle": "Reissue card {{id}}?",
+    "reissued": "Card reissued with a new QR code",
+    "revoke": "Revoke",
+    "revokeText": "The card for {{name}} stops working for good. This cannot be undone; you can issue a new card later.",
+    "revokeTitle": "Revoke card {{id}}?",
+    "revoked": "Card revoked",
+    "scanForStatus": "Scan for live status",
+    "showBack": "Show the back of the card",
+    "showFront": "Show the front of the card",
+    "statusLine": "{{status}} · issued {{date}}",
+    "suspend": "Suspend",
+    "suspendText": "{{name}} will show as not cleared at every gate until you reactivate the card.",
+    "suspendTitle": "Suspend card {{id}}?",
+    "suspended": "Card suspended",
+    "tapToFlip": "Tap the card to turn it over",
+    "title": "ID card",
+    "validUntil": "Valid until",
+    "validUntilInput": "Valid until",
+    "status": {
+      "active": "Active",
+      "revoked": "Revoked",
+      "suspended": "Suspended"
+    }
+  },
+  "cards": {
+    "cardStatus": "Card",
+    "emptyText": "Issue cards from a worker's page once their profile is complete.",
+    "emptyTitle": "No cards yet",
+    "goWorkers": "Go to workers",
+    "managerNote": "Only admins can print cards, because the print contains the QR code.",
+    "printSheet_one": "Print sheet ({{count}} card)",
+    "printSheet_other": "Print sheet ({{count}} cards)",
+    "select": "Select {{name}}",
+    "selectAll": "Select all",
+    "subtitle": "Print A4 sheets of 8 cards, fronts and mirrored backs, with crop marks.",
+    "title": "Cards"
+  },
+  "credentials": {
+    "add": "Add certificate",
+    "addHelp": "Upload a photo or PDF of the certificate. A manager checks it before it counts.",
+    "addTitle": "Add a certificate",
+    "emptyStaff": "No certificates uploaded yet.",
+    "emptyTitle": "No certificates yet",
+    "emptyWorker": "Add the certificates your trade needs. You will see what is missing above.",
+    "expiredOn": "expired {{date}}",
+    "expires": "Expiry date",
+    "expiresHint": "Leave empty if it never expires.",
+    "expiresOn": "expires {{date}}",
+    "file": "Certificate file",
+    "fileHint": "JPEG, PNG, WebP or PDF, up to 10 MB. Photo metadata such as location is removed.",
+    "fileOptional": "Certificate file (optional for this type)",
+    "issued": "Issue date",
+    "issuedOn": "issued {{date}}",
+    "noExpiry": "no expiry",
+    "pickType": "Choose a type",
+    "rejectedBecause": "Rejected: {{reason}}",
+    "submit": "Send for review",
+    "submitted": "Sent for review",
+    "type": "Credential type",
+    "view": "View file",
+    "withdraw": "Withdraw {{name}}",
+    "withdrawn": "Certificate withdrawn"
+  },
+  "review": {
+    "approve": "Approve",
+    "approved": "Approved",
+    "emptyText": "New certificates and photos appear here for review.",
+    "emptyTitle": "All caught up",
+    "noFile": "No file attached",
+    "photoDetail": "Check that the face is clear and matches the person.",
+    "photoTitle": "Card photo",
+    "reason": "Reason",
+    "reject": "Reject",
+    "rejectHelp": "The worker sees this reason and can upload again.",
+    "rejectPhotoTitle": "Reject the photo of {{name}}?",
+    "rejectTitle": "Reject {{name}}?",
+    "rejected": "Rejected",
+    "submitted": "Submitted {{date}}",
+    "subtitle": "Certificates and photos waiting for a decision, oldest first.",
+    "title": "Reviews",
+    "status": {
+      "approved": "Approved",
+      "pending": "Waiting for review",
+      "rejected": "Rejected"
+    }
+  },
+  "setup": {
+    "add": "Add",
+    "checklist": "Setup steps",
+    "deleteLabel": "Delete {{name}}",
+    "deleteTitle": "Delete {{name}}?",
+    "new": "New",
+    "stepDone": "done",
+    "stepTodo": "to do",
+    "subtitle": "Set up your company once. Changes apply at every gate immediately.",
+    "title": "Setup",
+    "company": {
+      "accent": "Accent colour",
+      "accentInvalid": "Use a colour like #2F5BFF.",
+      "accentLow": "This colour is too light for text on a white card. Cards will use dark ink instead.",
+      "accentPicker": "Pick accent colour",
+      "logo": "Logo",
+      "logoAlt": "Logo of {{name}}",
+      "logoHint": "PNG, JPEG or WebP, up to 1 MB. Shown on cards and on the verification page.",
+      "logoSaved": "Logo saved",
+      "logoSize": "The logo must be 1 MB or smaller.",
+      "logoType": "Use a PNG, JPEG or WebP file.",
+      "lostCard": "Lost-card contact",
+      "lostCardHint": "Printed on the back of every card, e.g. a phone number or email.",
+      "name": "Company name",
+      "removeLogo": "Remove logo",
+      "retention": "Keep the access log for (months)",
+      "retentionHint": "Older entries are deleted automatically. Default 12 months.",
+      "retentionInvalid": "Enter a number from 1 to 120.",
+      "uploadLogo": "Upload logo"
+    },
+    "deleteText": {
+      "credential_types": "Requirements and uploaded certificates of this type are deleted too.",
+      "sites": "Its requirements are deleted. Access-log entries stay, without the site.",
+      "trades": "Its requirements are deleted. Workers with this trade keep their profile without a trade."
+    },
+    "join": {
+      "copy": "Copy join link",
+      "create": "Create join code",
+      "help": "Anyone with this code can join your company as a worker. Put the poster up in the site office, or send the link.",
+      "none": "There is no join code. Create one to let workers sign themselves up.",
+      "posterCode": "Or sign up at {{site}} and enter this code:",
+      "posterText": "Scan with your phone camera, create your account and upload your certificates. You get your ID card once they are checked.",
+      "posterTitle": "Join {{name}} on Passwerk",
+      "print": "Print poster",
+      "qrAlt": "QR code with the join link",
+      "regen": "New code",
+      "regenText": "The current code and poster stop working at once. People who already joined are not affected.",
+      "regenTitle": "Create a new join code?",
+      "regenerated": "New join code created"
+    },
+    "people": {
+      "anyone": "Anyone with the link",
+      "copyLink": "Copy link",
+      "createLink": "Create invite link",
+      "email": "Email",
+      "emailOptional": "Optional: only this address can use the link",
+      "expires": "expires {{date}}",
+      "inviteHelp": "Create a personal invite link and send it however you like. Links work once and expire after 14 days.",
+      "inviteTitle": "Invite someone",
+      "language": "Their language",
+      "linkReady": "Invite link copied:",
+      "members": "People with access",
+      "noPending": "No open invites.",
+      "pending": "Open invites",
+      "remove": "Remove access",
+      "removeLabel": "Remove access for {{name}}",
+      "removeText": "They can no longer sign in to your company. A worker's profile and card stay until you delete them.",
+      "removeTitle": "Remove access for {{name}}?",
+      "revoke": "Revoke",
+      "revokeText": "The link stops working at once.",
+      "revokeTitle": "Revoke this invite?",
+      "role": "Role",
+      "roleOf": "Role of {{name}}",
+      "unnamed": "Unnamed account",
+      "you": "you"
+    },
+    "requirements": {
+      "caption": "Required credentials per trade at {{site}}",
+      "cell": "{{trade}} needs {{type}}",
+      "copied": "Requirements copied",
+      "copy": "Copy these to another site…",
+      "help": "Tick what each trade needs on this site. A worker is only cleared when every ticked credential is approved and valid.",
+      "needAll": "Add at least one site, one trade and one credential type first.",
+      "site": "Site",
+      "trade": "Trade"
+    },
+    "sites": {
+      "address": "Address",
+      "empty": "No sites yet. Add your first site below.",
+      "name": "Site name"
+    },
+    "step": {
+      "people": "Invite workers",
+      "requirements": "Set requirements",
+      "sites": "Add sites",
+      "types": "Add credential types"
+    },
+    "tabs": {
+      "company": "Company",
+      "join": "Join code",
+      "people": "People",
+      "requirements": "Trades and requirements",
+      "sites": "Sites",
+      "types": "Credential types"
+    },
+    "trades": {
+      "empty": "No trades yet. Add one below.",
+      "name": "Trade",
+      "title": "Trades"
+    },
+    "types": {
+      "category": "Category",
+      "empty": "No credential types yet. Add one below.",
+      "evidence": "File required",
+      "name": "Name",
+      "validity": "Valid for (months)",
+      "validityInvalid": "Enter a number of months from 1 to 240, or leave it empty."
+    }
+  },
+  "log": {
+    "allResults": "All results",
+    "allSites": "All sites",
+    "checker": "Checked by",
+    "checkerSubtitle": "The checks you logged.",
+    "csv": "Download CSV",
+    "direction": "Direction",
+    "emptyOwn": "Your gate checks will appear here.",
+    "emptyText": "Entries appear here when a checker logs an entry or exit.",
+    "emptyTitle": "No entries in this period",
+    "from": "From",
+    "goScan": "Open the scanner",
+    "historySubtitle": "Every time your card was checked at a gate, and by whom.",
+    "historyTitle": "My entries",
+    "reasons": "Reasons",
+    "result": "Result",
+    "site": "Site",
+    "subtitle": "Who entered which site, when, the result and who checked.",
+    "time": "Time",
+    "title": "Access log",
+    "to": "To",
+    "truncated": "Showing the newest 1,000 entries. Narrow the dates to see more.",
+    "worker": "Worker",
+    "you": "You",
+    "dir": {
+      "in": "In",
+      "out": "Out"
+    }
+  },
+  "scan": {
+    "addSite": "Add a site",
+    "aim": "Point the camera at the QR code on the back of the card",
+    "cameraLabel": "Camera view",
+    "checking": "Checking…",
+    "demoHint": "Demo: try one of these ID numbers:",
+    "demoHintChecker": "No card to hand? Use manual lookup with a demo ID number.",
+    "idHint": "Printed on the front of the card, e.g. PW-7K4M-2Q9Z",
+    "idLabel": "ID number",
+    "invalidText": "This QR code or ID number does not belong to a valid card. Do not let the person in.",
+    "logEntry": "Log entry",
+    "logExit": "Log exit",
+    "loggedIn": "Entry logged at {{time}}",
+    "loggedOut": "Exit logged at {{time}}",
+    "lookup": "Look up",
+    "manual": "Enter ID number",
+    "next": "Next check",
+    "noSitesText": "A checker scans for a site. Add your first site in Setup.",
+    "noSitesTitle": "No sites yet",
+    "otherCompany": "This card belongs to another company. Only the public result is shown.",
+    "pickSite": "Choose the gate's site",
+    "site": "Site",
+    "starting": "Starting camera…",
+    "torch": "Torch",
+    "useCamera": "Use camera",
+    "camera": {
+      "denied": "Camera access is blocked. Allow the camera in your browser settings, or enter the ID number.",
+      "paused": "Camera paused.",
+      "running": "Camera on",
+      "starting": "Starting camera…",
+      "unavailable": "No camera found. Enter the ID number instead."
+    },
+    "idError": {
+      "checksum": "This ID number has a typo: the last character does not match.",
+      "format": "An ID number looks like PW-XXXX-XXXX."
+    },
+    "result": {
+      "blocked": "Not cleared",
+      "clear": "Cleared",
+      "cleared": "Cleared",
+      "expiring": "Cleared, expiring soon",
+      "invalid": "Not a valid card",
+      "not_cleared": "Not cleared",
+      "suspended": "Card suspended"
+    }
+  },
+  "verify": {
+    "checkedAt": "Checked {{time}}",
+    "employer": "Employer",
+    "invalidText": "This link does not belong to a valid card. The card may have been replaced or withdrawn.",
+    "issuedBy": "Card issued by {{org}}",
+    "name": "Name",
+    "offline": "Could not check the card. Check your connection.",
+    "photoAlt": "Photo of {{name}}",
+    "privacy": "This page shows only what is needed at a gate. Certificates and personal details stay private.",
+    "retry": "Try again",
+    "staffDetail": "Details for your company",
+    "title": "Card check",
+    "trade": "Trade",
+    "validUntil": "Card valid until",
+    "status": {
+      "cleared": "Cleared",
+      "invalid": "Not a valid card",
+      "not_cleared": "Not cleared"
+    }
+  },
+  "myCard": {
+    "allGood": "Everything is in order.",
+    "completeProfile": "Complete your profile",
+    "liveStatus": "Live status, the same a gate checker sees",
+    "noneText": "Your card is issued once your photo and certificates are approved.",
+    "noneTitle": "No card yet",
+    "present": "Show to checker",
+    "qrLabel": "QR code for gate checks",
+    "subtitle": "Show it at the gate, or let the checker scan the printed card.",
+    "title": "My card",
+    "whoScanned": "Recent checks",
+    "photo": {
+      "approved": "Photo approved",
+      "none": "No photo yet",
+      "pending": "Photo waiting for review",
+      "rejected": "Photo rejected"
+    }
+  },
+  "profile": {
+    "certificates": "Certificates",
+    "details": "Details",
+    "employer": "Employer",
+    "employerHint": "The company you work for, if not the site owner.",
+    "needed": "Needed for your trade",
+    "noTrade": "Choose your trade to see which certificates you need.",
+    "photo": "Card photo",
+    "photoAlt": "Your card photo",
+    "photoHelp": "A clear, recent photo of your face, like a passport photo. It is checked before it appears on your card.",
+    "replacePhoto": "Replace photo",
+    "status": "Status",
+    "subtitle": "Your details, photo and certificates.",
+    "title": "Profile and certificates",
+    "trade": "Trade",
+    "tradeHint": "This decides which certificates you need.",
+    "uploadPhoto": "Upload photo"
+  },
+  "upload": {
+    "badType": "Use a JPEG, PNG, WebP or PDF file.",
+    "cropHelp": "Drag to place your face inside the guide. Use the slider to zoom.",
+    "cropTitle": "Crop your photo",
+    "failed": "Upload failed. Please try again.",
+    "fileRequired": "Add the certificate file.",
+    "photoSaved": "Photo saved. It will be checked soon.",
+    "tooBig": "This file is too large.",
+    "usePhoto": "Use this photo",
+    "zoom": "Zoom"
+  },
+  "notifications": {
+    "cardIssued": "Your ID card has been issued. You can show it from My card.",
+    "dismiss": "Dismiss",
+    "emptyText": "Reminders about expiring certificates and reviews appear here.",
+    "emptyTitle": "No notifications",
+    "expired": "{{credential}} of {{worker}} expired on {{date}}.",
+    "expiredOwn": "Your {{credential}} expired on {{date}}. Upload a new one to stay cleared.",
+    "expiring_one": "{{credential}} of {{worker}} expires in {{count}} day ({{date}}).",
+    "expiring_other": "{{credential}} of {{worker}} expires in {{count}} days ({{date}}).",
+    "expiringOwn_one": "Your {{credential}} expires in {{count}} day ({{date}}).",
+    "expiringOwn_other": "Your {{credential}} expires in {{count}} days ({{date}}).",
+    "new": "New",
+    "openCard": "Open my card",
+    "openProfile": "Update certificates",
+    "openReviews": "Open reviews",
+    "openWorkers": "Open workers",
+    "reviews_one": "{{count}} item is waiting for review.",
+    "reviews_other": "{{count}} items are waiting for review.",
+    "subtitle": "Reminders at 30 days, 7 days and on the day a certificate expires.",
+    "title": "Notifications"
+  },
+  "settings": {
+    "account": "Account",
+    "anonymous": "Demo account (no email)",
+    "company": "Company",
+    "delete": "Delete my account",
+    "deleteConfirmText": "Your account and everything linked to it is deleted for good. To confirm, type {{word}} below.",
+    "deleteConfirmTitle": "Delete your account?",
+    "deleteForever": "Delete for good",
+    "deleteText": "Deletes your sign-in, your worker profile, photo, certificates and card. Gate checks stay in your company's log without your name.",
+    "deleteTextAdmin": "If you are the only person in your company, the whole company is deleted. If others remain, make someone else an admin first.",
+    "deleteTitle": "Delete account",
+    "deleteWord": "DELETE",
+    "deleted": "Your account has been deleted.",
+    "display": "Display",
+    "email": "Email",
+    "export": "Download my data (JSON)",
+    "lastAdmin": "You are the last admin. Make someone else an admin in Setup → People first.",
+    "notRemembered": "Your theme is not remembered on this device, because preferences are switched off in Cookie settings.",
+    "privacy": "Privacy and your data",
+    "privacyText": "Change what this device stores, or download everything Passwerk holds about you.",
+    "role": "Role",
+    "subtitle": "Your language, theme and data.",
+    "title": "Settings",
+    "typeWord": "Type {{word}}"
+  },
+  "landing": {
+    "ctaDemo": "Try the live demo",
+    "ctaNote": "The demo needs no sign-up. It creates a private, fictional company that is deleted after 24 hours.",
+    "ctaStart": "Create your company",
+    "eyebrow": "Workforce ID for construction and industrial sites",
+    "sampleCaption": "Sample ID card of a fictional worker. Tap it to see the QR code on the back.",
+    "subtitle": "Passwerk keeps every worker's certificates in one place, prints a photo ID card with a QR code, and tells the gate in two seconds whether that person is cleared for this site today.",
+    "title": "Know who is cleared before they step on site",
+    "titleTag": "Workforce ID cards with live compliance",
+    "faq": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "What is inside the QR code?",
+          "a": "Only a random link. The code itself holds no name, no certificate and no personal data. When the card is reissued the old link stops working."
+        },
+        {
+          "q": "What does someone see when they scan a card?",
+          "a": "Anyone can see cleared or not cleared, the name, photo, trade, employer and the card's expiry date. Certificates, reasons and other details are only shown to staff of the company that issued the card."
+        },
+        {
+          "q": "Do gate checkers need to install an app?",
+          "a": "No. The scanner runs in the phone's browser. Any phone camera can also open the public check page."
+        },
+        {
+          "q": "What happens when a card is lost?",
+          "a": "An admin suspends or reissues it in a few clicks. A reissued card keeps the same ID number, gets a new QR code, and the old one stops working at once."
+        },
+        {
+          "q": "How do workers get onboarded?",
+          "a": "With a personal invite link or a company join code, also as a printable QR poster. Workers add their own photo and certificates, a manager approves them."
+        },
+        {
+          "q": "Can workers see and delete their data?",
+          "a": "Yes. Every user can download all their data as JSON and delete their account from Settings. Workers can also see each time their card was checked, and by whom."
+        },
+        {
+          "q": "Is the pricing real?",
+          "a": "No. Passwerk is a working product built as a portfolio project. The prices on this page are examples to show how per-worker pricing would look."
+        }
+      ]
+    },
+    "features": {
+      "subtitle": "Real screenshots from the demo company.",
+      "title": "Everything the site office needs",
+      "access-log": {
+        "alt": "Access log table filtered by site and date",
+        "h": "Access log",
+        "p": "Who entered which site, when, the result and who checked. Filter it and download it as CSV."
+      },
+      "cards": {
+        "alt": "Card printing page with workers selected for an A4 sheet",
+        "h": "Print-ready cards",
+        "p": "ISO ID-1 cards as PNG or PDF, or A4 sheets of eight with crop marks and mirrored backs."
+      },
+      "dashboard": {
+        "alt": "Dashboard with workers on site, expiring certificates and refusals",
+        "h": "Dashboard",
+        "p": "Who is on site now, what expires in the next 30 days, what waits for review."
+      },
+      "reviews": {
+        "alt": "Review queue with a certificate waiting for approval",
+        "h": "Review queue",
+        "p": "Approve or reject certificates and photos. Rejections need a reason, so the worker knows what to fix."
+      },
+      "scanner": {
+        "alt": "Phone scanner showing a full-screen green cleared result",
+        "h": "Gate scanner",
+        "p": "A full-screen green or red answer with the reasons, readable in sunlight and with gloves on."
+      },
+      "worker": {
+        "alt": "Worker page with certificates, card and status per site",
+        "h": "Worker record",
+        "p": "Certificates, card lifecycle and status per site on one page."
+      }
+    },
+    "final": {
+      "text": "Set up your sites and requirements in an afternoon. Or look around the demo first.",
+      "title": "Make the gate check the easy part"
+    },
+    "how": {
+      "step": "Step {{n}}",
+      "title": "How it works",
+      "steps": [
+        {
+          "h": "Set requirements",
+          "p": "Add your sites and credential types, then tick which certificates each trade needs on each site."
+        },
+        {
+          "h": "Onboard workers",
+          "p": "Workers join with a link or code, add a photo and upload certificates. You approve them and print the card."
+        },
+        {
+          "h": "Scan at the gate",
+          "p": "The checker scans the card. Green means cleared for this site today; red shows exactly what is missing."
+        }
+      ]
+    },
+    "phone": {
+      "caption": "Illustration: a checker's phone showing a green cleared result for the sample worker.",
+      "cleared": "Cleared",
+      "logEntry": "Log entry"
+    },
+    "pricing": {
+      "example": "Example pricing: not a real offer",
+      "note": "Prices per active worker per month, excluding VAT. A worker is active in a month when their card was checked at least once.",
+      "title": "Pricing",
+      "plans": [
+        {
+          "name": "Site",
+          "price": 1.5,
+          "unit": "per active worker / month",
+          "features": [
+            "One site",
+            "ID cards and gate scanner",
+            "Certificate reminders",
+            "Access log for 12 months"
+          ]
+        },
+        {
+          "name": "Company",
+          "price": 2.5,
+          "unit": "per active worker / month",
+          "features": [
+            "Unlimited sites",
+            "Requirements per site and trade",
+            "Card print sheets",
+            "Access log up to 10 years",
+            "Company logo and colour"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Group",
+          "price": 3.5,
+          "unit": "per active worker / month",
+          "features": [
+            "Everything in Company",
+            "Several companies under one account",
+            "Data export for audits",
+            "Priority support"
+          ]
+        }
+      ]
+    },
+    "problem": {
+      "title": "The problem at the gate",
+      "items": [
+        {
+          "h": "Paper does not expire on its own",
+          "p": "A laminated card looks the same the day after a safety certificate runs out. The gate cannot tell."
+        },
+        {
+          "h": "Every site needs something else",
+          "p": "Hot works on one site, working at height on another. Checking it by hand at 6:30 in the morning means queues or guesswork."
+        },
+        {
+          "h": "Nobody knows who is on site",
+          "p": "When there is an incident, the list of who went in is a clipboard, if it exists at all."
+        }
+      ]
+    }
+  }
+}

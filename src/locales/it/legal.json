@@ -1,0 +1,160 @@
+{
+  "templateNote": "Modello, non consulenza legale. Questo testo descrive come funziona effettivamente Passwerk, ma non è stato verificato da un avvocato. Fallo revisionare e compila i dati del gestore prima dell'uso reale.",
+  "updated": "Ultimo aggiornamento: 6 dicembre 2026",
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "sections": [
+      {
+        "h": "Chi è responsabile",
+        "p": [
+          "Passwerk è gestito da [nome del gestore, indirizzo, email] (\"noi\"). I recapiti sono nelle Note legali.",
+          "Per i dati dei lavoratori, l'azienda che gestisce i cantieri e invita i propri lavoratori (l'\"azienda\") decide quali dati raccogliere e perché. L'azienda è il titolare del trattamento di questi dati; noi li trattiamo per suo conto in base a un accordo sul trattamento dei dati. Per i visitatori del sito web pubblico e per gli account personali degli amministratori aziendali, il titolare del trattamento siamo noi."
+        ]
+      },
+      {
+        "h": "Quali dati trattiamo",
+        "p": [
+          "Dati dell'account: indirizzo email, una password sotto forma di hash o un link di accesso, l'azienda a cui appartieni e il tuo ruolo.",
+          "Profilo del lavoratore: nome e cognome, mansione, datore di lavoro, tipo di lavoratore, una foto ritratto e la tua lingua preferita.",
+          "Attestati: il tipo, le date di rilascio e di scadenza e il file che carichi. I metadati della foto, come la posizione, vengono rimossi nel tuo browser prima del caricamento.",
+          "Tesserini: il numero ID, lo stato e la validità del tesserino e un token casuale usato nel codice QR. Il codice QR stesso non contiene dati personali.",
+          "Registro accessi: quando un tesserino è stato controllato, in quale cantiere, in quale direzione, l'esito e i motivi in quel momento, e chi ha eseguito il controllo.",
+          "Dati tecnici: i nostri fornitori di hosting trattano indirizzi IP e log delle richieste per erogare il sito e proteggerlo da abusi."
+        ]
+      },
+      {
+        "h": "Perché li trattiamo",
+        "p": [
+          "Per fornire il servizio a cui l'azienda si è iscritta: verificare al varco se una persona possiede gli attestati richiesti da un cantiere (esecuzione di un contratto, e legittimo interesse e obblighi di legge dell'azienda in materia di sicurezza del cantiere).",
+          "Per ricordare a lavoratori e responsabili le scadenze prima che gli attestati scadano.",
+          "Per conservare una traccia di chi è entrato in un cantiere, di cui l'azienda può avere bisogno per la sicurezza e per le indagini su incidenti.",
+          "Se lo consenti, per contare in forma anonima le visite alle pagine (Plausible, senza cookie, senza dati personali)."
+        ]
+      },
+      {
+        "h": "Cosa può vedere il pubblico",
+        "p": [
+          "Chi scansiona un tesserino vede solo: autorizzato o non autorizzato, il nome, la foto, la mansione, il datore di lavoro, la data di scadenza del tesserino e l'azienda emittente. Attestati, motivi e altri dettagli sono mostrati solo al personale dell'azienda emittente. La pagina pubblica di controllo è esclusa dai motori di ricerca."
+        ]
+      },
+      {
+        "h": "Fornitori di servizi",
+        "p": [
+          "Supabase, Inc. ospita il database, l'accesso e l'archiviazione dei file. Vercel, Inc. ospita il sito web. Se le statistiche sono attivate e tu acconsenti, Plausible Insights OÜ (Estonia) conta le visite senza cookie. Questi fornitori agiscono come responsabili del trattamento in base ad accordi sul trattamento dei dati. Quando i dati vengono trasferiti al di fuori dell'UE/SEE, il trasferimento si basa sul EU-US Data Privacy Framework o su clausole contrattuali standard. [Conferma le regioni configurate per questa installazione.]"
+        ]
+      },
+      {
+        "h": "Per quanto tempo li conserviamo",
+        "p": [
+          "Account, profilo, attestati e tesserini: fino all'eliminazione dell'account o fino a quando l'azienda rimuove il lavoratore.",
+          "Registro accessi: per il periodo stabilito dall'azienda, 12 mesi per impostazione predefinita (da 1 a 120 mesi). Le voci più vecchie vengono eliminate automaticamente ogni notte.",
+          "Aziende demo: eliminate automaticamente dopo 24 ore."
+        ]
+      },
+      {
+        "h": "I tuoi diritti",
+        "p": [
+          "Puoi accedere ai tuoi dati, correggerli, esportarli ed eliminarli. Nell'app, Impostazioni ti permette di scaricare in formato JSON tutti i dati che ti riguardano e di eliminare il tuo account. Puoi inoltre opporti al trattamento, chiederci di limitarlo e proporre reclamo a un'autorità di controllo per la protezione dei dati.",
+          "Se i tuoi dati sono conservati per conto di un'azienda, puoi anche contattare direttamente l'azienda. Noi inoltreremo la tua richiesta."
+        ]
+      },
+      {
+        "h": "Cookie e local storage",
+        "p": [
+          "Memorizziamo solo ciò che serve al funzionamento del sito, più le preferenze e le statistiche anonime se le consenti. La Cookie Policy elenca ogni elemento e Impostazioni cookie, nel piè di pagina, ti permette di cambiare la tua scelta in qualsiasi momento."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termini di servizio",
+    "sections": [
+      {
+        "h": "Ambito di applicazione",
+        "p": [
+          "Questi termini si applicano all'uso di Passwerk da parte di aziende (\"clienti\") e delle persone che esse invitano (amministratori, responsabili, addetti al controllo accessi e lavoratori). Passwerk è offerto solo alle imprese, non ai consumatori."
+        ]
+      },
+      {
+        "h": "Il servizio",
+        "p": [
+          "Passwerk consente a un cliente di registrare quali attestati richiedono i suoi cantieri, raccogliere gli attestati dei lavoratori, emettere tesserini con codice QR e verificare al varco se una persona è autorizzata. L'esito si basa sui dati inseriti dal cliente e dai suoi lavoratori. Il cliente resta responsabile della sicurezza del cantiere e della decisione su chi può entrarvi."
+        ]
+      },
+      {
+        "h": "Account",
+        "p": [
+          "Mantieni segreti i tuoi dati di accesso. Gli amministratori sono responsabili di chi invitano e del ruolo che assegnano. Possiamo sospendere gli account usati per violare la legge o questi termini."
+        ]
+      },
+      {
+        "h": "Dati del cliente",
+        "p": [
+          "Il cliente è titolare dei dati che inserisce lui stesso e che inseriscono i suoi lavoratori. Li trattiamo solo per fornire il servizio e come descritto nell'Informativa sulla privacy e nell'accordo sul trattamento dei dati. Gli utenti possono esportare i propri dati ed eliminare il proprio account in qualsiasi momento."
+        ]
+      },
+      {
+        "h": "Uso consentito",
+        "p": [
+          "Non caricare documenti che non hai il diritto di condividere, non falsificare attestati e non tentare di accedere ai dati di un'altra azienda né di aggirare la sicurezza del servizio."
+        ]
+      },
+      {
+        "h": "Prezzi",
+        "p": [
+          "I prezzi mostrati sul sito web sono esempi. Qualsiasi piano a pagamento sarà concordato separatamente per iscritto. [Aggiungi le condizioni commerciali reali prima di addebitare importi.]"
+        ]
+      },
+      {
+        "h": "Disponibilità e responsabilità",
+        "p": [
+          "Puntiamo a un'elevata disponibilità ma non possiamo garantire un servizio ininterrotto. Tieni pronta una procedura alternativa per il varco. La responsabilità è limitata nella misura consentita dalla legge; ciò non limita la responsabilità per dolo, colpa grave o lesioni alla vita, all'integrità fisica o alla salute. [Fai verificare questa clausola per la tua giurisdizione.]"
+        ]
+      },
+      {
+        "h": "Modifiche e cessazione",
+        "p": [
+          "Possiamo modificare questi termini con un ragionevole preavviso. I clienti possono smettere di usare il servizio in qualsiasi momento; i loro dati vengono eliminati quando l'azienda viene eliminata."
+        ]
+      },
+      {
+        "h": "Legge applicabile",
+        "p": [
+          "[Legge applicabile e foro competente.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Note legali",
+    "sections": [
+      {
+        "h": "Gestore",
+        "p": [
+          "[Nome dell'azienda o della persona]",
+          "[Via e numero civico]",
+          "[CAP e città, paese]"
+        ]
+      },
+      {
+        "h": "Contatti",
+        "p": [
+          "Email: [indirizzo email]",
+          "Telefono: [numero di telefono]"
+        ]
+      },
+      {
+        "h": "Registro e partita IVA",
+        "p": [
+          "[Registro delle imprese, numero di iscrizione, partita IVA, se applicabile]"
+        ]
+      },
+      {
+        "h": "Responsabile dei contenuti",
+        "p": [
+          "[Nome e indirizzo della persona responsabile dei contenuti]"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "templateNote": "Modèle, ne constitue pas un conseil juridique. Ce texte décrit le fonctionnement réel de Passwerk, mais n'a pas été relu par un juriste. Faites-le relire et renseignez les informations de l'exploitant avant tout usage réel.",
+  "updated": "Dernière mise à jour : 6 décembre 2026",
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "sections": [
+      {
+        "h": "Responsable du traitement",
+        "p": [
+          "Passwerk est exploité par [nom, adresse et e-mail de l'exploitant] (« nous »). Consultez les Mentions légales pour les coordonnées.",
+          "Pour les données des travailleurs, l'entreprise qui gère les chantiers et invite ses travailleurs (l'« entreprise ») décide des données collectées et des raisons de leur collecte. L'entreprise est responsable du traitement de ces données ; nous les traitons pour son compte dans le cadre d'un accord de traitement des données. Pour les visiteurs du site web public et pour les comptes personnels des administrateurs d'entreprise, nous sommes responsables du traitement."
+        ]
+      },
+      {
+        "h": "Ce que nous traitons",
+        "p": [
+          "Données de compte : adresse e-mail, mot de passe haché ou lien de connexion, entreprise à laquelle vous appartenez et votre rôle.",
+          "Profil du travailleur : nom complet, métier, employeur, type de travailleur, photo d'identité et langue préférée.",
+          "Certificats : le type, les dates de délivrance et d'expiration et le fichier que vous téléversez. Les métadonnées de la photo, comme la localisation, sont supprimées dans votre navigateur avant le téléversement.",
+          "Cartes d'identification : le numéro d'identification de la carte, son statut et sa validité, ainsi qu'un jeton aléatoire utilisé dans le code QR. Le code QR lui-même ne contient aucune donnée personnelle.",
+          "Journal des accès : quand une carte a été contrôlée, sur quel chantier, dans quel sens, le résultat et les motifs à ce moment-là, ainsi que la personne qui a effectué le contrôle.",
+          "Données techniques : nos hébergeurs traitent les adresses IP et les journaux de requêtes pour fournir le site et le protéger contre les abus."
+        ]
+      },
+      {
+        "h": "Pourquoi nous les traitons",
+        "p": [
+          "Pour fournir le service auquel l'entreprise a souscrit : vérifier à l'entrée si une personne détient les certificats exigés par un chantier (exécution d'un contrat, ainsi que l'intérêt légitime et les obligations légales de l'entreprise en matière de sécurité des chantiers).",
+          "Pour rappeler aux travailleurs et aux responsables l'expiration prochaine des certificats.",
+          "Pour conserver une trace des personnes entrées sur un chantier, dont l'entreprise peut avoir besoin pour la sécurité et les enquêtes en cas d'incident.",
+          "Si vous l'autorisez, pour compter les visites de pages de manière anonyme (Plausible, sans cookies, sans données personnelles)."
+        ]
+      },
+      {
+        "h": "Ce que le public peut voir",
+        "p": [
+          "Toute personne qui scanne une carte voit uniquement : autorisé ou non autorisé, le nom, la photo, le métier, l'employeur, la date d'expiration de la carte et l'entreprise émettrice. Les certificats, les motifs et les autres informations ne sont visibles que par le personnel de l'entreprise émettrice. La page de contrôle publique est exclue des moteurs de recherche."
+        ]
+      },
+      {
+        "h": "Prestataires de services",
+        "p": [
+          "Supabase, Inc. héberge la base de données, l'authentification et le stockage des fichiers. Vercel, Inc. héberge le site web. Si les statistiques sont activées et que vous y consentez, Plausible Insights OÜ (Estonie) compte les visites sans cookies. Ces prestataires agissent en tant que sous-traitants dans le cadre d'accords de traitement des données. Lorsque des données sont transférées hors de l'UE/EEE, ce transfert repose sur le cadre de protection des données UE-États-Unis ou sur des clauses contractuelles types. [Confirmer les régions configurées pour ce déploiement.]"
+        ]
+      },
+      {
+        "h": "Durée de conservation",
+        "p": [
+          "Compte, profil, certificats et cartes : jusqu'à la suppression du compte ou jusqu'à ce que l'entreprise retire le travailleur.",
+          "Journal des accès : pendant la durée fixée par l'entreprise, 12 mois par défaut (de 1 à 120 mois). Les entrées plus anciennes sont supprimées automatiquement chaque nuit.",
+          "Entreprises de démonstration : supprimées automatiquement au bout de 24 heures."
+        ]
+      },
+      {
+        "h": "Vos droits",
+        "p": [
+          "Vous pouvez accéder à vos données, les rectifier, les exporter et les supprimer. Dans l'application, les Paramètres vous permettent de télécharger toutes les données vous concernant au format JSON et de supprimer votre compte. Vous pouvez également vous opposer au traitement, nous demander de le limiter et introduire une réclamation auprès d'une autorité de contrôle de la protection des données.",
+          "Si vos données sont conservées pour le compte d'une entreprise, vous pouvez aussi contacter directement cette entreprise. Nous lui transmettrons votre demande."
+        ]
+      },
+      {
+        "h": "Cookies et stockage local",
+        "p": [
+          "Nous ne stockons que ce dont le site a besoin, ainsi que les préférences et les statistiques anonymes si vous les autorisez. La Politique de cookies liste chaque élément, et les Paramètres des cookies en pied de page vous permettent de modifier votre choix à tout moment."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Conditions générales d'utilisation",
+    "sections": [
+      {
+        "h": "Champ d'application",
+        "p": [
+          "Les présentes conditions s'appliquent à l'utilisation de Passwerk par des entreprises (les « clients ») et par les personnes qu'elles invitent (administrateurs, responsables, contrôleurs d'accès et travailleurs). Passwerk est proposé uniquement aux professionnels, et non aux consommateurs."
+        ]
+      },
+      {
+        "h": "Le service",
+        "p": [
+          "Passwerk permet à un client d'enregistrer les certificats exigés par ses chantiers, de collecter les certificats des travailleurs, d'émettre des cartes d'identification avec code QR et de vérifier à l'entrée si une personne est autorisée. Le résultat repose sur les données saisies par le client et ses travailleurs. Le client reste responsable de la sécurité des chantiers et de la décision de qui peut y entrer."
+        ]
+      },
+      {
+        "h": "Comptes",
+        "p": [
+          "Gardez vos identifiants de connexion secrets. Les administrateurs sont responsables des personnes qu'ils invitent et du rôle qu'ils leur attribuent. Nous pouvons suspendre les comptes utilisés pour enfreindre la loi ou les présentes conditions."
+        ]
+      },
+      {
+        "h": "Données du client",
+        "p": [
+          "Le client est propriétaire des données qu'il saisit et que ses travailleurs saisissent. Nous ne les traitons que pour fournir le service et comme décrit dans la Politique de confidentialité et l'accord de traitement des données. Les utilisateurs peuvent exporter leurs données et supprimer leur compte à tout moment."
+        ]
+      },
+      {
+        "h": "Utilisation acceptable",
+        "p": [
+          "Ne téléversez pas de documents que vous n'avez pas le droit de partager, ne falsifiez pas de certificats et n'essayez pas d'accéder aux données d'une autre entreprise ni de contourner la sécurité du service."
+        ]
+      },
+      {
+        "h": "Tarifs",
+        "p": [
+          "Les prix affichés sur le site web sont des exemples. Toute offre payante sera convenue séparément par écrit. [Ajouter les conditions commerciales réelles avant toute facturation.]"
+        ]
+      },
+      {
+        "h": "Disponibilité et responsabilité",
+        "p": [
+          "Nous visons une haute disponibilité mais ne pouvons garantir un service ininterrompu. Prévoyez une procédure de secours pour l'entrée. La responsabilité est limitée dans la mesure permise par la loi ; cela ne limite pas la responsabilité en cas de faute intentionnelle, de négligence grave ou d'atteinte à la vie, à l'intégrité corporelle ou à la santé. [Faire relire cette clause pour votre juridiction.]"
+        ]
+      },
+      {
+        "h": "Modifications et résiliation",
+        "p": [
+          "Nous pouvons modifier les présentes conditions moyennant un préavis raisonnable. Les clients peuvent cesser d'utiliser le service à tout moment ; leurs données sont supprimées lorsque l'entreprise est supprimée."
+        ]
+      },
+      {
+        "h": "Droit applicable",
+        "p": [
+          "[Droit applicable et lieu de juridiction.]"
+        ]
+      }
+    ]
+  },
+  "imprint": {
+    "title": "Mentions légales",
+    "sections": [
+      {
+        "h": "Exploitant",
+        "p": [
+          "[Nom de l'entreprise ou de la personne]",
+          "[Rue et numéro]",
+          "[Code postal et ville, pays]"
+        ]
+      },
+      {
+        "h": "Contact",
+        "p": [
+          "E-mail : [adresse e-mail]",
+          "Téléphone : [numéro de téléphone]"
+        ]
+      },
+      {
+        "h": "Registre et TVA",
+        "p": [
+          "[Registre du commerce, numéro d'inscription, numéro de TVA, le cas échéant]"
+        ]
+      },
+      {
+        "h": "Responsable du contenu",
+        "p": [
+          "[Nom et adresse de la personne responsable du contenu]"
+        ]
+      }
+    ]
+  }
+}

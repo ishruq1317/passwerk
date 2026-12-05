@@ -1,0 +1,937 @@
+{
+  "common": {
+    "actions": "Działania",
+    "cancel": "Anuluj",
+    "close": "Zamknij",
+    "copied": "Skopiowano do schowka",
+    "copy": "Kopiuj",
+    "copyFailed": "Nie udało się skopiować. Zaznacz tekst i skopiuj go samodzielnie.",
+    "delete": "Usuń",
+    "deleted": "Usunięto",
+    "language": "Język",
+    "save": "Zapisz",
+    "saved": "Zapisano",
+    "skip": "Przejdź do treści"
+  },
+  "nav": {
+    "accessLog": "Dziennik wejść",
+    "app": "Aplikacja",
+    "cards": "Identyfikatory",
+    "countLabel_one": "{{count}} element czeka",
+    "countLabel_few": "{{count}} elementy czekają",
+    "countLabel_many": "{{count}} elementów czeka",
+    "countLabel_other": "{{count}} elementu czeka",
+    "dashboard": "Pulpit",
+    "faq": "FAQ",
+    "history": "Moje wejścia",
+    "home": "Strona główna Passwerk",
+    "main": "Główne",
+    "myCard": "Mój identyfikator",
+    "notifications": "Powiadomienia",
+    "notificationsCount_one": "Powiadomienia, nieprzeczytane: {{count}}",
+    "notificationsCount_few": "Powiadomienia, nieprzeczytane: {{count}}",
+    "notificationsCount_many": "Powiadomienia, nieprzeczytane: {{count}}",
+    "notificationsCount_other": "Powiadomienia, nieprzeczytane: {{count}}",
+    "openApp": "Otwórz aplikację",
+    "openMenu": "Otwórz menu",
+    "pricing": "Cennik",
+    "profile": "Profil i zaświadczenia",
+    "reviews": "Weryfikacje",
+    "scan": "Skanuj",
+    "settings": "Ustawienia",
+    "setup": "Konfiguracja",
+    "signOut": "Wyloguj się",
+    "start": "Zacznij",
+    "workers": "Pracownicy"
+  },
+  "footer": {
+    "cookieSettings": "Ustawienia plików cookie",
+    "label": "Informacje prawne"
+  },
+  "legal": {
+    "cookies": "Polityka cookies",
+    "imprint": "Nota prawna",
+    "privacy": "Polityka prywatności",
+    "terms": "Regulamin"
+  },
+  "theme": {
+    "dark": "Ciemny",
+    "label": "Motyw",
+    "light": "Jasny",
+    "system": "Systemowy"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "checker": "Kontroler wejścia",
+    "manager": "Kierownik budowy",
+    "worker": "Pracownik"
+  },
+  "workerType": {
+    "contractor": "Wykonawca",
+    "employee": "Pracownik etatowy",
+    "visitor": "Gość"
+  },
+  "status": {
+    "blocked": "Zablokowany",
+    "clear": "Dopuszczony",
+    "expiring": "Wkrótce wygasa",
+    "suspended": "Zawieszony"
+  },
+  "reasons": {
+    "card_expired": "Identyfikator wygasł {{date}}",
+    "card_revoked": "Identyfikator został unieważniony",
+    "card_suspended": "Identyfikator jest zawieszony",
+    "expired": "Zaświadczenie {{credential}} wygasło {{date}}",
+    "expiring": "Zaświadczenie {{credential}} wygasa {{date}}",
+    "missing": "Brak zaświadczenia {{credential}}",
+    "no_card": "Nie wydano identyfikatora",
+    "pending": "Zaświadczenie {{credential}} czeka na weryfikację",
+    "rejected": "Zaświadczenie {{credential}} zostało odrzucone"
+  },
+  "errors": {
+    "already_member": "To konto należy już do firmy.",
+    "card_revoked": "Unieważnionego identyfikatora nie można zmienić. Wydaj nowy.",
+    "crashText": "Na tej stronie coś poszło nie tak. Załaduj ją ponownie i spróbuj jeszcze raz.",
+    "crashTitle": "Strona przestała działać",
+    "demo_only": "To działa tylko w wersji demo.",
+    "email": "Podaj prawidłowy adres e-mail.",
+    "forbidden": "Nie masz uprawnień do tej czynności.",
+    "generic": "Coś poszło nie tak. Spróbuj ponownie.",
+    "goHome": "Przejdź na stronę główną",
+    "invalid_code": "Ten kod dołączenia jest nieprawidłowy. Sprawdź go w biurze budowy.",
+    "invalid_date": "Sprawdź datę.",
+    "invalid_invite": "Ten link z zaproszeniem jest nieprawidłowy lub wygasł.",
+    "last_admin": "Jesteś ostatnim administratorem. Najpierw nadaj tę rolę komuś innemu.",
+    "nameShort": "Wpisz co najmniej 2 znaki.",
+    "network": "Brak połączenia. Sprawdź sieć i spróbuj ponownie.",
+    "notFoundText": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+    "notFoundTitle": "Nie znaleziono strony",
+    "rate_limit": "Zbyt wiele prób. Odczekaj minutę i spróbuj ponownie.",
+    "reload": "Załaduj ponownie",
+    "required": "To pole jest wymagane.",
+    "tooLong": "Tekst jest za długi."
+  },
+  "v": {
+    "companyMin": "Podaj nazwę firmy (co najmniej 2 znaki).",
+    "date": "Podaj prawidłową datę.",
+    "email": "Podaj prawidłowy adres e-mail.",
+    "emailRequired": "Podaj swój adres e-mail.",
+    "expiresBeforeIssued": "Data ważności musi być późniejsza niż data wydania.",
+    "issuedFuture": "Data wydania nie może być w przyszłości.",
+    "joinCode": "Kod dołączenia składa się z 8 liter i cyfr.",
+    "nameMin": "Podaj imię i nazwisko.",
+    "passwordMax": "Użyj najwyżej 72 znaków.",
+    "passwordMin": "Użyj co najmniej 10 znaków.",
+    "passwordRequired": "Podaj hasło.",
+    "pickType": "Wybierz rodzaj zaświadczenia.",
+    "reasonRequired": "Podaj powód, aby pracownik wiedział, co poprawić.",
+    "terms": "Zaakceptuj Regulamin i Politykę prywatności, aby kontynuować.",
+    "tooLong": "Tekst jest za długi."
+  },
+  "consent": {
+    "acceptAll": "Akceptuj wszystkie",
+    "customise": "Wybierz",
+    "description": "Zapisujemy tylko to, co jest potrzebne do działania strony. Za Twoją zgodą zapamiętujemy też motyw i ostatnią bramę oraz, jeśli włączono, liczymy odwiedziny bez plików cookie. W każdej chwili możesz to zmienić w Ustawieniach plików cookie.",
+    "moreTitle": "Więcej informacji",
+    "prefsIntro": "Wybierz, co Passwerk może zapisywać na tym urządzeniu. Elementy niezbędne są zawsze włączone, bo bez nich nie działa logowanie ani ten wybór.",
+    "prefsTitle": "Ustawienia plików cookie",
+    "rejectAll": "Odrzuć wszystkie",
+    "save": "Zapisz mój wybór",
+    "title": "Twoja prywatność",
+    "categories": {
+      "analytics": {
+        "description": "Liczy odwiedziny stron za pomocą Plausible, bez plików cookie i bez danych osobowych, abyśmy wiedzieli, które strony są używane.",
+        "title": "Analityka"
+      },
+      "necessary": {
+        "description": "Utrzymuje Cię w stanie zalogowania, zapamiętuje język i ten wybór. Zawsze włączone.",
+        "title": "Niezbędne"
+      },
+      "preferences": {
+        "description": "Zapamiętuje motyw i bramę, przy której ostatnio sprawdzano identyfikatory.",
+        "title": "Preferencje"
+      }
+    },
+    "items": {
+      "analytics": {
+        "lifetime": "Nie jest zapisywane",
+        "purpose": "Anonimowe liczniki odwiedzin"
+      },
+      "consent": {
+        "lifetime": "6 miesięcy",
+        "purpose": "Zapisuje Twój wybór dotyczący plików cookie"
+      },
+      "language": {
+        "lifetime": "Do wyczyszczenia",
+        "purpose": "Zapamiętuje wybrany język"
+      },
+      "session": {
+        "lifetime": "Do wylogowania",
+        "purpose": "Utrzymuje Cię w stanie zalogowania"
+      },
+      "site": {
+        "lifetime": "Do wyczyszczenia",
+        "purpose": "Zapamiętuje ostatnią bramę, przy której sprawdzano identyfikatory"
+      },
+      "theme": {
+        "lifetime": "Do wyczyszczenia",
+        "purpose": "Zapamiętuje jasny lub ciemny motyw"
+      }
+    },
+    "kind": {
+      "cookie": "Plik cookie",
+      "localStorage": "Pamięć lokalna"
+    },
+    "table": {
+      "lifetime": "Okres przechowywania",
+      "name": "Nazwa",
+      "provider": "Dostawca",
+      "purpose": "Cel",
+      "type": "Typ"
+    }
+  },
+  "cookiePolicy": {
+    "intro": "Ta strona wymienia wszystko, co Passwerk zapisuje na Twoim urządzeniu, w jakim celu i na jak długo. Powstaje z tej samej listy, z której korzysta baner cookies, więc oba zawsze się zgadzają.",
+    "noThirdParty": "Passwerk nie ładuje reklam, wtyczek mediów społecznościowych ani pikseli śledzących.",
+    "version": "Wersja {{version}}"
+  },
+  "auth": {
+    "backToLogin": "Wróć do logowania",
+    "badCredentials": "Nieprawidłowy e-mail lub hasło.",
+    "capsLock": "Caps Lock jest włączony",
+    "company": "Nazwa firmy",
+    "createCompany": "Utwórz firmę",
+    "creating": "Tworzenie…",
+    "email": "E-mail",
+    "forgot": "Nie pamiętasz hasła?",
+    "forgotSubtitle": "Podaj swój e-mail, a wyślemy Ci link do ustawienia nowego hasła.",
+    "forgotTitle": "Zresetuj hasło",
+    "google": "Kontynuuj przez Google",
+    "haveAccount": "Masz już konto?",
+    "hidePassword": "Ukryj hasło",
+    "loginSubtitle": "Zaloguj się, aby sprawdzać identyfikatory, zarządzać pracownikami lub pokazać własny identyfikator.",
+    "loginTitle": "Zaloguj się",
+    "magicLink": "Wyślij mi link do logowania",
+    "magicSent": "Sprawdź skrzynkę – wysłaliśmy link do logowania.",
+    "newPassword": "Nowe hasło",
+    "noAccount": "Pierwszy raz w Passwerk?",
+    "noSmtpNote": "Wiadomości do resetowania hasła są w tym wdrożeniu wyłączone. Poproś o pomoc administratora firmy.",
+    "notConfigured": "Ta instalacja nie jest jeszcze połączona z bazą danych. Logowanie i wersja demonstracyjna są chwilowo niedostępne.",
+    "password": "Hasło",
+    "passwordChanged": "Hasło zostało zmienione.",
+    "passwordHint": "Co najmniej 10 znaków. Krótkie zdanie łatwo zapamiętać.",
+    "promise": "Jeden identyfikator na pracownika. Zielona lub czerwona odpowiedź przy bramie w dwie sekundy.",
+    "resend": "Wyślij ponownie",
+    "resent": "Wysłano ponownie.",
+    "resetExpired": "Ten link do resetowania wygasł. Poproś o nowy.",
+    "resetSent": "Jeśli dla tego adresu istnieje konto, link do resetowania jest już w drodze.",
+    "resetTitle": "Ustaw nowe hasło",
+    "sampleCard": "Przykładowy identyfikator fikcyjnego pracownika",
+    "savePassword": "Zapisz hasło",
+    "sendReset": "Wyślij link do resetowania",
+    "showPassword": "Pokaż hasło",
+    "signIn": "Zaloguj się",
+    "signingIn": "Logowanie…",
+    "signupFailed": "Nie udało się utworzyć konta. Spróbuj ponownie.",
+    "signupSubtitle": "Zostaniesz pierwszym administratorem. Zespół możesz zaprosić później.",
+    "signupTitle": "Załóż swoją firmę",
+    "strengthLabel": "Siła hasła",
+    "verifyText": "Wysłaliśmy link potwierdzający na adres {{email}}. Otwórz go, aby dokończyć rejestrację.",
+    "verifyTitle": "Potwierdź swój e-mail",
+    "workEmail": "Służbowy e-mail",
+    "workerHint": "Dołączasz jako pracownik? Użyj linku z zaproszeniem lub kodu dołączenia z biura budowy.",
+    "strength": {
+      "0": "Za krótkie",
+      "1": "Słabe",
+      "2": "Przeciętne",
+      "3": "Dobre",
+      "4": "Silne"
+    }
+  },
+  "welcome": {
+    "haveCode": "Masz kod dołączenia z biura budowy?",
+    "subtitle": "Twoje konto jest gotowe, ale nie jest jeszcze połączone z firmą.",
+    "title": "Witaj w Passwerk",
+    "useCode": "Dołącz za pomocą kodu"
+  },
+  "join": {
+    "fullName": "Imię i nazwisko",
+    "fullNameHint": "Tak, jak mają się pojawić na Twoim identyfikatorze.",
+    "invalidCode": "Ten kod dołączenia nie istnieje. Sprawdź go w biurze budowy.",
+    "invalidInvite": "Ten link z zaproszeniem jest nieprawidłowy lub wygasł. Poproś o nowy.",
+    "invalidTitle": "Nieprawidłowy link",
+    "submit": "Dołącz",
+    "subtitle": "Dołączasz jako: {{role}}. Następnie dodasz zdjęcie i zaświadczenia.",
+    "subtitleStaff": "Dołączasz jako: {{role}}.",
+    "title": "Dołącz do {{org}}"
+  },
+  "demo": {
+    "badge": "Demo",
+    "leave": "Zakończ demo",
+    "notice": "Jesteś w firmie demonstracyjnej z fikcyjnymi osobami. Zostanie usunięta po 24 godzinach.",
+    "text": "Wypróbuj Passwerk na fikcyjnej firmie. Bez rejestracji; Twoje demo jest prywatne i usuwane po 24 godzinach.",
+    "title": "Wypróbuj demo",
+    "as": {
+      "admin": "Jako administrator",
+      "checker": "Jako kontroler wejścia",
+      "worker": "Jako pracownik"
+    }
+  },
+  "palette": {
+    "cards": "Identyfikatory",
+    "description": "Szukaj stron, pracowników, budów i identyfikatorów",
+    "empty": "Nic nie znaleziono.",
+    "pages": "Strony",
+    "placeholder": "Szukaj…",
+    "sites": "Budowy",
+    "title": "Szukaj",
+    "trigger": "Szukaj",
+    "workers": "Pracownicy"
+  },
+  "dashboard": {
+    "complianceHint_one": "z {{count}} pracownika z identyfikatorem",
+    "complianceHint_few": "z {{count}} pracowników z identyfikatorem",
+    "complianceHint_many": "z {{count}} pracowników z identyfikatorem",
+    "complianceHint_other": "z {{count}} pracownika z identyfikatorem",
+    "complianceRate": "Dopuszczeni dzisiaj",
+    "emptyAction": "Rozpocznij konfigurację",
+    "emptyText": "Dodaj budowy, rodzaje zaświadczeń i wymagania, a potem zaproś pierwszych pracowników.",
+    "emptyTitle": "Na razie pusto",
+    "expiring": "Wygasają w ciągu 30 dni",
+    "expiringHint": "zaświadczenia",
+    "expiringList": "Wkrótce wygasają",
+    "noRefusals": "Brak odmów wejścia w ciągu ostatnich 7 dni.",
+    "nobodyOnSite": "Nikt nie jest teraz zameldowany.",
+    "onSite": "Teraz na budowie",
+    "onSiteHint": "weszli, nie wyszli",
+    "onSiteList": "Teraz na budowie",
+    "pending": "Czeka na weryfikację",
+    "pendingHint": "zaświadczenia i zdjęcia",
+    "refusals": "Odmowy wejścia przy bramie, ostatnie 7 dni",
+    "subtitle": "Dzisiaj na wszystkich Twoich budowach.",
+    "title": "Pulpit"
+  },
+  "workers": {
+    "add": "Dodaj pracownika",
+    "addHelp": "Dodaj osobę, która nie ma jeszcze konta. Zaproszenie możesz wysłać później.",
+    "addTitle": "Dodaj pracownika",
+    "assignment": "Przydział",
+    "card": "Identyfikator",
+    "clearFilters": "Wyczyść filtry",
+    "delete": "Usuń pracownika",
+    "deleteText": "Profil, zaświadczenia i identyfikator tej osoby zostaną usunięte. Wpisy w dzienniku wejść pozostaną, bez powiązania z tą osobą.",
+    "deleteTitle": "Usunąć pracownika {{name}}?",
+    "deleted": "Pracownik usunięty",
+    "emailOptional": "E-mail (opcjonalnie)",
+    "employer": "Pracodawca",
+    "emptyText": "Zaproś pracowników linkiem lub kodem dołączenia albo dodaj ich samodzielnie.",
+    "emptyTitle": "Brak pracowników",
+    "filter": "Filtruj według statusu",
+    "invite": "Zaproś pracowników",
+    "name": "Imię i nazwisko",
+    "noCard": "Brak identyfikatora",
+    "noMatchText": "Spróbuj innego wyszukiwania lub wyczyść filtry.",
+    "noMatchTitle": "Brak pasujących pracowników",
+    "noSites": "Dodaj budowę w Konfiguracji, aby zobaczyć status dla każdej budowy.",
+    "notFound": "Ten pracownik nie istnieje lub należy do innej firmy.",
+    "perSite": "Status na budowach",
+    "recentAccess": "Ostatnie kontrole przy bramie",
+    "search": "Szukaj według nazwiska, pracodawcy, zawodu lub ID",
+    "status": "Status",
+    "subtitle": "Wszyscy z profilem w Twojej firmie.",
+    "title": "Pracownicy",
+    "trade": "Zawód",
+    "type": "Typ",
+    "filters": {
+      "all": "Wszystkie statusy",
+      "blocked": "Zablokowani",
+      "clear": "Dopuszczeni",
+      "expiring": "Wkrótce wygasa",
+      "nocard": "Brak identyfikatora",
+      "suspended": "Zawieszeni"
+    }
+  },
+  "card": {
+    "backLabel": "Tył identyfikatora",
+    "frontLabel": "Przód identyfikatora: {{name}}",
+    "idCard": "Identyfikator",
+    "idNumber": "Numer ID",
+    "ifFound": "W razie znalezienia prosimy o zwrot na adres",
+    "issue": "Wydaj identyfikator",
+    "issued": "Identyfikator wydany",
+    "issuedBy": "Wydany przez",
+    "noPhotoWarning": "Ten pracownik nie ma jeszcze zatwierdzonego zdjęcia. Na identyfikatorze pojawi się zastępczy obraz.",
+    "noneStaff": "Brak identyfikatora. Wydaj go, gdy profil będzie kompletny.",
+    "orVisit": "lub odwiedź",
+    "pdfPrint": "PDF do druku",
+    "qrAdminsOnly": "Kod QR widzą tylko administratorzy i sam pracownik.",
+    "qrPending": "Kod QR niedostępny",
+    "reactivate": "Aktywuj ponownie",
+    "reactivated": "Identyfikator aktywowany ponownie",
+    "reissue": "Wydaj ponownie",
+    "reissueText": "Numer ID pozostaje bez zmian. Stary kod QR natychmiast przestaje działać i powstaje nowy. Wydrukuj i przekaż nowy identyfikator.",
+    "reissueTitle": "Wydać ponownie identyfikator {{id}}?",
+    "reissued": "Identyfikator wydany ponownie z nowym kodem QR",
+    "revoke": "Unieważnij",
+    "revokeText": "Identyfikator pracownika {{name}} przestaje działać na stałe. Nie można tego cofnąć; nowy identyfikator możesz wydać później.",
+    "revokeTitle": "Unieważnić identyfikator {{id}}?",
+    "revoked": "Identyfikator unieważniony",
+    "scanForStatus": "Zeskanuj, aby zobaczyć aktualny status",
+    "showBack": "Pokaż tył identyfikatora",
+    "showFront": "Pokaż przód identyfikatora",
+    "statusLine": "{{status}} · wydany {{date}}",
+    "suspend": "Zawieś",
+    "suspendText": "{{name}} będzie widoczny jako niedopuszczony przy każdej bramie, dopóki nie aktywujesz identyfikatora ponownie.",
+    "suspendTitle": "Zawiesić identyfikator {{id}}?",
+    "suspended": "Identyfikator zawieszony",
+    "tapToFlip": "Dotknij identyfikatora, aby go odwrócić",
+    "title": "Identyfikator",
+    "validUntil": "Ważny do",
+    "validUntilInput": "Ważny do",
+    "status": {
+      "active": "Aktywny",
+      "revoked": "Unieważniony",
+      "suspended": "Zawieszony"
+    }
+  },
+  "cards": {
+    "cardStatus": "Identyfikator",
+    "emptyText": "Wydawaj identyfikatory ze strony pracownika, gdy jego profil będzie kompletny.",
+    "emptyTitle": "Brak identyfikatorów",
+    "goWorkers": "Przejdź do pracowników",
+    "managerNote": "Tylko administratorzy mogą drukować identyfikatory, ponieważ wydruk zawiera kod QR.",
+    "printSheet_one": "Drukuj arkusz ({{count}} identyfikator)",
+    "printSheet_few": "Drukuj arkusz ({{count}} identyfikatory)",
+    "printSheet_many": "Drukuj arkusz ({{count}} identyfikatorów)",
+    "printSheet_other": "Drukuj arkusz ({{count}} identyfikatora)",
+    "select": "Wybierz: {{name}}",
+    "selectAll": "Zaznacz wszystko",
+    "subtitle": "Drukuj arkusze A4 po 8 identyfikatorów: awersy i odbite lustrzanie rewersy, ze znacznikami cięcia.",
+    "title": "Identyfikatory"
+  },
+  "credentials": {
+    "add": "Dodaj zaświadczenie",
+    "addHelp": "Prześlij zdjęcie lub plik PDF zaświadczenia. Kierownik sprawdza je, zanim zostanie uwzględnione.",
+    "addTitle": "Dodaj zaświadczenie",
+    "emptyStaff": "Nie przesłano jeszcze żadnych zaświadczeń.",
+    "emptyTitle": "Brak zaświadczeń",
+    "emptyWorker": "Dodaj zaświadczenia wymagane w Twoim zawodzie. Czego brakuje, zobaczysz powyżej.",
+    "expiredOn": "wygasło {{date}}",
+    "expires": "Data ważności",
+    "expiresHint": "Zostaw puste, jeśli nigdy nie wygasa.",
+    "expiresOn": "wygasa {{date}}",
+    "file": "Plik zaświadczenia",
+    "fileHint": "JPEG, PNG, WebP lub PDF, do 10 MB. Metadane zdjęcia, takie jak lokalizacja, są usuwane.",
+    "fileOptional": "Plik zaświadczenia (opcjonalny dla tego rodzaju)",
+    "issued": "Data wydania",
+    "issuedOn": "wydano {{date}}",
+    "noExpiry": "bezterminowo",
+    "pickType": "Wybierz rodzaj",
+    "rejectedBecause": "Odrzucono: {{reason}}",
+    "submit": "Wyślij do weryfikacji",
+    "submitted": "Wysłano do weryfikacji",
+    "type": "Rodzaj zaświadczenia",
+    "view": "Zobacz plik",
+    "withdraw": "Wycofaj: {{name}}",
+    "withdrawn": "Zaświadczenie wycofane"
+  },
+  "review": {
+    "approve": "Zatwierdź",
+    "approved": "Zatwierdzono",
+    "emptyText": "Nowe zaświadczenia i zdjęcia pojawią się tutaj do weryfikacji.",
+    "emptyTitle": "Wszystko załatwione",
+    "noFile": "Brak załączonego pliku",
+    "photoDetail": "Sprawdź, czy twarz jest wyraźna i pasuje do osoby.",
+    "photoTitle": "Zdjęcie na identyfikator",
+    "reason": "Powód",
+    "reject": "Odrzuć",
+    "rejectHelp": "Pracownik zobaczy ten powód i będzie mógł przesłać plik ponownie.",
+    "rejectPhotoTitle": "Odrzucić zdjęcie: {{name}}?",
+    "rejectTitle": "Odrzucić: {{name}}?",
+    "rejected": "Odrzucono",
+    "submitted": "Przesłano {{date}}",
+    "subtitle": "Zaświadczenia i zdjęcia czekające na decyzję, od najstarszych.",
+    "title": "Weryfikacje",
+    "status": {
+      "approved": "Zatwierdzono",
+      "pending": "Czeka na weryfikację",
+      "rejected": "Odrzucono"
+    }
+  },
+  "setup": {
+    "add": "Dodaj",
+    "checklist": "Kroki konfiguracji",
+    "deleteLabel": "Usuń: {{name}}",
+    "deleteTitle": "Usunąć: {{name}}?",
+    "new": "Nowe",
+    "stepDone": "gotowe",
+    "stepTodo": "do zrobienia",
+    "subtitle": "Skonfiguruj firmę raz. Zmiany obowiązują przy każdej bramie od razu.",
+    "title": "Konfiguracja",
+    "company": {
+      "accent": "Kolor wiodący",
+      "accentInvalid": "Użyj koloru w formacie #2F5BFF.",
+      "accentLow": "Ten kolor jest zbyt jasny dla tekstu na białym identyfikatorze. Identyfikatory użyją ciemnego tekstu.",
+      "accentPicker": "Wybierz kolor wiodący",
+      "logo": "Logo",
+      "logoAlt": "Logo firmy {{name}}",
+      "logoHint": "PNG, JPEG lub WebP, do 1 MB. Wyświetlane na identyfikatorach i stronie weryfikacji.",
+      "logoSaved": "Logo zapisane",
+      "logoSize": "Logo może mieć najwyżej 1 MB.",
+      "logoType": "Użyj pliku PNG, JPEG lub WebP.",
+      "lostCard": "Kontakt w razie zgubienia",
+      "lostCardHint": "Drukowany na odwrocie każdego identyfikatora, np. numer telefonu lub e-mail.",
+      "name": "Nazwa firmy",
+      "removeLogo": "Usuń logo",
+      "retention": "Przechowuj dziennik wejść przez (miesiące)",
+      "retentionHint": "Starsze wpisy są usuwane automatycznie. Domyślnie 12 miesięcy.",
+      "retentionInvalid": "Podaj liczbę od 1 do 120.",
+      "uploadLogo": "Prześlij logo"
+    },
+    "deleteText": {
+      "credential_types": "Wymagania i przesłane zaświadczenia tego rodzaju również zostaną usunięte.",
+      "sites": "Jej wymagania zostaną usunięte. Wpisy w dzienniku wejść pozostaną, bez nazwy budowy.",
+      "trades": "Jego wymagania zostaną usunięte. Pracownicy z tym zawodem zachowają profil, bez zawodu."
+    },
+    "join": {
+      "copy": "Kopiuj link dołączenia",
+      "create": "Utwórz kod dołączenia",
+      "help": "Każdy, kto ma ten kod, może dołączyć do Twojej firmy jako pracownik. Powieś plakat w biurze budowy albo wyślij link.",
+      "none": "Nie ma kodu dołączenia. Utwórz go, aby pracownicy mogli rejestrować się samodzielnie.",
+      "posterCode": "Albo zarejestruj się na {{site}} i wpisz ten kod:",
+      "posterText": "Zeskanuj aparatem telefonu, załóż konto i prześlij swoje zaświadczenia. Identyfikator otrzymasz po ich sprawdzeniu.",
+      "posterTitle": "Dołącz do {{name}} w Passwerk",
+      "print": "Drukuj plakat",
+      "qrAlt": "Kod QR z linkiem dołączenia",
+      "regen": "Nowy kod",
+      "regenText": "Obecny kod i plakat natychmiast przestaną działać. Osoby, które już dołączyły, nie są dotknięte.",
+      "regenTitle": "Utworzyć nowy kod dołączenia?",
+      "regenerated": "Utworzono nowy kod dołączenia"
+    },
+    "people": {
+      "anyone": "Każdy, kto ma link",
+      "copyLink": "Kopiuj link",
+      "createLink": "Utwórz link z zaproszeniem",
+      "email": "E-mail",
+      "emailOptional": "Opcjonalnie: tylko ten adres może użyć linku",
+      "expires": "wygasa {{date}}",
+      "inviteHelp": "Utwórz osobisty link z zaproszeniem i wyślij go, jak chcesz. Linki działają jednorazowo i wygasają po 14 dniach.",
+      "inviteTitle": "Zaproś osobę",
+      "language": "Jej język",
+      "linkReady": "Link z zaproszeniem skopiowany:",
+      "members": "Osoby z dostępem",
+      "noPending": "Brak otwartych zaproszeń.",
+      "pending": "Otwarte zaproszenia",
+      "remove": "Odbierz dostęp",
+      "removeLabel": "Odbierz dostęp: {{name}}",
+      "removeText": "Ta osoba nie będzie już mogła logować się do Twojej firmy. Profil i identyfikator pracownika pozostają, dopóki ich nie usuniesz.",
+      "removeTitle": "Odebrać dostęp: {{name}}?",
+      "revoke": "Unieważnij",
+      "revokeText": "Link natychmiast przestanie działać.",
+      "revokeTitle": "Unieważnić to zaproszenie?",
+      "role": "Rola",
+      "roleOf": "Rola: {{name}}",
+      "unnamed": "Konto bez nazwy",
+      "you": "ty"
+    },
+    "requirements": {
+      "caption": "Wymagane zaświadczenia według zawodu na budowie {{site}}",
+      "cell": "Zawód {{trade}} wymaga: {{type}}",
+      "copied": "Wymagania skopiowane",
+      "copy": "Kopiuj je na inną budowę…",
+      "help": "Zaznacz, czego wymaga każdy zawód na tej budowie. Pracownik jest dopuszczony tylko wtedy, gdy każde zaznaczone zaświadczenie jest zatwierdzone i ważne.",
+      "needAll": "Najpierw dodaj co najmniej jedną budowę, jeden zawód i jeden rodzaj zaświadczenia.",
+      "site": "Budowa",
+      "trade": "Zawód"
+    },
+    "sites": {
+      "address": "Adres",
+      "empty": "Brak budów. Dodaj pierwszą poniżej.",
+      "name": "Nazwa budowy"
+    },
+    "step": {
+      "people": "Zaproś pracowników",
+      "requirements": "Ustaw wymagania",
+      "sites": "Dodaj budowy",
+      "types": "Dodaj rodzaje zaświadczeń"
+    },
+    "tabs": {
+      "company": "Firma",
+      "join": "Kod dołączenia",
+      "people": "Osoby",
+      "requirements": "Zawody i wymagania",
+      "sites": "Budowy",
+      "types": "Rodzaje zaświadczeń"
+    },
+    "trades": {
+      "empty": "Brak zawodów. Dodaj pierwszy poniżej.",
+      "name": "Zawód",
+      "title": "Zawody"
+    },
+    "types": {
+      "category": "Kategoria",
+      "empty": "Brak rodzajów zaświadczeń. Dodaj pierwszy poniżej.",
+      "evidence": "Wymagany plik",
+      "name": "Nazwa",
+      "validity": "Ważne przez (miesiące)",
+      "validityInvalid": "Podaj liczbę miesięcy od 1 do 240 albo zostaw puste."
+    }
+  },
+  "log": {
+    "allResults": "Wszystkie wyniki",
+    "allSites": "Wszystkie budowy",
+    "checker": "Sprawdził",
+    "checkerSubtitle": "Kontrole, które zapisałeś.",
+    "csv": "Pobierz CSV",
+    "direction": "Kierunek",
+    "emptyOwn": "Tutaj pojawią się kontrole przy bramie.",
+    "emptyText": "Wpisy pojawią się tutaj, gdy kontroler zapisze wejście lub wyjście.",
+    "emptyTitle": "Brak wpisów w tym okresie",
+    "from": "Od",
+    "goScan": "Otwórz skaner",
+    "historySubtitle": "Każda kontrola Twojego identyfikatora przy bramie i kto ją wykonał.",
+    "historyTitle": "Moje wejścia",
+    "reasons": "Powody",
+    "result": "Wynik",
+    "site": "Budowa",
+    "subtitle": "Kto wszedł na którą budowę, kiedy, jaki był wynik i kto sprawdzał.",
+    "time": "Czas",
+    "title": "Dziennik wejść",
+    "to": "Do",
+    "truncated": "Wyświetlono 1000 najnowszych wpisów. Zawęź daty, aby zobaczyć więcej.",
+    "worker": "Pracownik",
+    "you": "Ty",
+    "dir": {
+      "in": "Wejście",
+      "out": "Wyjście"
+    }
+  },
+  "scan": {
+    "addSite": "Dodaj budowę",
+    "aim": "Skieruj aparat na kod QR z tyłu identyfikatora",
+    "cameraLabel": "Podgląd z aparatu",
+    "checking": "Sprawdzanie…",
+    "demoHint": "Demo: wypróbuj jeden z tych numerów ID:",
+    "demoHintChecker": "Nie masz identyfikatora pod ręką? Użyj ręcznego wyszukiwania z demonstracyjnym numerem ID.",
+    "idHint": "Wydrukowany na przodzie identyfikatora, np. PW-7K4M-2Q9Z",
+    "idLabel": "Numer ID",
+    "invalidText": "Ten kod QR lub numer ID nie należy do ważnego identyfikatora. Nie wpuszczaj tej osoby.",
+    "logEntry": "Zapisz wejście",
+    "logExit": "Zapisz wyjście",
+    "loggedIn": "Wejście zapisano o {{time}}",
+    "loggedOut": "Wyjście zapisano o {{time}}",
+    "lookup": "Wyszukaj",
+    "manual": "Wpisz numer ID",
+    "next": "Następna kontrola",
+    "noSitesText": "Kontroler skanuje dla wybranej budowy. Dodaj pierwszą budowę w Konfiguracji.",
+    "noSitesTitle": "Brak budów",
+    "otherCompany": "Ten identyfikator należy do innej firmy. Widoczny jest tylko wynik publiczny.",
+    "pickSite": "Wybierz budowę, do której należy brama",
+    "site": "Budowa",
+    "starting": "Uruchamianie aparatu…",
+    "torch": "Latarka",
+    "useCamera": "Użyj aparatu",
+    "camera": {
+      "denied": "Dostęp do aparatu jest zablokowany. Zezwól na aparat w ustawieniach przeglądarki albo wpisz numer ID.",
+      "paused": "Aparat wstrzymany.",
+      "running": "Aparat włączony",
+      "starting": "Uruchamianie aparatu…",
+      "unavailable": "Nie znaleziono aparatu. Wpisz numer ID."
+    },
+    "idError": {
+      "checksum": "W numerze ID jest literówka: ostatni znak się nie zgadza.",
+      "format": "Numer ID wygląda tak: PW-XXXX-XXXX."
+    },
+    "result": {
+      "blocked": "Niedopuszczony",
+      "clear": "Dopuszczony",
+      "cleared": "Dopuszczony",
+      "expiring": "Dopuszczony, wkrótce wygasa",
+      "invalid": "Nieprawidłowy identyfikator",
+      "not_cleared": "Niedopuszczony",
+      "suspended": "Identyfikator zawieszony"
+    }
+  },
+  "verify": {
+    "checkedAt": "Sprawdzono {{time}}",
+    "employer": "Pracodawca",
+    "invalidText": "Ten link nie należy do ważnego identyfikatora. Identyfikator mógł zostać wymieniony lub wycofany.",
+    "issuedBy": "Identyfikator wydany przez {{org}}",
+    "name": "Imię i nazwisko",
+    "offline": "Nie udało się sprawdzić identyfikatora. Sprawdź połączenie.",
+    "photoAlt": "Zdjęcie: {{name}}",
+    "privacy": "Ta strona pokazuje tylko to, co jest potrzebne przy bramie. Zaświadczenia i dane osobowe pozostają prywatne.",
+    "retry": "Spróbuj ponownie",
+    "staffDetail": "Szczegóły dla Twojej firmy",
+    "title": "Kontrola identyfikatora",
+    "trade": "Zawód",
+    "validUntil": "Identyfikator ważny do",
+    "status": {
+      "cleared": "Dopuszczony",
+      "invalid": "Nieprawidłowy identyfikator",
+      "not_cleared": "Niedopuszczony"
+    }
+  },
+  "myCard": {
+    "allGood": "Wszystko w porządku.",
+    "completeProfile": "Uzupełnij profil",
+    "liveStatus": "Aktualny status, taki sam jak widzi kontroler wejścia",
+    "noneText": "Identyfikator zostanie wydany po zatwierdzeniu Twojego zdjęcia i zaświadczeń.",
+    "noneTitle": "Brak identyfikatora",
+    "present": "Pokaż kontrolerowi",
+    "qrLabel": "Kod QR do kontroli przy bramie",
+    "subtitle": "Pokaż go przy bramie albo pozwól kontrolerowi zeskanować wydrukowany identyfikator.",
+    "title": "Mój identyfikator",
+    "whoScanned": "Ostatnie kontrole",
+    "photo": {
+      "approved": "Zdjęcie zatwierdzone",
+      "none": "Brak zdjęcia",
+      "pending": "Zdjęcie czeka na weryfikację",
+      "rejected": "Zdjęcie odrzucone"
+    }
+  },
+  "profile": {
+    "certificates": "Zaświadczenia",
+    "details": "Dane",
+    "employer": "Pracodawca",
+    "employerHint": "Firma, w której pracujesz, jeśli to nie właściciel budowy.",
+    "needed": "Wymagane w Twoim zawodzie",
+    "noTrade": "Wybierz swój zawód, aby zobaczyć, jakich zaświadczeń potrzebujesz.",
+    "photo": "Zdjęcie na identyfikator",
+    "photoAlt": "Twoje zdjęcie na identyfikator",
+    "photoHelp": "Wyraźne, aktualne zdjęcie twarzy, jak do paszportu. Zostanie sprawdzone, zanim pojawi się na Twoim identyfikatorze.",
+    "replacePhoto": "Zmień zdjęcie",
+    "status": "Status",
+    "subtitle": "Twoje dane, zdjęcie i zaświadczenia.",
+    "title": "Profil i zaświadczenia",
+    "trade": "Zawód",
+    "tradeHint": "Od tego zależy, jakich zaświadczeń potrzebujesz.",
+    "uploadPhoto": "Prześlij zdjęcie"
+  },
+  "upload": {
+    "badType": "Użyj pliku JPEG, PNG, WebP lub PDF.",
+    "cropHelp": "Przeciągnij, aby ustawić twarz w ramce. Suwakiem zmienisz powiększenie.",
+    "cropTitle": "Przytnij zdjęcie",
+    "failed": "Przesyłanie nie powiodło się. Spróbuj ponownie.",
+    "fileRequired": "Dodaj plik zaświadczenia.",
+    "photoSaved": "Zdjęcie zapisane. Wkrótce zostanie sprawdzone.",
+    "tooBig": "Ten plik jest za duży.",
+    "usePhoto": "Użyj tego zdjęcia",
+    "zoom": "Powiększenie"
+  },
+  "notifications": {
+    "cardIssued": "Twój identyfikator został wydany. Możesz go pokazać w sekcji Mój identyfikator.",
+    "dismiss": "Odrzuć",
+    "emptyText": "Przypomnienia o wygasających zaświadczeniach i weryfikacjach pojawią się tutaj.",
+    "emptyTitle": "Brak powiadomień",
+    "expired": "Zaświadczenie {{credential}} pracownika {{worker}} wygasło {{date}}.",
+    "expiredOwn": "Twoje zaświadczenie {{credential}} wygasło {{date}}. Prześlij nowe, aby pozostać dopuszczonym.",
+    "expiring_one": "Zaświadczenie {{credential}} pracownika {{worker}} wygasa za {{count}} dzień ({{date}}).",
+    "expiring_few": "Zaświadczenie {{credential}} pracownika {{worker}} wygasa za {{count}} dni ({{date}}).",
+    "expiring_many": "Zaświadczenie {{credential}} pracownika {{worker}} wygasa za {{count}} dni ({{date}}).",
+    "expiring_other": "Zaświadczenie {{credential}} pracownika {{worker}} wygasa za {{count}} dnia ({{date}}).",
+    "expiringOwn_one": "Twoje zaświadczenie {{credential}} wygasa za {{count}} dzień ({{date}}).",
+    "expiringOwn_few": "Twoje zaświadczenie {{credential}} wygasa za {{count}} dni ({{date}}).",
+    "expiringOwn_many": "Twoje zaświadczenie {{credential}} wygasa za {{count}} dni ({{date}}).",
+    "expiringOwn_other": "Twoje zaświadczenie {{credential}} wygasa za {{count}} dnia ({{date}}).",
+    "new": "Nowe",
+    "openCard": "Otwórz mój identyfikator",
+    "openProfile": "Zaktualizuj zaświadczenia",
+    "openReviews": "Otwórz weryfikacje",
+    "openWorkers": "Otwórz pracowników",
+    "reviews_one": "{{count}} element czeka na weryfikację.",
+    "reviews_few": "{{count}} elementy czekają na weryfikację.",
+    "reviews_many": "{{count}} elementów czeka na weryfikację.",
+    "reviews_other": "{{count}} elementu czeka na weryfikację.",
+    "subtitle": "Przypomnienia na 30 dni i 7 dni przed wygaśnięciem zaświadczenia oraz w dniu jego wygaśnięcia.",
+    "title": "Powiadomienia"
+  },
+  "settings": {
+    "account": "Konto",
+    "anonymous": "Konto demo (bez e-maila)",
+    "company": "Firma",
+    "delete": "Usuń moje konto",
+    "deleteConfirmText": "Twoje konto i wszystko, co z nim powiązane, zostanie usunięte na stałe. Aby potwierdzić, wpisz poniżej {{word}}.",
+    "deleteConfirmTitle": "Usunąć konto?",
+    "deleteForever": "Usuń na stałe",
+    "deleteText": "Usuwa Twoje logowanie, profil pracownika, zdjęcie, zaświadczenia i identyfikator. Kontrole przy bramie pozostają w dzienniku firmy bez Twojego nazwiska.",
+    "deleteTextAdmin": "Jeśli jesteś jedyną osobą w firmie, cała firma zostanie usunięta. Jeśli są inne osoby, najpierw nadaj komuś innemu rolę administratora.",
+    "deleteTitle": "Usuń konto",
+    "deleteWord": "USUŃ",
+    "deleted": "Twoje konto zostało usunięte.",
+    "display": "Wygląd",
+    "email": "E-mail",
+    "export": "Pobierz moje dane (JSON)",
+    "lastAdmin": "Jesteś ostatnim administratorem. Najpierw nadaj tę rolę komuś innemu w Konfiguracja → Osoby.",
+    "notRemembered": "Twój motyw nie jest zapamiętywany na tym urządzeniu, ponieważ preferencje są wyłączone w Ustawieniach plików cookie.",
+    "privacy": "Prywatność i Twoje dane",
+    "privacyText": "Zmień, co zapisuje to urządzenie, lub pobierz wszystko, co Passwerk przechowuje o Tobie.",
+    "role": "Rola",
+    "subtitle": "Twój język, motyw i dane.",
+    "title": "Ustawienia",
+    "typeWord": "Wpisz {{word}}"
+  },
+  "landing": {
+    "ctaDemo": "Wypróbuj demo na żywo",
+    "ctaNote": "Demo nie wymaga rejestracji. Tworzy prywatną, fikcyjną firmę, która jest usuwana po 24 godzinach.",
+    "ctaStart": "Załóż swoją firmę",
+    "eyebrow": "Identyfikatory pracowników dla budów i zakładów przemysłowych",
+    "sampleCaption": "Przykładowy identyfikator fikcyjnego pracownika. Dotknij go, aby zobaczyć kod QR z tyłu.",
+    "subtitle": "Passwerk przechowuje zaświadczenia każdego pracownika w jednym miejscu, drukuje identyfikator ze zdjęciem i kodem QR, a bramie w dwie sekundy mówi, czy ta osoba jest dziś dopuszczona na tę budowę.",
+    "title": "Wiedz, kto jest dopuszczony, zanim wejdzie na budowę",
+    "titleTag": "Identyfikatory pracowników z bieżącą kontrolą uprawnień",
+    "faq": {
+      "title": "Pytania",
+      "items": [
+        {
+          "q": "Co zawiera kod QR?",
+          "a": "Tylko losowy link. Sam kod nie zawiera nazwiska, zaświadczeń ani danych osobowych. Po ponownym wydaniu identyfikatora stary link przestaje działać."
+        },
+        {
+          "q": "Co widzi osoba, która skanuje identyfikator?",
+          "a": "Każdy widzi, czy pracownik jest dopuszczony, oraz jego imię i nazwisko, zdjęcie, zawód, pracodawcę i datę ważności identyfikatora. Zaświadczenia, powody i inne szczegóły widzi tylko personel firmy, która wydała identyfikator."
+        },
+        {
+          "q": "Czy kontrolerzy wejścia muszą instalować aplikację?",
+          "a": "Nie. Skaner działa w przeglądarce telefonu. Publiczną stronę kontroli otworzy też aparat w każdym telefonie."
+        },
+        {
+          "q": "Co się dzieje, gdy identyfikator zginie?",
+          "a": "Administrator zawiesza go lub wydaje ponownie kilkoma kliknięciami. Ponownie wydany identyfikator zachowuje ten sam numer ID, dostaje nowy kod QR, a stary natychmiast przestaje działać."
+        },
+        {
+          "q": "Jak wdrażani są pracownicy?",
+          "a": "Za pomocą osobistego linku z zaproszeniem lub kodu dołączenia firmy, także w postaci plakatu z kodem QR do wydruku. Pracownicy sami dodają zdjęcie i zaświadczenia, a kierownik je zatwierdza."
+        },
+        {
+          "q": "Czy pracownicy mogą zobaczyć i usunąć swoje dane?",
+          "a": "Tak. Każdy użytkownik może pobrać wszystkie swoje dane jako JSON i usunąć konto w Ustawieniach. Pracownicy widzą też każdą kontrolę swojego identyfikatora i to, kto ją wykonał."
+        },
+        {
+          "q": "Czy cennik jest prawdziwy?",
+          "a": "Nie. Passwerk to działający produkt stworzony jako projekt do portfolio. Ceny na tej stronie są przykładowe i pokazują, jak wyglądałby cennik za pracownika."
+        }
+      ]
+    },
+    "features": {
+      "subtitle": "Prawdziwe zrzuty ekranu z firmy demonstracyjnej.",
+      "title": "Wszystko, czego potrzebuje biuro budowy",
+      "access-log": {
+        "alt": "Tabela dziennika wejść przefiltrowana według budowy i daty",
+        "h": "Dziennik wejść",
+        "p": "Kto wszedł na którą budowę, kiedy, jaki był wynik i kto sprawdzał. Filtruj i pobieraj jako CSV."
+      },
+      "cards": {
+        "alt": "Strona drukowania identyfikatorów z wybranymi pracownikami na arkusz A4",
+        "h": "Identyfikatory gotowe do druku",
+        "p": "Identyfikatory ISO ID-1 jako PNG lub PDF albo arkusze A4 po osiem ze znacznikami cięcia i lustrzanymi rewersami."
+      },
+      "dashboard": {
+        "alt": "Pulpit z pracownikami na budowie, wygasającymi zaświadczeniami i odmowami wejścia",
+        "h": "Pulpit",
+        "p": "Kto jest teraz na budowie, co wygasa w ciągu 30 dni i co czeka na weryfikację."
+      },
+      "reviews": {
+        "alt": "Kolejka weryfikacji z zaświadczeniem czekającym na zatwierdzenie",
+        "h": "Kolejka weryfikacji",
+        "p": "Zatwierdzaj lub odrzucaj zaświadczenia i zdjęcia. Odrzucenie wymaga powodu, aby pracownik wiedział, co poprawić."
+      },
+      "scanner": {
+        "alt": "Skaner w telefonie pokazujący pełnoekranowy zielony wynik: dopuszczony",
+        "h": "Skaner przy bramie",
+        "p": "Pełnoekranowa zielona lub czerwona odpowiedź z powodami, czytelna w słońcu i w rękawicach."
+      },
+      "worker": {
+        "alt": "Strona pracownika z zaświadczeniami, identyfikatorem i statusem na budowach",
+        "h": "Karta pracownika",
+        "p": "Zaświadczenia, cykl życia identyfikatora i status na budowach na jednej stronie."
+      }
+    },
+    "final": {
+      "text": "Skonfiguruj budowy i wymagania w jedno popołudnie. Albo najpierw rozejrzyj się w demo.",
+      "title": "Spraw, by kontrola przy bramie była najłatwiejsza"
+    },
+    "how": {
+      "step": "Krok {{n}}",
+      "title": "Jak to działa",
+      "steps": [
+        {
+          "h": "Ustaw wymagania",
+          "p": "Dodaj budowy i rodzaje zaświadczeń, a następnie zaznacz, jakich zaświadczeń wymaga każdy zawód na każdej budowie."
+        },
+        {
+          "h": "Wdróż pracowników",
+          "p": "Pracownicy dołączają przez link lub kod, dodają zdjęcie i przesyłają zaświadczenia. Ty je zatwierdzasz i drukujesz identyfikator."
+        },
+        {
+          "h": "Skanuj przy bramie",
+          "p": "Kontroler skanuje identyfikator. Zielony oznacza, że pracownik jest dziś dopuszczony na tę budowę; czerwony pokazuje dokładnie, czego brakuje."
+        }
+      ]
+    },
+    "phone": {
+      "caption": "Ilustracja: telefon kontrolera pokazujący zielony wynik „dopuszczony” dla przykładowego pracownika.",
+      "cleared": "Dopuszczony",
+      "logEntry": "Zapisz wejście"
+    },
+    "pricing": {
+      "example": "Przykładowy cennik: to nie jest prawdziwa oferta",
+      "note": "Ceny za aktywnego pracownika miesięcznie, bez VAT. Pracownik jest aktywny w danym miesiącu, jeśli jego identyfikator został sprawdzony co najmniej raz.",
+      "title": "Cennik",
+      "plans": [
+        {
+          "name": "Budowa",
+          "price": 1.5,
+          "unit": "za aktywnego pracownika / miesiąc",
+          "features": [
+            "Jedna budowa",
+            "Identyfikatory i skaner przy bramie",
+            "Przypomnienia o zaświadczeniach",
+            "Dziennik wejść przez 12 miesięcy"
+          ]
+        },
+        {
+          "name": "Firma",
+          "price": 2.5,
+          "unit": "za aktywnego pracownika / miesiąc",
+          "features": [
+            "Nieograniczona liczba budów",
+            "Wymagania według budowy i zawodu",
+            "Arkusze do druku identyfikatorów",
+            "Dziennik wejść do 10 lat",
+            "Logo i kolor firmy"
+          ],
+          "highlight": true
+        },
+        {
+          "name": "Grupa",
+          "price": 3.5,
+          "unit": "za aktywnego pracownika / miesiąc",
+          "features": [
+            "Wszystko z planu Firma",
+            "Kilka firm na jednym koncie",
+            "Eksport danych na potrzeby audytów",
+            "Priorytetowe wsparcie"
+          ]
+        }
+      ]
+    },
+    "problem": {
+      "title": "Problem przy bramie",
+      "items": [
+        {
+          "h": "Papier sam nie wygasa",
+          "p": "Zalaminowany identyfikator wygląda tak samo dzień po wygaśnięciu zaświadczenia BHP. Brama tego nie rozpozna."
+        },
+        {
+          "h": "Każda budowa wymaga czegoś innego",
+          "p": "Prace gorące na jednej budowie, prace na wysokości na innej. Sprawdzanie tego ręcznie o 6:30 rano oznacza kolejki albo zgadywanie."
+        },
+        {
+          "h": "Nikt nie wie, kto jest na budowie",
+          "p": "Gdy zdarzy się wypadek, lista osób, które weszły, to notatnik na podkładce, o ile w ogóle istnieje."
+        }
+      ]
+    }
+  }
+}
