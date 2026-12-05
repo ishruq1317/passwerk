@@ -1,0 +1,105 @@
+import type { Session } from '@supabase/supabase-js'
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
+import { Navigate, useLocation, useParams } from 'react-router'
+import { PageSkeleton } from '@/components/Skeletons'
+// Loaded on demand so the public pages render without the Supabase client in the first bundle.
+const client = () => import('./supabase').then((m) => m.supabase)
+
+export type Role = 'admin' | 'manager' | 'checker' | 'worker'
+export interface Organisation {
+  id: string
+  name: string
+  logo_path: string | null
+  accent: string
+  lost_card_contact: string | null
+  join_code: string | null
+  retention_months: number
+  is_sandbox: boolean
+}
+
+interface AuthState {
+  session: Session | null
+  role: Role | null
+  org: Organisation | null
+  workerId: string | null
+  loading: boolean
+  refresh: () => Promise<void>
+}
+
+const Ctx = createContext<AuthState>({ session: null, role: null, org: null, workerId: null, loading: true, refresh: async () => {} })
+
+export function AuthProvider({ children }: { children: ReactNode }) {
+  const [session, setSession] = useState<Session | null>(null)
+  const [ready, setReady] = useState(false)
+  const [data, setData] = useState<{ role: Role | null; org: Organisation | null; workerId: string | null; loaded: string | null }>({
+    role: null, org: null, workerId: null, loaded: null,
+  })
+
+  useEffect(() => {
+    let live = true
+    let unsub = () => {}
+    void client().then((sb) => {
+      if (!live) return
+      sb.auth.getSession().then(({ data }) => { setSession(data.session); setReady(true) })
+      const { data: sub } = sb.auth.onAuthStateChange((_e, s) => { setSession(s); setReady(true) })
+      unsub = () => sub.subscription.unsubscribe()
+    })
+    return () => { live = false; unsub() }
+  }, [])
+
+  const userId = session?.user.id ?? null
+  const load = useCallback(async () => {
+    if (!userId) { setData({ role: null, org: null, workerId: null, loaded: null }); return }
+    const supabase = await client()
+    const { data: m } = await supabase.from('memberships').select('role, organisations(*)').eq('user_id', userId).maybeSingle()
+    const { data: w } = await supabase.from('worker_profiles').select('id').eq('user_id', userId).maybeSingle()
+    setData({
+      role: (m?.role as Role) ?? null,
+      org: (m?.organisations as unknown as Organisation) ?? null,
+      workerId: w?.id ?? null,
+      loaded: userId,
+    })
+  }, [userId])
+
+  useEffect(() => { void load() }, [load])
+
+  const loading = !ready || (userId !== null && data.loaded !== userId)
+  return (
+    <Ctx.Provider value={{ session, role: data.role, org: data.org, workerId: data.workerId, loading, refresh: load }}>
+      {children}
+    </Ctx.Provider>
+  )
+}
+
+export const useAuth = () => useContext(Ctx)
+
+export const homeFor = (role: Role | null) =>
+  role === 'checker' ? 'scan' : role === 'worker' ? 'card' : 'dashboard'
+
+/** Protected routes send the visitor to /login?next=… and back again afterwards. */
+export function RequireAuth({ children, needMembership = true }: { children: ReactNode; needMembership?: boolean }) {
+  const { session, role, loading } = useAuth()
+  const { lng } = useParams()
+  const loc = useLocation()
+  if (loading) return <PageSkeleton />
+  if (!session) return <Navigate to={`/${lng}/login?next=${encodeURIComponent(loc.pathname + loc.search)}`} replace />
+  if (needMembership && !role) return <Navigate to={`/${lng}/welcome`} replace />
+  return <>{children}</>
+}
+
+export function RequireRole({ roles, children }: { roles: Role[]; children: ReactNode }) {
+  const { role } = useAuth()
+  const { lng } = useParams()
+  if (!role || !roles.includes(role)) return <Navigate to={`/${lng}/app/${homeFor(role)}`} replace />
+  return <>{children}</>
+}
+
+/** Demo visitors get their own sandbox company: anonymous sign-in, then a copy of the demo data. */
+export async function enterDemo(role: 'admin' | 'checker' | 'worker') {
+  const supabase = await client()
+  await supabase.auth.signOut()
+  const { error } = await supabase.auth.signInAnonymously()
+  if (error) throw error
+  const { error: e2 } = await supabase.rpc('create_demo_sandbox', { p_role: role })
+  if (e2) throw e2
+}
