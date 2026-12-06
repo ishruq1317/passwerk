@@ -14,8 +14,8 @@ test('approving a certificate from the review queue', async ({ page }) => {
   await enterDemo(page, 'admin')
   await page.goto('/en/app/reviews')
   const items = page.getByTestId('review-item')
+  await expect(items.first()).toBeVisible() // count() does not wait for the list to load
   const before = await items.count()
-  expect(before).toBeGreaterThan(0)
   await items.first().getByRole('button', { name: 'Approve' }).click()
   await expect(page.getByText('Approved').first()).toBeVisible()
   await expect(items).toHaveCount(before - 1)
