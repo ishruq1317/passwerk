@@ -7,6 +7,7 @@ test('sign up, sign out and sign in again', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Setup' })).toBeVisible()
 
   await page.getByRole('button', { name: 'Sign out' }).click()
+  await expect(page).toHaveURL(/\/en\/login/) // sign-out is async; going on earlier can beat it
   await page.goto('/en/app/dashboard')
   await expect(page).toHaveURL(/\/en\/login\?next=/)
 

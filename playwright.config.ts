@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test'
 
-// Runs against E2E_BASE_URL (e.g. the live site), or builds' preview server on :4173.
-const baseURL = process.env.E2E_BASE_URL ?? 'http://localhost:4173'
+// Runs against E2E_BASE_URL (e.g. the live site), or builds' preview server on :4319.
+const baseURL = process.env.E2E_BASE_URL ?? 'http://localhost:4319'
 
 export default defineConfig({
   testDir: 'e2e',
@@ -14,5 +14,5 @@ export default defineConfig({
   reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : 'list',
   use: { baseURL, trace: 'retain-on-failure', locale: 'en-GB', timezoneId: 'Europe/Berlin' },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
-  webServer: process.env.E2E_BASE_URL ? undefined : { command: 'npm run preview -- --port 4173 --strictPort', url: baseURL, reuseExistingServer: !process.env.CI },
+  webServer: process.env.E2E_BASE_URL ? undefined : { command: 'npm run preview -- --port 4319 --strictPort', url: baseURL, reuseExistingServer: !process.env.CI },
 })
