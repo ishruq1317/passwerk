@@ -1,5 +1,5 @@
 import type { Session } from '@supabase/supabase-js'
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Navigate, useLocation, useParams } from 'react-router'
 import { PageSkeleton } from '@/components/Skeletons'
 // Loaded on demand so the public pages render without the Supabase client in the first bundle.
@@ -48,20 +48,25 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [])
 
   const userId = session?.user.id ?? null
+  const seq = useRef(0)
+  // Reads the user from the client, not from render: callers grab refresh() before sign-in and await it after.
   const load = useCallback(async () => {
-    if (!userId) { setData({ role: null, org: null, workerId: null, loaded: null }); return }
+    const n = ++seq.current
     const supabase = await client()
-    const { data: m } = await supabase.from('memberships').select('role, organisations(*)').eq('user_id', userId).maybeSingle()
-    const { data: w } = await supabase.from('worker_profiles').select('id').eq('user_id', userId).maybeSingle()
+    const uid = (await supabase.auth.getSession()).data.session?.user.id ?? null
+    if (!uid) { if (n === seq.current) setData({ role: null, org: null, workerId: null, loaded: null }); return }
+    const { data: m } = await supabase.from('memberships').select('role, organisations(*)').eq('user_id', uid).maybeSingle()
+    const { data: w } = await supabase.from('worker_profiles').select('id').eq('user_id', uid).maybeSingle()
+    if (n !== seq.current) return // a newer load started (e.g. refresh after creating the company); its answer wins
     setData({
       role: (m?.role as Role) ?? null,
       org: (m?.organisations as unknown as Organisation) ?? null,
       workerId: w?.id ?? null,
-      loaded: userId,
+      loaded: uid,
     })
-  }, [userId])
+  }, [])
 
-  useEffect(() => { void load() }, [load])
+  useEffect(() => { void load() }, [load, userId])
 
   const loading = !ready || (userId !== null && data.loaded !== userId)
   return (
