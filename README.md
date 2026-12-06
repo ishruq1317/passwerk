@@ -157,7 +157,7 @@ erDiagram
 
 ```bash
 npm install
-npx supabase start          # local Postgres, Auth, Storage, Edge Functions on :54321
+npx supabase start          # local Postgres, Auth, Storage, Edge Functions on :55321
 npx supabase status -o env  # copy API_URL and ANON_KEY into .env.local (see below)
 npm run dev                 # http://localhost:5173
 ```
