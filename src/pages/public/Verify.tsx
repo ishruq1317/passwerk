@@ -57,7 +57,7 @@ export default function Verify() {
               <Icon className="size-12 shrink-0" aria-hidden />
               <div>
                 <h1 className="text-2xl leading-tight font-bold">{t(`verify.status.${state}`)}</h1>
-                {checkedAt && <p className="text-sm opacity-90">{t('verify.checkedAt', { time: formatDateTime(checkedAt) })}</p>}
+                {checkedAt && <p className="text-sm">{t('verify.checkedAt', { time: formatDateTime(checkedAt) })}</p>}
               </div>
             </section>
             {state === 'invalid' ? (
